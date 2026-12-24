@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - uses: paradoxum-games/setup-rokit@v3
@@ -31,8 +31,19 @@ jobs:
             npm install
           fi
       - run: npm run dependencies
+      - name: Capture bootstrap dependency lockfiles
+        shell: bash
+        run: |
+          echo PACKAGE_LOCK_BEGIN
+          base64 -w0 package-lock.json
+          echo
+          echo PACKAGE_LOCK_END
+          echo WALLY_LOCK_BEGIN
+          base64 -w0 wally.lock
+          echo
+          echo WALLY_LOCK_END
       - run: npm run build
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: grow-a-farm-place
           path: dist/grow-a-farm.rbxl
