@@ -1,0 +1,21 @@
+# Node / roblox-ts
+node_modules/
+out/
+include/
+*.tsbuildinfo
+
+# Wally-installed packages
+Packages/
+ServerPackages/
+DevPackages/
+
+# Rojo and build outputs
+dist/
+sourcemap.json
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example

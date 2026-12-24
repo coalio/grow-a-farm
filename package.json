@@ -1,0 +1,23 @@
+{
+  "name": "grow-a-farm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Roblox game built with roblox-ts, Wally, and Rojo",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "prepare": "node scripts/install-hooks.mjs",
+    "dependencies": "wally install && node scripts/prepare-dirs.mjs",
+    "compile": "node scripts/prepare-dirs.mjs && rbxtsc",
+    "watch": "node scripts/prepare-dirs.mjs && rbxtsc -w",
+    "serve": "rojo serve",
+    "build": "npm run compile && rojo build default.project.json -o dist/grow-a-farm.rbxl",
+    "test:commits": "node scripts/validate-commits.mjs --self-test"
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "1.0.957",
+    "roblox-ts": "3.0.0"
+  }
+}

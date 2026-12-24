@@ -1,0 +1,51 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release-place:
+    name: Publish Roblox place
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Verify release tag and branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Release tags must follow vMAJOR.MINOR.PATCH."
+            exit 1
+          fi
+          git fetch origin master
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/master)" || {
+            echo "Release tags must point to the current master commit."
+            exit 1
+          }
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: paradoxum-games/setup-rokit@v3
+        with:
+          version: '1.2.0'
+          cache: true
+      - name: Install npm toolchain
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+      - run: npm run dependencies
+      - run: npm run build
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/grow-a-farm.rbxl --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
