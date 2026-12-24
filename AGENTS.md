@@ -12,6 +12,14 @@ Every task must have a unique, descriptive kebab-case slug, assigned before work
 
 The current task record is the authoritative place for task-specific context. Read it before resuming work and update it before handing off or finishing.
 
+## Mandatory architecture and performance review
+
+- Read [ARCHITECTURE.md](ARCHITECTURE.md) before designing or changing a feature. Its MUST requirements govern all code, content, build and UI changes.
+- The Codex stop-hook architecture reviewer MUST read the current repository's `ARCHITECTURE.md` and `AGENTS.md`, the active task summary, and the actual diff plus relevant call/data paths. It must follow the reviewer contract in section 9 of ARCHITECTURE.md.
+- Every runtime/content review MUST explicitly assess performance and suggest viable alternatives or optimizations with tradeoffs, focusing on budget phones and tablets. Record a no-runtime-impact rationale for documentation-only changes.
+- Fix blocking findings and repeat the review before declaring work complete. If a required hook, benchmark or real-device test cannot run, record that accurately in the task summary; do not claim an unexecuted check passed.
+- Do not bypass the stop hook or modify architecture rules solely to get a passing review. Request owner approval for material exceptions or policy changes.
+
 ## Toolchain and source layout
 
 - Write production game code in strict TypeScript under `src/`; roblox-ts compiles it to Luau in `out/`.

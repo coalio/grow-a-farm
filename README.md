@@ -51,4 +51,4 @@ The committed Git hooks are installed by `npm ci` or `npm install` in a Git chec
 
 ## Agent instructions
 
-Read [AGENTS.md](AGENTS.md) before changing the project.
+Read [AGENTS.md](AGENTS.md) and the [architecture contract](ARCHITECTURE.md) before changing the project. The architecture defines server authority, client projections, mobile/tablet UX, asset processing, performance targets, and the mandatory stop-hook review contract.
