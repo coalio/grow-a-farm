@@ -1,0 +1,54 @@
+# Grow a Farm
+
+A Roblox game written in TypeScript and compiled to Luau with roblox-ts. Rojo handles Studio synchronization and building place files; Rokit manages the CLI toolchain. Wally manages Roblox/Luau dependencies and npm provides the TypeScript compiler and typings.
+
+## Getting started
+
+Install Node.js 22+ and [Rokit](https://github.com/rojo-rbx/rokit), then run:
+
+```sh
+git clone https://github.com/coalio/grow-a-farm.git
+cd grow-a-farm
+git switch develop
+rokit install
+npm install
+npm run dependencies
+npm run build
+```
+
+Install the Rojo plugin in Roblox Studio with `rojo plugin install` (run on the machine where Studio is installed). For live development, use two terminals:
+
+```sh
+npm run watch
+```
+
+```sh
+rojo serve
+```
+
+Open a place in Studio and connect it to the Rojo server. The build command produces `dist/grow-a-farm.rbxl`, an openable Roblox place file.
+
+## Project layout
+
+- `src/client/`: client-side TypeScript
+- `src/server/`: server-side TypeScript
+- `src/shared/`: shared TypeScript modules
+- `Packages/` and `ServerPackages/`: Wally-generated dependencies, not committed
+- `out/` and `include/`: generated Luau and roblox-ts runtime, not committed
+- `.dev/<task-slug>/`: task history and development artifacts (see [AGENTS.md](AGENTS.md))
+
+Use Wally for Luau packages; declare any required TypeScript interoperability types when adding a Wally dependency. Use npm for the roblox-ts compiler, typings, and TypeScript-specific packages. Commit generated dependency lockfiles, not installed package directories.
+
+## Git workflow
+
+- `master` represents the latest release.
+- `develop` is the integration branch for ongoing work.
+- Create `feat/<slug>`, `fix/<slug>`, or another appropriately named task branch from `develop`; open a pull request back into `develop`.
+- Every commit and PR title must follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), e.g. `feat(ui): add inventory panel`. Use a conventional subject even for a merge commit.
+- Release by merging `develop` into `master` with a conventional merge subject, then create a semantic version tag on that release commit (e.g. `v1.0.0`). GitHub Actions builds and attaches the `.rbxl` file to the GitHub Release.
+
+The committed Git hook is installed by `npm install` in a Git checkout. The independent commit validation workflow checks pushed commits, PR commits, and PR titles. Configure required status checks and PR-only changes on `master` and `develop` in GitHub repository settings; for push-time rejection of nonconforming commit messages on every branch, use a commit-message metadata ruleset if available on the repository's GitHub plan. See `.dev/project-setup/summary.md` for setup status.
+
+## Agent instructions
+
+Read [AGENTS.md](AGENTS.md) before changing the project.
