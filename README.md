@@ -28,9 +28,16 @@ rojo serve
 
 Open a place in Studio and connect it to the Rojo server. The build command produces `dist/grow-a-farm.rbxl`, an openable Roblox place file.
 
+## Field and camera
+
+Edit [the field model](world/Field.model.json) to change the map. Rojo maps it to `Workspace.Field`. The inside faces of the walls and the centers of the red lines are at X and Z ±128 studs. Keep grass beyond the walls so the camera sees ground at the corners. Reconnect Rojo after adding a new service mapping.
+
+Press Play to use the [isometric camera](src/client/controllers/isometric-camera.ts). For native orthographic projection in Studio, enable **File → Beta Features → Orthographic Camera** and restart Studio. [Roblox currently limits orthographic projection to Studio](https://create.roblox.com/docs/workspace/camera). Clients without it keep the same viewing angle in perspective.
+
 ## Project layout
 
 - `src/client/`: client-side TypeScript
+- `src/client/first/`: early join scripts mapped only to ReplicatedFirst. Keep them independent of the runtime in ReplicatedStorage.
 - `src/server/`: server-side TypeScript
 - `src/shared/`: shared TypeScript modules
 - `Packages/` and `ServerPackages/`: Wally-generated dependencies, not committed
@@ -51,4 +58,4 @@ The committed Git hooks are installed by `npm ci` or `npm install` in a Git chec
 
 ## Agent instructions
 
-Read [AGENTS.md](AGENTS.md) before changing the project.
+Read [AGENTS.md](AGENTS.md) and the [architecture contract](ARCHITECTURE.md) before changing the project. The architecture defines server authority, client projections, mobile/tablet UX, asset processing, performance targets, and the mandatory stop-hook review contract.

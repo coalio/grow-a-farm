@@ -1,0 +1,146 @@
+{
+  "ClassName": "Model",
+  "Children": [
+    {
+      "Name": "Grass",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Material": "Grass",
+        "Color": [0.44, 0.72, 0.29],
+        "Size": [512, 4, 512],
+        "CFrame": [0, -2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "Spawn",
+      "ClassName": "SpawnLocation",
+      "Properties": {
+        "Anchored": true,
+        "Neutral": true,
+        "Duration": 0,
+        "CanCollide": false,
+        "CanTouch": false,
+        "CanQuery": false,
+        "CastShadow": false,
+        "Transparency": 1,
+        "Size": [8, 1, 8],
+        "CFrame": [0, -0.5, 0, -1, 0, 0, 0, 1, 0, 0, 0, -1]
+      }
+    },
+    {
+      "Name": "NorthWall",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Transparency": 1,
+        "Size": [264, 52, 4],
+        "CFrame": [0, 22, -130, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "SouthWall",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Transparency": 1,
+        "Size": [264, 52, 4],
+        "CFrame": [0, 22, 130, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "WestWall",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Transparency": 1,
+        "Size": [4, 52, 264],
+        "CFrame": [-130, 22, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "EastWall",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "CanTouch": false,
+        "CastShadow": false,
+        "Transparency": 1,
+        "Size": [4, 52, 264],
+        "CFrame": [130, 22, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "NorthLine",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "CanTouch": false,
+        "CanQuery": false,
+        "CastShadow": false,
+        "Material": "SmoothPlastic",
+        "Color": [0.96, 0.085, 0.07],
+        "Size": [257, 0.1, 1],
+        "CFrame": [0, 0, -128, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "SouthLine",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "CanTouch": false,
+        "CanQuery": false,
+        "CastShadow": false,
+        "Material": "SmoothPlastic",
+        "Color": [0.96, 0.085, 0.07],
+        "Size": [257, 0.1, 1],
+        "CFrame": [0, 0, 128, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "WestLine",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "CanTouch": false,
+        "CanQuery": false,
+        "CastShadow": false,
+        "Material": "SmoothPlastic",
+        "Color": [0.96, 0.085, 0.07],
+        "Size": [1, 0.1, 255],
+        "CFrame": [-128, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    },
+    {
+      "Name": "EastLine",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "CanTouch": false,
+        "CanQuery": false,
+        "CastShadow": false,
+        "Material": "SmoothPlastic",
+        "Color": [0.96, 0.085, 0.07],
+        "Size": [1, 0.1, 255],
+        "CFrame": [128, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+      }
+    }
+  ]
+}
