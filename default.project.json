@@ -1,12 +1,38 @@
 {
   "name": "grow-a-farm",
   "globIgnorePaths": [
+    "out/client/first",
     "**/package.json",
     "**/tsconfig.json",
     "**/*.tsbuildinfo"
   ],
   "tree": {
     "$className": "DataModel",
+    "ReplicatedFirst": {
+      "$className": "ReplicatedFirst",
+      "TS": {
+        "$path": "out/client/first"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true
+      },
+      "Field": {
+        "$path": "world/Field.model.json"
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "Unified",
+        "LightingStyle": "Soft",
+        "PrioritizeLightingQuality": false,
+        "GlobalShadows": true,
+        "Brightness": 2
+      }
+    },
     "ReplicatedStorage": {
       "$className": "ReplicatedStorage",
       "rbxts_include": {
