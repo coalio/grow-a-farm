@@ -29,20 +29,14 @@ jobs:
             echo "Release tags must point to the current master commit."
             exit 1
           }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - uses: paradoxum-games/setup-rokit@v3
         with:
           version: '1.2.0'
           cache: true
-      - name: Install npm toolchain
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+      - run: npm ci
       - run: npm run dependencies
       - run: npm run build
       - name: Publish GitHub Release

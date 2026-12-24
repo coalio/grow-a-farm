@@ -11,7 +11,7 @@ git clone https://github.com/coalio/grow-a-farm.git
 cd grow-a-farm
 git switch develop
 rokit install
-npm install
+npm ci
 npm run dependencies
 npm run build
 ```
@@ -47,7 +47,7 @@ Use Wally for Luau packages; declare any required TypeScript interoperability ty
 - Every commit and PR title must follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), e.g. `feat(ui): add inventory panel`. Use a conventional subject even for a merge commit.
 - Release by merging `develop` into `master` with a conventional merge subject, then create a semantic version tag on that release commit (e.g. `v1.0.0`). GitHub Actions builds and attaches the `.rbxl` file to the GitHub Release.
 
-The committed Git hook is installed by `npm install` in a Git checkout. The independent commit validation workflow checks pushed commits, PR commits, and PR titles. Configure required status checks and PR-only changes on `master` and `develop` in GitHub repository settings; for push-time rejection of nonconforming commit messages on every branch, use a commit-message metadata ruleset if available on the repository's GitHub plan. See `.dev/project-setup/summary.md` for setup status.
+The committed Git hooks are installed by `npm ci` or `npm install` in a Git checkout. The independent commit validation workflow checks pushed commits, PR commits, and PR titles. Configure required status checks and PR-only changes on `master` and `develop` in GitHub repository settings; for push-time rejection of nonconforming commit messages on every branch, use a commit-message metadata ruleset if available on the repository's GitHub plan. Ready-to-apply ruleset payloads and instructions are in [the project setup artifacts](.dev/project-setup/artifacts/README.md). See [the setup task record](.dev/project-setup/summary.md) for what is verified and what remains.
 
 ## Agent instructions
 

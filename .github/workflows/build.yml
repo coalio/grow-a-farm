@@ -23,25 +23,8 @@ jobs:
         with:
           version: '1.2.0'
           cache: true
-      - name: Install npm toolchain
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+      - run: npm ci
       - run: npm run dependencies
-      - name: Capture bootstrap dependency lockfiles
-        shell: bash
-        run: |
-          echo PACKAGE_LOCK_BEGIN
-          base64 -w0 package-lock.json
-          echo
-          echo PACKAGE_LOCK_END
-          echo WALLY_LOCK_BEGIN
-          base64 -w0 wally.lock
-          echo
-          echo WALLY_LOCK_END
       - run: npm run build
       - uses: actions/upload-artifact@v7
         with:
