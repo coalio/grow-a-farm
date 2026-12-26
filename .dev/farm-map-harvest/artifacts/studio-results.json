@@ -1,0 +1,377 @@
+{
+  "desktop": {
+    "render": {
+      "Children": [
+        {
+          "Name": "Opaque",
+          "Sizes": {
+            "Drawcalls": 13,
+            "Triangles": 60265
+          }
+        },
+        {
+          "Name": "UI",
+          "Sizes": {
+            "Drawcalls": 2,
+            "Triangles": 8
+          }
+        },
+        {
+          "Name": "Sky",
+          "Sizes": {
+            "Drawcalls": 6,
+            "Triangles": 56
+          }
+        }
+      ],
+      "Name": "TriangleComposition",
+      "Sizes": {
+        "Drawcalls": 21,
+        "Triangles": 60329
+      }
+    },
+    "carried": 91,
+    "frames": 338,
+    "maxAxis": 39.86945343017578,
+    "patches": 83,
+    "ms": [
+      16.643699258565903,
+      19.10410076379776,
+      22.596299648284912
+    ],
+    "viewport": "1734, 764",
+    "flightFrames": 256,
+    "swings": 11,
+    "quality": "Enum.QualityLevel.Automatic"
+  },
+  "phone": {
+    "render": {
+      "Children": [
+        {
+          "Name": "Opaque",
+          "Sizes": {
+            "Drawcalls": 12,
+            "Triangles": 60577
+          }
+        },
+        {
+          "Name": "UI",
+          "Sizes": {
+            "Drawcalls": 2,
+            "Triangles": 8
+          }
+        },
+        {
+          "Name": "Sky",
+          "Sizes": {
+            "Drawcalls": 6,
+            "Triangles": 56
+          }
+        }
+      ],
+      "Name": "TriangleComposition",
+      "Sizes": {
+        "Drawcalls": 20,
+        "Triangles": 60641
+      }
+    },
+    "carried": 91,
+    "frames": 338,
+    "maxAxis": 37.54045104980469,
+    "patches": 72,
+    "ms": [
+      16.649600118398666,
+      18.640099093317986,
+      22.666500881314278
+    ],
+    "viewport": "705, 338",
+    "flightFrames": 254,
+    "swings": 11,
+    "quality": "Enum.QualityLevel.Level01"
+  },
+  "tablet": {
+    "render": {
+      "Children": [
+        {
+          "Name": "Opaque",
+          "Sizes": {
+            "Drawcalls": 12,
+            "Triangles": 72409
+          }
+        },
+        {
+          "Name": "UI",
+          "Sizes": {
+            "Drawcalls": 2,
+            "Triangles": 8
+          }
+        },
+        {
+          "Name": "Sky",
+          "Sizes": {
+            "Drawcalls": 6,
+            "Triangles": 56
+          }
+        },
+        {
+          "Name": "Shadows",
+          "Sizes": {
+            "Drawcalls": 20,
+            "Triangles": 16146
+          }
+        }
+      ],
+      "Name": "TriangleComposition",
+      "Sizes": {
+        "Drawcalls": 40,
+        "Triangles": 88619
+      }
+    },
+    "carried": 89,
+    "frames": 311,
+    "maxAxis": 44.88346862792969,
+    "patches": 92,
+    "ms": [
+      17.39959977567196,
+      22.121500223875046,
+      23.441599681973457
+    ],
+    "viewport": "1080, 810",
+    "flightFrames": 226,
+    "swings": 11,
+    "quality": "Enum.QualityLevel.Level21"
+  },
+  "final": {
+    "render": {
+      "Children": [
+        {
+          "Name": "Opaque",
+          "Sizes": {
+            "Drawcalls": 13,
+            "Triangles": 61669
+          }
+        },
+        {
+          "Name": "UI",
+          "Sizes": {
+            "Drawcalls": 2,
+            "Triangles": 8
+          }
+        },
+        {
+          "Name": "Sky",
+          "Sizes": {
+            "Drawcalls": 6,
+            "Triangles": 56
+          }
+        }
+      ],
+      "Name": "TriangleComposition",
+      "Sizes": {
+        "Drawcalls": 21,
+        "Triangles": 61733
+      }
+    },
+    "carried": 93,
+    "frames": 338,
+    "maxAxis": 40.280609130859375,
+    "patches": 78,
+    "ms": [
+      16.635099425911903,
+      18.937600776553154,
+      23.2854001224041
+    ],
+    "viewport": "1734, 804",
+    "flightFrames": 255,
+    "swings": 11,
+    "quality": "Enum.QualityLevel.Automatic"
+  },
+  "desktopDeposit": {
+    "transferFrames": 39,
+    "new": 93,
+    "deposited": 93,
+    "old": 0
+  },
+  "phoneDeposit": {
+    "transferFrames": 39,
+    "new": 186,
+    "deposited": 93,
+    "old": 93
+  },
+  "tabletDeposit": {
+    "transferFrames": 39,
+    "new": 279,
+    "deposited": 93,
+    "old": 186
+  },
+  "finalDeposit": {
+    "transferFrames": 39,
+    "new": 93,
+    "deposited": 93,
+    "old": 0
+  },
+  "desktopFallback": {
+    "1": 45.49529266357422,
+    "2": "Enum.ProjectionType.Perspective"
+  },
+  "phoneFallback": {
+    "1": 44.313392639160156,
+    "2": "Enum.ProjectionType.Perspective"
+  },
+  "tabletFallback": {
+    "1": 46.13804626464844,
+    "2": "Enum.ProjectionType.Perspective"
+  },
+  "multiplayer": {
+    "1": true,
+    "2": "PASS 2 owners, 20 unique cells"
+  },
+  "domain": {
+    "assertions": 1326,
+    "centerCut": 12
+  },
+  "stream": "PASS 3 detach/return cycles, stored 93",
+  "fence": "PASS 8 rails and corner gate",
+  "mirror": "1/false,2/true,5/false,6/true",
+  "sound": {
+    "rbxassetid://9114518070": true,
+    "rbxassetid://9120871244": true
+  },
+  "afterReview": {
+    "Multi": {
+      "1": true,
+      "2": "PASS 2 owners, 18 unique cells"
+    },
+    "domain": {
+      "assertions": 1332,
+      "centerCut": 12
+    },
+    "fence": "PASS 8 rails and corner gate",
+    "mirror": "1/false,2/true,5/false,6/true",
+    "route": {
+      "render": {
+        "Children": [
+          {
+            "Name": "Opaque",
+            "Sizes": {
+              "Drawcalls": 13,
+              "Triangles": 61657
+            }
+          },
+          {
+            "Name": "UI",
+            "Sizes": {
+              "Drawcalls": 2,
+              "Triangles": 8
+            }
+          },
+          {
+            "Name": "Sky",
+            "Sizes": {
+              "Drawcalls": 6,
+              "Triangles": 56
+            }
+          }
+        ],
+        "Name": "TriangleComposition",
+        "Sizes": {
+          "Drawcalls": 21,
+          "Triangles": 61721
+        }
+      },
+      "carried": 91,
+      "frames": 338,
+      "maxAxis": 40.37489318847656,
+      "patches": 78,
+      "ms": [
+        16.618600115180016,
+        18.82289908826351,
+        23.377500474452972
+      ],
+      "viewport": "1734, 804",
+      "flightFrames": 251,
+      "swings": 11,
+      "quality": "Enum.QualityLevel.Automatic"
+    },
+    "deposit": {
+      "transferFrames": 39,
+      "new": 93,
+      "deposited": 93,
+      "old": 0
+    },
+    "stream": "PASS 3 detach/return cycles, stored 93",
+    "sound": {
+      "rbxassetid://9114518070": true,
+      "rbxassetid://9120871244": true
+    }
+  },
+  "afterSnapshotReview": {
+    "Multi": {
+      "1": true,
+      "2": "PASS 2 owners, 19 unique cells"
+    },
+    "join": "PASS empty join, no transient effects",
+    "domain": {
+      "assertions": 1344,
+      "centerCut": 12
+    },
+    "fence": "PASS 8 rails and corner gate",
+    "mirror": "0/false,1/true,2/true,5/false,6/false,7/true",
+    "route": {
+      "render": {
+        "Children": [
+          {
+            "Name": "Opaque",
+            "Sizes": {
+              "Drawcalls": 13,
+              "Triangles": 61633
+            }
+          },
+          {
+            "Name": "UI",
+            "Sizes": {
+              "Drawcalls": 2,
+              "Triangles": 8
+            }
+          },
+          {
+            "Name": "Sky",
+            "Sizes": {
+              "Drawcalls": 6,
+              "Triangles": 56
+            }
+          }
+        ],
+        "Name": "TriangleComposition",
+        "Sizes": {
+          "Drawcalls": 21,
+          "Triangles": 61697
+        }
+      },
+      "carried": 92,
+      "frames": 338,
+      "maxAxis": 40.29228210449219,
+      "patches": 78,
+      "ms": [
+        16.645200550556183,
+        19.254300743341446,
+        22.40860089659691
+      ],
+      "viewport": "1734, 804",
+      "flightFrames": 252,
+      "swings": 11,
+      "quality": "Enum.QualityLevel.Automatic"
+    },
+    "deposit": {
+      "transferFrames": 39,
+      "new": 93,
+      "deposited": 93,
+      "old": 0
+    },
+    "stream": "PASS 3 detach/return cycles, stored 93",
+    "sound": {
+      "rbxassetid://9114518070": true,
+      "rbxassetid://9120871244": true
+    }
+  }
+}

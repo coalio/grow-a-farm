@@ -1,3 +1,9 @@
-import { GAME_NAME } from "shared/config";
+import { startFarmSession } from "./infrastructure/farm-session";
+import { buildFarm } from "./world/farm";
 
-print(`[${GAME_NAME}] Server initialized`);
+const farm = buildFarm();
+const stop = startFarmSession(farm.soil);
+script.Destroying.Once(() => {
+  stop();
+  farm.root.Destroy();
+});
