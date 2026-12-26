@@ -30,9 +30,15 @@ Open a place in Studio and connect it to the Rojo server. The build command prod
 
 ## Field and camera
 
-Edit [the field model](world/Field.model.json) to change the map. Rojo maps it to `Workspace.Field`. The inside faces of the walls and the centers of the red lines are at X and Z ±128 studs. Keep grass beyond the walls so the camera sees ground at the corners. Reconnect Rojo after adding a new service mapping.
+Edit [the field model](world/Field.model.json) to change the ground, spawn and map limits. Rojo maps it to `Workspace.Field`. The inside faces of the walls and the centers of the red lines are at X and Z ±128 studs. Keep grass beyond the walls so the camera sees ground at the corners. Reconnect Rojo after adding a new service mapping.
 
 Press Play to use the [isometric camera](src/client/controllers/isometric-camera.ts). For native orthographic projection in Studio, enable **File → Beta Features → Orthographic Camera** and restart Studio. [Roblox currently limits orthographic projection to Studio](https://create.roblox.com/docs/workspace/camera). Clients without it keep the same viewing angle in perspective.
+
+### Wheat harvesting
+
+Press Play and follow the straight path from spawn to the gate centered on the east side of the 36 × 36 stud field. The server harvests ripe wheat in range of the hoe every swing. Walk back through the gate and step sideways onto the dashed wheat pad to deposit the entire load. The path itself never deposits wheat. Wheat regrows after 20 seconds. The field is shared. Carried and stored counts are private to each player and last until they leave the server.
+
+[Field dimensions and placement](src/shared/definitions/farm.ts) use world X/Z coordinates. The [server builder](src/server/world/farm.ts) creates the fenced bed, path and delivery area at runtime. [Tool definitions and regrowth](src/server/domain/harvest.ts) are server-owned. Client presentation renders nearby plants, swings, counts and transfers. Each stack shows up to 18 bundles while the counts continue to increase.
 
 ## Project layout
 
