@@ -4,7 +4,8 @@
     "out/client/first",
     "**/package.json",
     "**/tsconfig.json",
-    "**/*.tsbuildinfo"
+    "**/*.tsbuildinfo",
+    "node_modules/@rbxts/lunit"
   ],
   "tree": {
     "$className": "DataModel",
@@ -44,6 +45,9 @@
           "$className": "Folder",
           "@rbxts": {
             "$path": "node_modules/@rbxts"
+          },
+          "@flamework": {
+            "$path": "node_modules/@flamework"
           }
         }
       },

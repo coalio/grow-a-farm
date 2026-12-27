@@ -1,9 +1,5 @@
-import { startFarmSession } from "./infrastructure/farm-session";
-import { buildFarm } from "./world/farm";
+import { Flamework } from "@flamework/core";
 
-const farm = buildFarm();
-const stop = startFarmSession(farm.soil);
-script.Destroying.Once(() => {
-  stop();
-  farm.root.Destroy();
-});
+Flamework.addPaths("src/server/services");
+Flamework.addPaths("src/server/infrastructure");
+Flamework.ignite();

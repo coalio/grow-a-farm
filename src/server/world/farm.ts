@@ -1,5 +1,7 @@
-import { plantPosition, wheatField } from "shared/definitions/farm";
-import { Geometry, group } from "shared/world/geometry";
+import { fieldKey, padTag, soilTag } from "shared/contracts/field";
+import { FieldDefinition, FieldId } from "shared/definitions/farm";
+import { Geometry, group } from "shared/geometry/geometry";
+import { Grid } from "shared/math/grid";
 
 function fence(g: Geometry, x: number, z: number, length: number, yaw = 0) {
   const line = g.child("Rails", x, 0, z, yaw);
@@ -12,16 +14,16 @@ function fence(g: Geometry, x: number, z: number, length: number, yaw = 0) {
   for (const y of [0.68, 1.82]) line.wood("c37c43", 0, y, 0, length, 0.44, 0.3, CFrame.identity, true);
 }
 
-export function buildFarm() {
-  const root = new Instance("Folder");
-  root.Name = "Farm";
-  const g = new Geometry(group(root, "Crops"));
-  const { x, z, columns, rows, spacing, gateWidth, storage } = wheatField;
-  const w = columns * spacing, d = rows * spacing;
+function buildField(root: Folder, field: FieldDefinition) {
+  const g = new Geometry(group(root, field.id));
+  const grid = new Grid(field);
+  const { x, z, rows, spacing, gateWidth, storage, pathLength } = field;
+  const { width: w, depth: d } = grid;
   const soil = g.box("Soil", "73402c", x, 0, z, w, 0.25, d, CFrame.identity, Enum.Material.Ground);
-  soil.AddTag(wheatField.tag);
+  soil.SetAttribute(fieldKey, field.id);
+  soil.AddTag(soilTag);
   for (let i = 0; i < rows; i++) {
-    g.box("Ridge", "965638", x, 0.13, plantPosition(i * columns).Z, w, 0.16, spacing * 0.78,
+    g.box("Ridge", "965638", x, 0.13, grid.position(i * field.columns).Z, w, 0.16, spacing * 0.78,
       CFrame.identity, Enum.Material.Ground);
   }
 
@@ -35,11 +37,20 @@ export function buildFarm() {
 
   // Run straight from the soil through the gate to a square end around spawn.
   const pathWidth = gateWidth - 1;
-  const endX = pathWidth / 2;
+  const endX = entrance + pathLength;
   g.box("Path", "d9a365", (entrance + endX) / 2, 0, z, endX - entrance, 0.1, pathWidth,
     CFrame.identity, Enum.Material.Sand);
   const pad = g.box("Delivery", "855333", storage.x, 0.085, storage.z, storage.size, 0.09, storage.size);
-  pad.AddTag(storage.tag);
+  pad.SetAttribute(fieldKey, field.id);
+  pad.AddTag(padTag);
+  return soil;
+}
+
+export function buildFarm(fields: readonly FieldDefinition[]) {
+  const root = new Instance("Folder");
+  root.Name = "Farm";
+  const soils = new Map<FieldId, BasePart>();
+  for (const field of fields) soils.set(field.id, buildField(root, field));
   root.Parent = game.Workspace;
-  return { root, soil };
+  return { root, soils };
 }

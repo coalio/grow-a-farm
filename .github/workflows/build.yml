@@ -25,7 +25,9 @@ jobs:
           cache: true
       - run: npm ci
       - run: npm run dependencies
+      - run: npm test
       - run: npm run build
+      - run: npm run test:place
       - uses: actions/upload-artifact@v7
         with:
           name: grow-a-farm-place

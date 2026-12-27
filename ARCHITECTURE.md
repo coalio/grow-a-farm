@@ -18,72 +18,45 @@ No feature is complete merely because it functions on a powerful development PC.
 
 ### Current implementation versus target architecture
 
-The current scaffold uses strict TypeScript, roblox-ts, Wally, Rokit, Rojo, and GitHub Actions. It has client/server/shared entry points and produces a place file. The subsystem directories, replication protocol, persistence layer, automated profiling fixtures, and Lune optimization pipeline described here are target requirements, not existing features. Introduce them incrementally as required; do not pre-create empty abstractions or claim unimplemented optimizations are active.
+The playable map has one shared wheat field. The server assigns each player a field, validates movement, harvests crops and deposits inventory. Clients render streamed fields and private quantities. Strict TypeScript compiles through roblox-ts and the Flamework transformer. Rojo builds the place. Wally manages Luau packages, npm manages TypeScript dependencies and Rokit pins the command-line tools.
+
+Automated tests use Lunit and Lune. Persistence, client-submitted gameplay commands and the asset optimization stage in section 7 remain future work. Introduce those systems only when needed and keep the release gates below.
 
 The game is a Roblox place (`.rbxl`). A standalone reusable model would be an `.rbxm`. A model file is not a substitute for an entire game place.
 
 ## 2. Runtime architecture and dependency direction
 
-Roblox is a multiplayer client-server runtime. Separate the authoritative simulation and private state from its presentation and player-specific projections.
+**Organize by runtime, then layer, then feature.** For example, farming rules live in `server/domain/farming` and farming workflows live in `server/services/farming`. A module should have one reason to change. Keep an entity's state on the entity, an instance's resources on its component, and coordination in a service or controller.
 
-```text
-Client input / UI
-        |
-        v
-Client controller --> typed network gateway
-                            |
-                       request / intent
-                            |
-                            v
-                 Server remote handler
-                            |
-                 application workflow/service
-                            |
-                      domain rules
-                            |
-                  repository / adapters
-                            |
-                 authoritative state & effects
-                            |
-             scoped snapshot / versioned deltas
-                            v
-                  client mirror / store
-                            |
-                  selectors / presentation
-                            v
-                           UI
-```
+### 2.1 Source organization and allowed dependencies
 
-Arrows describe communication, not permission to bypass the layers. Portable domain logic must not depend on UI or the transport; infrastructure must not contain game policy.
+Paths below are relative to `src/`. Read the last column as the allowed direction of imports within the game. Modules may use peers in the same layer through their public interfaces. Keep the graph acyclic. Add a directory only when there is code for it.
 
-### 2.1 Source organization
+| Layer | Responsibility | May depend on |
+|---|---|---|
+| `server/domain` | Crop rules, movement, tools and item ledgers | Domain, public types, definitions and math |
+| `server/services` | Assignments, authorization, application transactions | Domain, application services, public definitions and math |
+| `server/infrastructure` | Player and character lifecycle, clock, scheduler and platform adapters | Public services, network and world adapters |
+| `server/network` | Projection delivery and future validated request routing | Contracts, definitions and public service APIs |
+| `server/world` | Physical construction, collision, tags and placement | Shared geometry, math, definitions and field metadata keys |
+| `client/controllers` | Coordinate input, camera, mirrors, effects and views | Client gateways, state, presentation, UI and public definitions |
+| `client/components` | Attach one behavior per tagged instance and release it on removal | Controllers, gateways, state, presentation, UI and public metadata |
+| `client/network` | Subscribe, read, decode and validate | Shared contracts and public definitions |
+| `client/state` | Reconcile revisions, retain projections and expose selectors | Shared value contracts, definitions and math |
+| `client/presentation` | Render models, sound and motion from supplied values | UI primitives, geometry, math and public types |
+| `client/ui` | Reusable labels, markers, layout and interaction feedback | UI primitives and public types |
+| `shared/definitions`, `shared/math` | Public catalogs, layout and grid calculations | Other portable definitions and math |
+| `shared/contracts` | Serializable projections, keys, codecs and validators | Public definitions and portable math |
+| `shared/geometry` | Instance-building helpers for both runtimes | Engine datatypes and public definitions |
 
-Use the existing Rojo mapping and add feature modules when necessary. The following is an illustrative target organization, not a mandate to create directories before they have a purpose.
+**Composition roots.** The server and client entry points register their own Flamework paths and ignite once. The client also starts the camera and contact shadow. The independent `client/first` loading script runs from ReplicatedFirst before the ordinary runtime arrives. It MUST remain self-contained.
 
-| Location | Responsibility |
-|---|---|
-| `src/server/main.server.ts` | Server composition root: initialize dependencies, register handlers, start/stop systems. No gameplay implementation here. |
-| `src/server/domain/` | Authoritative domain rules, invariants, entities/value types, calculations and state transitions. |
-| `src/server/services/` | Application workflows/use cases; coordinate domain rules, repositories, and authorized effects. |
-| `src/server/network/` | Remote registration, runtime validation, rate limits, command routing, response/projection delivery. |
-| `src/server/infrastructure/` | Roblox service adapters, persistence, platform integration, scheduling/clock implementations. |
-| `src/client/main.client.ts` | Client composition root. |
-| `src/client/controllers/` | Input, navigation, command submission, synchronization and presentation orchestration. |
-| `src/client/network/` | Typed client gateway, snapshot/delta reconciliation, request correlation. |
-| `src/client/state/` | Read-only authoritative mirror, local UI state, selectors and subscriptions. |
-| `src/client/ui/` | Reusable view components, adaptive layouts, design tokens, accessibility and interaction feedback. |
-| `src/shared/contracts/` | Serializable request, result, projection, error and event contracts plus runtime validators where safe. |
-| `src/shared/definitions/` | Non-sensitive public IDs, immutable presentation metadata and configuration. |
-| `src/shared/util/` | Pure, environment-independent utility functions. |
-| `tools/build/` | Offline development/build tooling, including Lune asset processing. Not synchronized into the game. |
-| `.dev/<slug>/` | Task summary, research, decisions, tests, profiling evidence and task artifacts. |
-
-Organize substantial systems into cohesive feature modules instead of accumulating monolithic services. For example, a crop feature can have its own domain, service, and transport modules under the appropriate layers; folder names may evolve while the dependency boundaries remain.
+**Framework boundary.** Use [Flamework constructor injection](https://flamework.fireboltofdeath.dev/docs/guides/dependencies/) for dependencies between managed classes. Avoid global lookups with `Dependency<T>()`. Flamework services and controllers are singletons. Create ordinary TypeScript instances for individual players, fields and inventories. Keep constructors free of asynchronous startup work. [OnStart callbacks can overlap](https://flamework.fireboltofdeath.dev/docs/guides/lifecycle-events/), so accept either registration order and read current state upon attachment.
 
 ### 2.2 Dependency rules
 
 - Server transport calls application services, which execute domain logic and use repository/adapter interfaces. Transport handlers MUST NOT perform game transactions or directly access a DataStore.
-- Domain logic SHOULD be deterministic and independently testable; accept explicit clock/random inputs when behavior depends on them. A service owns the coordination of a transaction, including validation and state mutation. Avoid circular dependencies, implicit globals, and service locators scattered throughout features.
+- Domain logic MUST remain independent of Flamework, live Roblox services, transport and UI. It SHOULD be deterministic and independently testable. Always accept explicit clock/random inputs when behavior depends on them. A service owns the coordination of a transaction, including validation and state mutation. Avoid circular dependencies, implicit globals, and service locators scattered throughout features.
 - Infrastructure adapts Roblox APIs. It MUST NOT decide prices, rewards, permissions, ownership, growth outcomes, or other policy.
 - Client UI renders derived state and emits user intentions via controllers. Views MUST NOT call gameplay remotes directly or mutate the authoritative mirror; they MAY manage local presentation concerns such as focus, scroll position, modal state, and animation.
 - Client controllers use an explicit gateway and state projections. Do not duplicate network logic (or retry policy) in each screen.
@@ -92,13 +65,43 @@ Organize substantial systems into cohesive feature modules instead of accumulati
 - Depend on narrow, typed interfaces across module boundaries; minimize mutable exported objects and undocumented side effects. Production code is strict TypeScript. Avoid `any`, unchecked casts, and unhandled promises/tasks at trust boundaries.
 - No giant central "game manager" that owns unrelated responsibilities. Establish one owner and lifecycle for each service. Extract abstractions when they solve demonstrated duplication or lifecycle issues, not merely to add layers.
 
+### 2.3 How harvesting works
+
+```text
+Player lifecycle and position samples
+    FarmRuntime → FarmService → FieldRegistry → HarvestSession
+                                                   ├─ Farmer and tool
+                                                   ├─ CropField and Grid
+                                                   └─ ItemStock
+    FarmProjection receives the resulting change
+        ├─ Public soil flags → FieldComponent → FieldRenderer
+        └─ Private stock → gateway → StockMirror → InventoryController
+                                                      ├─ carried and stored stacks
+                                                      ├─ swing and sound
+                                                      └─ assigned DeliveryComponent
+```
+
+1. **Assign once.** `FarmService.join` chooses a field from the world layout. Today every player gets the first field. `FieldRegistry` creates one `CropField` per unique ID and one `HarvestSession` per user ID. Joining twice returns the same assignment. A different assignment requires release first. The client never chooses the target.
+2. **Sample and mutate.** One server heartbeat checks due regrowth and samples live characters at most 10 times per second. `HarvestSession.sample(position, now)` can only address its assigned field. `Farmer` checks travel, altitude, tool and cooldown. The bed owns cell claims and deadlines. The session credits successful cuts or deposits the carried quantity on the assigned pad. These mutations do not yield. Inventory tracks the player's item totals independently of cell identity. Respawning resets travel history and preserves inventory. Leaving releases the session.
+3. **Project.** Public cut state is scoped by the soil instance and zero-based cell index. The server sets `FieldId` on each tagged soil and pad. The owner's PlayerGui receives `AssignedFieldId` and `FarmStockV1_<item>`. The latter atomically replaces revision, carried amount, stored amount, action and optional visual origin indices. Drop origin hints if they would exceed 256 bytes. A missing GUI does not suspend simulation. A replacement GUI gets a fresh snapshot.
+4. **Reconcile.** Subscribe before reading the assignment and then subscribe before reading that item's stock. This handles either arrival order. Validate hints against the assigned grid. Ignore malformed, stale and duplicate revisions. Every valid stock value replaces the complete totals, so gaps can recover immediately. Only a contiguous live change may trigger a sound or motion. A first observation, snapshot or gap updates quantities silently. A future delta protocol must meet section 3.3.
+5. **Render.** Use [tagged Flamework components](https://flamework.fireboltofdeath.dev/docs/additional-modules/components/configuration/) for `CropSoil` and `CropDelivery`. Each watches its own ID and cleans up subscriptions, queued work, models and effects on removal. Only the assigned marker displays the private count. Remounting restores it from the mirror. Unloading a view cannot delete server state or another field's visuals.
+
+**Performance ownership.** Server work per pass scales with fields, outstanding cut cells and live players. A swing checks a local bounding rectangle of at most 16 candidates at the current radius and spacing. The client checks visible patches on camera or membership changes at up to 5 Hz. A single scheduler across all fields adds and retires up to three 3×3 patches each per heartbeat. It caps falls at 24. Flights and each visible stack are capped at 18. Numeric inventory is independent of those presentation limits. Profile larger layouts before increasing these budgets.
+
+### 2.4 Extending the game
+
+- **Add another field.** Append a unique `FieldDefinition` to [the layout](src/shared/definitions/layout.ts). Set its X/Z center, dimensions, spacing, east gate, approach length and separate pad. Keep the geometry on the isometric grid without overlapping interaction zones. Choose who receives the ID in `FarmService.join`. Exercise [the two-field fixture](tests/integration/build-fields.luau) and test access from both sides. The world builder, grid math, renderer and inventory consume parameters.
+- **Add a compatible crop.** Register its public item, crop and tool IDs in the definitions. Supply its server tool requirement and regrowth duration in the crop rule catalog. Register plant, bundle and icon factories in [the presentation catalog](src/client/presentation/crops/catalog.ts). Select it in the layout. A different growth mechanic gets a domain rule and tests. Keep crop-specific branches out of gateways, controllers and visibility calculations.
+- **Add an action.** Define the intent and result in shared contracts. Route client input through a controller and gateway. Validate and rate-limit the request on the server, call a service and publish only the permitted projection. Automatic harvesting currently needs no inbound remote.
+
 ## 3. Authority, networking, and replication
 
 ### 3.1 The server is authoritative
 
 The server is the source of truth for economy, inventory, crop lifecycle, plot ownership, progression, unlocks, transactions, rewards, permissions, persistent data, and every state transition with a gameplay consequence.
 
-The client sends **intent**, not results. For example, a harvest command identifies a plot/crop and its request ID. The server resolves the actual entity, verifies that the player is permitted to harvest it, determines readiness from the server's time and domain state, computes rewards, atomically applies changes, and returns the authorized result. Do not accept a client-provided reward amount, price, balance, cooldown completion, ownership flag, growth timestamp, or purported new canonical state.
+For client-initiated actions the client sends **intent**. For example, a future explicit harvest command identifies a plot/crop and its request ID. The server resolves the actual entity, verifies that the player is permitted to harvest it, determines readiness from the server's time and domain state, computes rewards, atomically applies changes, and returns the authorized result. Do not accept a client-provided reward amount, price, balance, cooldown completion, ownership flag, growth timestamp, or purported new canonical state.
 
 The client receives a **mirror**, not ownership of authoritative state. A mirror is a minimal, authorized projection of relevant state, not a serialization of the entire server memory. A player's personal inventory and other private projections MUST be sent only to that player; public world representations MAY be replicated to the relevant players. Use server-created Workspace instances for shared physical presence where appropriate, but do not infer permission or canonical gameplay state from a client-side instance.
 
@@ -259,7 +262,7 @@ A batching pass can worsen performance if it produces large unique meshes, destr
 
 ### 7.3 Required build pipeline
 
-The existing npm build compiles TypeScript and invokes Rojo. Introduce the following pipeline as a dedicated task **before the first gameplay/world-content release**; permit a reported, auditable no-op when the content contains no eligible candidates. Do not treat the current unoptimized scaffold as already satisfying the optimization stage.
+The existing npm build compiles TypeScript and invokes Rojo. Introduce the following pipeline as a dedicated task **before the first gameplay/world-content release**; permit a reported, auditable no-op when the content contains no eligible candidates. The existing Lune tests and fixture builder do not implement the optimization stage.
 
 ```text
 Versioned sources + Wally deps + asset catalog + prebaked replacements
@@ -318,6 +321,17 @@ Use appropriate engine tools:
 - Record measurements before and after changes, same scene/route/content count and comparable conditions. Change one variable when investigating. Use multiple runs and note variance; a single smooth screenshot or FPS number is not sufficient evidence.
 
 ### 8.2 Automated and manual quality gates
+
+Both build and release workflows MUST run `npm test` before building and `npm run test:place` on the production place before uploading or publishing. Commit validation remains independent.
+
+| Check | Evidence |
+|---|---|
+| `npm run check:architecture` | [dependency-cruiser](.dependency-cruiser.cjs) checks resolved imports, including type-only edges, cycles, runtime boundaries and private modules. [ESLint](eslint.config.mjs) flags engine globals in portable code, service locator imports and camera or replication access in views. |
+| `npm run test:unit` | Lunit executes isolated roblox-ts output through Lune. Tests include field assignment, duplicate claims, regrowth, item conservation and mirror reconciliation. |
+| `npm run test:place` | Lune opens the built place, checks entry points and framework mounts, and rejects test packages and fixtures. |
+| [Studio suite](tests/README.md) | Engine behavior, remounts, assignment privacy, multi-client gameplay and frame samples. A simulated detach is distinct from a real memory-driven eviction. |
+
+Static checks cannot establish transaction correctness, indirect engine access, ownership, resource cleanup or performance. Review these through the call paths and measurements in section 9. Keep reusable tests under `tests/`, outside production mappings. Store task-specific experiments, measurements and results under `.dev/<slug>/artifacts/` and summarize them in the task record. Reserve `tools/build/` for reusable offline asset processing in section 7.
 
 - Compile with roblox-ts using strict project configuration. Keep Wally/npm lockfiles and Rokit versions pinned. Run build and relevant automated checks; generated place/model output is not manually edited or committed as source.
 - Test domain rules (including edge cases, timestamps, bounds), validation/contracts (wrong types, malformed IDs, NaN, oversized payloads, spam), service flows (authorization, insufficient resources, duplicate/reordered requests), projection reconciliation (stale/missing deltas, reload), and persistence when present. Use a suitable test harness; offline Lune tests are useful for pure logic/build processing but cannot substitute for Studio integration tests.
@@ -397,7 +411,12 @@ These primary sources informed the architecture. The concrete device budgets, mo
 - [MeshPart](https://create.roblox.com/docs/reference/engine/classes/MeshPart)
 - [Studio testing modes](https://create.roblox.com/docs/studio/testing-modes)
 
-### Toolchain
+### Architecture and toolchain
+
+- [Ports and adapters, Alistair Cockburn](https://alistair.cockburn.us/hexagonal-architecture/) — isolating application logic for testing
+- [Roblox laser tag sample](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/implement-blasters) — one mechanic with configuration-driven variants
+- [Flamework installation](https://flamework.fireboltofdeath.dev/docs/installation/) and [component lifecycle](https://github.com/rbxts-flamework/components/blob/master/src/components.ts)
+- [Lunit](https://github.com/brandondkong/lunit) and [dependency-cruiser rules](https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md)
 
 - [roblox-ts documentation](https://roblox-ts.com/docs/)
 - [Rojo documentation](https://rojo.space/docs/)

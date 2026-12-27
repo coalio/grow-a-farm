@@ -1,14 +1,9 @@
-import { wheatField } from "shared/definitions/farm";
 import { ItemId } from "shared/definitions/items";
 
 // One engine-replicated property per item on the owner's PlayerGui. Every
 // change replaces both counts atomically. Cell IDs are optional visual hints.
 export function stockKey(id: ItemId) {
   return `FarmStockV1_${id}`;
-}
-
-export function cutKey(index: number) {
-  return `Cut${index}`;
 }
 
 export interface Stock {
@@ -20,10 +15,13 @@ export interface Stock {
 }
 
 export function encodeStock(stock: Stock) {
-  return [stock.revision, stock.carried, stock.stored, stock.action, ...stock.cells].join(",");
+  const header = [stock.revision, stock.carried, stock.stored, stock.action].join(",");
+  if (stock.cells.isEmpty()) return header;
+  const encoded = header + "," + stock.cells.join(",");
+  return encoded.size() <= 256 ? encoded : header;
 }
 
-export function readStock(value: unknown): Stock | undefined {
+export function readStock(value: unknown, cellCount: number): Stock | undefined {
   if (!typeIs(value, "string") || value.size() > 256) return;
   const values = new Array<number>();
   const words = value.split(",");
@@ -33,7 +31,7 @@ export function readStock(value: unknown): Stock | undefined {
   for (const word of words) {
     const n = tonumber(word);
     if (n === undefined || !(n >= 0 && n < math.huge && n % 1 === 0)) return;
-    if (values.size() >= 3 && n >= wheatField.columns * wheatField.rows) return;
+    if (values.size() >= 3 && n >= cellCount) return;
     values.push(n);
   }
   if (action !== "harvest" && values.size() !== 3) return;

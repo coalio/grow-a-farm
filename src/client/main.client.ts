@@ -1,11 +1,12 @@
-import { startContactShadow } from "./presentation/shadow";
-import { startHarvest } from "./controllers/harvest";
+import { Flamework } from "@flamework/core";
 import { GAME_NAME } from "shared/config";
-import { startIsometricCamera } from "./controllers/isometric-camera";
+import { startIsometricCamera } from "./controllers/camera/isometric-camera";
+import { startContactShadow } from "./presentation/effects/shadow";
+import { overSoil } from "./state/fields";
 
-const stopCamera = startIsometricCamera();
-script.Destroying.Once(stopCamera);
-script.Destroying.Once(startContactShadow());
-script.Destroying.Once(startHarvest());
-
+script.Destroying.Once(startIsometricCamera());
+script.Destroying.Once(startContactShadow(overSoil));
+Flamework.addPaths("src/client/controllers");
+Flamework.addPaths("src/client/components");
+Flamework.ignite();
 print(`[${GAME_NAME}] Client initialized`);

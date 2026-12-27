@@ -1,33 +1,7 @@
 import { quantity } from "./quantity";
+import { rounded } from "./rounded";
 
-const white = Color3.fromHex("fffaf0");
-const gold = Color3.fromHex("ffcb36");
-
-function rounded(parent: Instance, x: number, y: number, w: number, h: number, angle: number, color = white) {
-  const frame = new Instance("Frame");
-  frame.BorderSizePixel = 0;
-  frame.BackgroundColor3 = color;
-  frame.AnchorPoint = new Vector2(0.5, 0.5);
-  frame.Size = UDim2.fromOffset(w, h);
-  frame.Position = UDim2.fromOffset(x, y);
-  frame.Rotation = angle;
-  const corner = new Instance("UICorner");
-  corner.CornerRadius = new UDim(0.5, 0);
-  corner.Parent = frame;
-  frame.Parent = parent;
-}
-
-function wheatIcon(parent: Instance) {
-  rounded(parent, 128, 142, 9, 119, 0, gold);
-  for (let i = 0; i < 3; i++) {
-    for (const s of [-1, 1]) {
-      rounded(parent, 128 + s * 21, 99 + i * 32, 23, 49, s * 43, gold);
-    }
-  }
-  rounded(parent, 128, 65, 24, 46, 0, gold);
-}
-
-export function deliveryMarker(pad: BasePart) {
+export function deliveryMarker(pad: BasePart, icon: (parent: Instance) => void) {
   const surface = new Instance("SurfaceGui");
   surface.Name = "DeliveryMarker";
   surface.Face = Enum.NormalId.Top;
@@ -52,12 +26,20 @@ export function deliveryMarker(pad: BasePart) {
       }
     }
   }
-  wheatIcon(surface);
+  icon(surface);
   surface.Parent = pad;
 
-  const count = quantity(pad, "WheatStored", new Vector3(4.44, 0.25, 4.44));
+  const count = quantity(pad, "Stored", new Vector3(4.44, 0.25, 4.44));
+  count.Visible = false;
   return {
-    show: (amount: number) => { count.Text = tostring(amount); },
+    show: (amount?: number) => {
+      count.Visible = true;
+      count.Text = amount === undefined ? "…" : tostring(amount);
+    },
+    hide: () => {
+      count.Visible = false;
+      count.Text = "…";
+    },
     destroy: () => {
       count.Parent?.Destroy();
       surface.Destroy();

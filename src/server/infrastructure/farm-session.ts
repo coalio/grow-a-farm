@@ -1,55 +1,71 @@
-import { cutKey, encodeStock, stockKey } from "shared/contracts/harvest";
-import { wheatField } from "shared/definitions/farm";
-import { WheatBed } from "../domain/harvest";
-import { Farmer } from "../services/harvesting";
+import { OnStart, Service } from "@flamework/core";
+import { FarmProjection } from "../network/farm-projection";
+import { FarmService } from "../services/farming/farm-service";
+import { buildFarm } from "../world/farm";
 
-const Players = game.GetService("Players");
-const RunService = game.GetService("RunService");
+interface PlayerBinding {
+  readonly session: ReturnType<FarmService["join"]>;
+  character?: Model;
+  gui?: PlayerGui;
+}
 
-export function startFarmSession(soil: Part) {
-  const bed = new WheatBed();
-  const sessions = new Map<Player, { farmer: Farmer; character?: Model; gui?: PlayerGui }>();
-  function join(player: Player) {
-    sessions.set(player, { farmer: new Farmer() });
+@Service()
+export class FarmRuntime implements OnStart {
+  constructor(private readonly farm: FarmService) {}
+
+  onStart() {
+    const players = game.GetService("Players");
+    const world = buildFarm(this.farm.layout);
+    const projection = new FarmProjection(world.soils);
+    const bindings = new Map<Player, PlayerBinding>();
+    const join = (player: Player) => {
+      if (!bindings.has(player)) bindings.set(player, { session: this.farm.join(player.UserId) });
+    };
+    const leave = (player: Player) => {
+      const binding = bindings.get(player);
+      if (binding?.gui) projection.clear(binding.gui, binding.session.snapshot().id);
+      this.farm.leave(player.UserId);
+      bindings.delete(player);
+    };
+    const added = players.PlayerAdded.Connect(join);
+    const leaving = players.PlayerRemoving.Connect(leave);
+    for (const player of players.GetPlayers()) join(player);
+
+    const ready = (id: string, index: number) => projection.ready(id, index);
+    let nextCheck = 0;
+    const update = game.GetService("RunService").Heartbeat.Connect(() => {
+      const now = os.clock();
+      if (now < nextCheck) return;
+      nextCheck = now + 0.1;
+      this.farm.regrow(now, ready);
+      for (const [player, binding] of bindings) {
+        const { session } = binding;
+        const gui = player.FindFirstChildOfClass("PlayerGui");
+        if (gui !== binding.gui) {
+          binding.gui = gui;
+          if (gui) projection.publish(gui, session.fieldId, session.snapshot());
+        }
+        const character = player.Character;
+        if (binding.character !== character) {
+          binding.character = character;
+          session.respawn();
+        }
+        const humanoid = character?.FindFirstChildOfClass("Humanoid");
+        const root = humanoid?.RootPart;
+        if (!root || !humanoid || humanoid.Health <= 0 || !root.IsDescendantOf(game.Workspace)) continue;
+        const change = session.sample(root.Position, now);
+        if (change) projection.publish(gui, session.fieldId, change);
+      }
+    });
+
+    const stop = () => {
+      added.Disconnect();
+      leaving.Disconnect();
+      update.Disconnect();
+      for (const [player] of bindings) leave(player);
+      world.root.Destroy();
+    };
+    script.Destroying.Once(stop);
+    game.BindToClose(stop);
   }
-  const added = Players.PlayerAdded.Connect(join);
-  const leaving = Players.PlayerRemoving.Connect((player) => sessions.delete(player));
-  for (const player of Players.GetPlayers()) join(player);
-
-  let nextCheck = 0;
-  const update = RunService.Heartbeat.Connect(() => {
-    const now = os.clock();
-    if (now < nextCheck) return;
-    nextCheck = now + 0.1;
-    bed.regrow(now, (index) => soil.SetAttribute(cutKey(index), undefined));
-    for (const [player, session] of sessions) {
-      const gui = player.FindFirstChildOfClass("PlayerGui");
-      if (!gui) continue;
-      if (gui !== session.gui) {
-        const initial = session.farmer.snapshot();
-        gui.SetAttribute(stockKey(initial.id), encodeStock(initial));
-        session.gui = gui;
-      }
-      const character = player.Character;
-      if (session.character !== character) {
-        session.character = character;
-        session.farmer.respawn();
-      }
-      const humanoid = character?.FindFirstChildOfClass("Humanoid");
-      const root = humanoid?.RootPart;
-      if (!root || !humanoid || humanoid.Health <= 0 || !root.IsDescendantOf(game.Workspace)) continue;
-      const change = session.farmer.sample(bed, root.Position, now);
-      if (!change) continue;
-      for (const index of change.cells) soil.SetAttribute(cutKey(index), true);
-      gui.SetAttribute(stockKey(change.id), encodeStock(change));
-    }
-  });
-
-  return () => {
-    added.Disconnect();
-    leaving.Disconnect();
-    update.Disconnect();
-    for (const [player] of sessions) player.FindFirstChildOfClass("PlayerGui")?.SetAttribute(stockKey(wheatField.item), undefined);
-    sessions.clear();
-  };
 }
