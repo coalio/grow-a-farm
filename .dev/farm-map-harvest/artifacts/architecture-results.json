@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-26",
+  "baselineCommit": "1d302c8",
+  "environment": "Windows Roblox Studio 0.751.0.7511605, desktop Automatic, default local networking, fresh Play runs. Studio totals include editor overhead.",
+  "method": "Scripted walk from spawn to field center with harvest.client.luau. ms gives PreRender p50, p95 and p99. patches counts the primary field. The first walk in each group continues to the delivery pad. Rest samples use three seconds of Heartbeat and point-in-time Stats. Short smoke checks only.",
+  "baseline": {
+    "join": "PASS empty join, no transient effects",
+    "runs": [
+      {
+        "carried": 30,
+        "frames": 134,
+        "ms": [
+          16.762100160121918,
+          17.84209907054901,
+          17.990300431847572
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 44,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 14,
+          "Triangles": 31765
+        },
+        "total": {
+          "Drawcalls": 29,
+          "Triangles": 45196
+        },
+        "postDepositClient": {
+          "memoryMb": 2703.92578125,
+          "instances": 65060,
+          "recvKbps": 0.4509141743183136
+        }
+      },
+      {
+        "carried": 30,
+        "frames": 133,
+        "ms": [
+          16.67740009725094,
+          18.007099628448486,
+          18.301300704479218
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 40,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31693
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45124
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.4474319517612457,
+          "recvKbps": 0.3908027112483978,
+          "memoryMb": 2665.51953125,
+          "heartbeatP95": 18.003221601247787,
+          "instances": 65062
+        }
+      },
+      {
+        "carried": 28,
+        "frames": 134,
+        "ms": [
+          16.688600182533264,
+          18.05409975349903,
+          18.296999856829643
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 46,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31753
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45184
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.4357653558254242,
+          "recvKbps": 0.37921854853630066,
+          "memoryMb": 2746.4765625,
+          "heartbeatP95": 18.01409386098385,
+          "instances": 65063
+        }
+      }
+    ],
+    "deposit": {
+      "transferFrames": 39,
+      "new": 30,
+      "deposited": 30,
+      "old": 0
+    },
+    "serverSample": {
+      "version": "0.751.0.7511605",
+      "count": 180,
+      "sendKbps": 0.43146321177482605,
+      "recvKbps": 0.502841591835022,
+      "memoryMb": 2692.05859375,
+      "heartbeatP95": 18.01818050444126,
+      "instances": 59853
+    },
+    "domain": {
+      "assertions": 202,
+      "centerCut": 12
+    }
+  },
+  "refactor": {
+    "join": "PASS empty join, no transient effects",
+    "runs": [
+      {
+        "carried": 28,
+        "frames": 134,
+        "ms": [
+          16.578100621700287,
+          17.85079948604107,
+          18.80129985511303
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 44,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31837
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45268
+        },
+        "postDepositClient": {
+          "memoryMb": 2663.89453125,
+          "instances": 65165,
+          "recvKbps": 0.5206238627433777
+        }
+      },
+      {
+        "carried": 30,
+        "frames": 133,
+        "ms": [
+          16.65869913995266,
+          18.055899068713188,
+          18.451299518346786
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 45,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31765
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45196
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.43057942390441895,
+          "recvKbps": 0.3806815445423126,
+          "memoryMb": 2773.79296875,
+          "heartbeatP95": 17.999496310949326,
+          "instances": 65169
+        }
+      },
+      {
+        "carried": 28,
+        "frames": 133,
+        "ms": [
+          16.623899340629578,
+          18.035000190138817,
+          18.168499693274498
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 41,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31849
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45280
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.48341047763824463,
+          "recvKbps": 0.41313937306404114,
+          "memoryMb": 2788.28515625,
+          "heartbeatP95": 18.047232180833817,
+          "instances": 65169
+        }
+      }
+    ],
+    "deposit": {
+      "transferFrames": 39,
+      "new": 30,
+      "deposited": 30,
+      "old": 0
+    },
+    "serverSample": {
+      "version": "0.751.0.7511605",
+      "count": 179,
+      "sendKbps": 0.4390663802623749,
+      "recvKbps": 0.5301824808120728,
+      "memoryMb": 2673.31640625,
+      "heartbeatP95": 18.085535615682602,
+      "instances": 59948
+    },
+    "domain": {
+      "assertions": 202,
+      "centerCut": 12
+    },
+    "rails": "PASS 14 rail hits, clear center gate, spawn and side pad",
+    "mirror": "0/false,1/true,2/true,5/false,6/false,7/true",
+    "remount": "PASS 3 detach/return cycles, stored 30",
+    "respawnServer": "6,0,30,deposit",
+    "respawnClientStored": 30,
+    "audio": {
+      "rbxassetid://9114518070": true,
+      "rbxassetid://9120871244": true
+    },
+    "multiplayer": "PASS 2 owners, 20 unique cells"
+  },
+  "twoFields": {
+    "join": "PASS empty join, no transient effects",
+    "runs": [
+      {
+        "carried": 28,
+        "frames": 133,
+        "ms": [
+          16.714800149202347,
+          17.726000398397446,
+          18.098199740052223
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 46,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31765
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45196
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.44789740443229675,
+          "recvKbps": 0.45820191502571106,
+          "memoryMb": 2653.6953125,
+          "heartbeatP95": 18.010836094617844,
+          "instances": 65588
+        }
+      },
+      {
+        "carried": 28,
+        "frames": 133,
+        "ms": [
+          16.68040081858635,
+          18.080400303006172,
+          18.582399934530258
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 49,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31657
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45088
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.47398269176483154,
+          "recvKbps": 0.42917296290397644,
+          "memoryMb": 2729.4453125,
+          "heartbeatP95": 18.00883747637272,
+          "instances": 65589
+        }
+      },
+      {
+        "carried": 28,
+        "frames": 135,
+        "ms": [
+          16.672400757670403,
+          17.736099660396576,
+          18.57919991016388
+        ],
+        "patches": 16,
+        "viewport": "1734, 764",
+        "flightFrames": 46,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Automatic",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31801
+        },
+        "total": {
+          "Drawcalls": 28,
+          "Triangles": 45232
+        },
+        "restClient": {
+          "version": "0.751.0.7511605",
+          "count": 180,
+          "sendKbps": 0.4842538833618164,
+          "recvKbps": 0.4206175208091736,
+          "memoryMb": 2779.89453125,
+          "heartbeatP95": 17.988821491599083,
+          "instances": 65589
+        }
+      }
+    ],
+    "deposit": {
+      "transferFrames": 39,
+      "new": 28,
+      "deposited": 28,
+      "old": 0
+    },
+    "serverSample": {
+      "version": "0.751.0.7511605",
+      "count": 180,
+      "sendKbps": 0.4308219254016876,
+      "recvKbps": 0.47947344183921814,
+      "memoryMb": 2653.94140625,
+      "heartbeatP95": 18.004553392529488,
+      "instances": 60002
+    },
+    "lifetimes": "PASS independent field and pad lifetimes",
+    "assignment": "PASS missing, unknown and late assignment, late stock",
+    "joinAfterRestore": "PASS empty join, no transient effects"
+  },
+  "emulated": [
+    {
+      "device": "samsung_galaxy_a06",
+      "viewport": "705, 338",
+      "projection": "Enum.ProjectionType.Perspective",
+      "orientation": "Enum.ScreenOrientation.LandscapeRight",
+      "touch": true,
+      "join": "PASS empty join, no transient effects",
+      "harvest": {
+        "carried": 28,
+        "frames": 134,
+        "ms": [
+          16.629500314593315,
+          18.182599917054176,
+          19.57939937710762
+        ],
+        "patches": 16,
+        "viewport": "705, 338",
+        "flightFrames": 47,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Level01",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31861
+        },
+        "total": {
+          "Drawcalls": 18,
+          "Triangles": 31897
+        }
+      },
+      "deposit": {
+        "transferFrames": 39,
+        "new": 28,
+        "deposited": 28,
+        "old": 0
+      }
+    },
+    {
+      "device": "ipad_9th_generation",
+      "viewport": "1080, 810",
+      "projection": "Enum.ProjectionType.Perspective",
+      "orientation": "Enum.ScreenOrientation.LandscapeLeft",
+      "touch": true,
+      "join": "PASS empty join, no transient effects",
+      "harvest": {
+        "carried": 28,
+        "frames": 133,
+        "ms": [
+          16.670100390911102,
+          17.91430078446865,
+          18.698399886488914
+        ],
+        "patches": 16,
+        "viewport": "1080, 810",
+        "flightFrames": 44,
+        "swings": 2,
+        "quality": "Enum.QualityLevel.Level21",
+        "opaque": {
+          "Drawcalls": 13,
+          "Triangles": 31441
+        },
+        "total": {
+          "Drawcalls": 52,
+          "Triangles": 44952
+        }
+      },
+      "deposit": {
+        "transferFrames": 39,
+        "new": 30,
+        "deposited": 30,
+        "old": 0
+      }
+    }
+  ]
+}

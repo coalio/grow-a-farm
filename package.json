@@ -1,10 +1,10 @@
 {
   "name": "grow-a-farm",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Roblox game built with roblox-ts, Wally, and Rojo",
   "engines": {
-    "node": ">=22"
+    "node": "^22.18.0 || ^24 || >=26"
   },
   "scripts": {
     "prepare": "node scripts/install-hooks.mjs",
@@ -13,11 +13,32 @@
     "watch": "node scripts/prepare-dirs.mjs && rbxtsc -w",
     "serve": "rojo serve",
     "build": "npm run compile && rojo build default.project.json -o dist/grow-a-farm.rbxl",
-    "test:commits": "node scripts/validate-commits.mjs --self-test"
+    "test:commits": "node scripts/validate-commits.mjs --self-test",
+    "test:unit": "rbxtsc -p tsconfig.test.json --rojo unit.project.json --includePath dist/unit-include && lunit dist/unit/tests/unit --project unit.project.json",
+    "check:architecture": "depcruise src --config .dependency-cruiser.cjs && eslint src",
+    "test": "npm run check:architecture && npm run test:unit",
+    "test:place": "lune run tests/check-place.luau",
+    "build:fixture": "npm run build && lune run tests/integration/build-fields.luau"
   },
   "devDependencies": {
     "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/lunit": "4.4.1",
     "@rbxts/types": "1.0.957",
-    "roblox-ts": "3.0.0"
+    "@typescript-eslint/parser": "8.77.0",
+    "dependency-cruiser": "18.9.1",
+    "eslint": "10.17.0",
+    "rbxts-transformer-flamework": "1.3.2",
+    "roblox-ts": "3.0.0",
+    "typescript": "5.5.3"
+  },
+  "dependencies": {
+    "@flamework/components": "1.3.2",
+    "@flamework/core": "1.3.2"
+  },
+  "overrides": {
+    "rbxts-transformer-flamework": {
+      "glob": "15.0.16",
+      "uuid": "11.1.1"
+    }
   }
 }

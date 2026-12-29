@@ -4,7 +4,8 @@
     "out/client/first",
     "**/package.json",
     "**/tsconfig.json",
-    "**/*.tsbuildinfo"
+    "**/*.tsbuildinfo",
+    "node_modules/@rbxts/lunit"
   ],
   "tree": {
     "$className": "DataModel",
@@ -27,10 +28,13 @@
       "$className": "Lighting",
       "$properties": {
         "Technology": "Unified",
-        "LightingStyle": "Soft",
-        "PrioritizeLightingQuality": false,
-        "GlobalShadows": true,
-        "Brightness": 2
+        "LightingStyle": "Realistic",
+        "ClockTime": 15.85,
+        "GeographicLatitude": 34,
+        "ShadowSoftness": 0.1,
+        "PrioritizeLightingQuality": true,
+        "GlobalShadows": false,
+        "Brightness": 2.7
       }
     },
     "ReplicatedStorage": {
@@ -41,6 +45,9 @@
           "$className": "Folder",
           "@rbxts": {
             "$path": "node_modules/@rbxts"
+          },
+          "@flamework": {
+            "$path": "node_modules/@flamework"
           }
         }
       },
