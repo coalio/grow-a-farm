@@ -38,7 +38,9 @@ jobs:
           cache: true
       - run: npm ci
       - run: npm run dependencies
+      - run: npm test
       - run: npm run build
+      - run: npm run test:place
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}

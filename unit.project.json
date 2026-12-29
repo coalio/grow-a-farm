@@ -1,0 +1,23 @@
+{
+  "name": "farm-unit-tests",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "rbxts_include": {
+        "$path": "dist/unit-include",
+        "node_modules": {
+          "$className": "Folder",
+          "@rbxts": { "$path": "node_modules/@rbxts" }
+        }
+      },
+      "TS": { "$path": "dist/unit/src/shared" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "TS": { "$path": "dist/unit/src/server" },
+      "ClientLogic": { "$path": "dist/unit/src/client" },
+      "Tests": { "$path": "dist/unit/tests/unit" }
+    }
+  }
+}

@@ -35,12 +35,12 @@ export function startIsometricCamera() {
       activeCamera = camera;
       viewport = Vector2.zero;
     }
-    // Match the perspective fallback to the same 64-stud diagonal at the
-    // focus point. Only recompute the vertical angle when the viewport changes.
+    // Limit the perspective frustum's far-edge widening on tall tablets.
     const size = camera.ViewportSize;
     if (size !== viewport && size.Y > 0) {
       viewport = size;
-      const height = VIEW_DIAGONAL * (size.Y / size.Magnitude);
+      const diagonal = math.min(58, 49 + 10 * (size.X / size.Y - 4 / 3));
+      const height = diagonal * (size.Y / size.Magnitude);
       camera.FieldOfView = math.deg(2 * math.atan(height / (2 * CAMERA_DISTANCE)));
     }
     if (camera.CameraType !== Enum.CameraType.Scriptable) {

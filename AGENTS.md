@@ -38,3 +38,7 @@ The current task record is the authoritative place for task-specific context. Re
 - Never bypass the commit hooks or required CI checks. If a commit fails validation, correct the message.
 - Release by merging the approved state of `develop` into `master`, tagging the release commit with `vMAJOR.MINOR.PATCH`, and letting the release workflow publish the built `.rbxl` asset. Use `.rbxm` only for a standalone model project, not for the game place.
 - Keep commit validation and release publication in independent workflows.
+
+## Design
+
+Everything must be aligned to the isometric world grid and run diagonally.

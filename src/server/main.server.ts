@@ -1,3 +1,5 @@
-import { GAME_NAME } from "shared/config";
+import { Flamework } from "@flamework/core";
 
-print(`[${GAME_NAME}] Server initialized`);
+Flamework.addPaths("src/server/services");
+Flamework.addPaths("src/server/infrastructure");
+Flamework.ignite();
