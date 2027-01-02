@@ -1,0 +1,22 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/lune-geometry-fixtures/artifacts/validation.md": {
+      "bytes": 3253,
+      "mode": "0o644",
+      "sha256": "997e035479e607d9b14b8c775d50c4c6fd69376cb7266e63b89c1b7c265c8074"
+    },
+    ".dev/lune-geometry-fixtures/summary.md": {
+      "bytes": 3524,
+      "mode": "0o644",
+      "sha256": "3d5607a869d47fb1da6edb1446f7cc06c744fb742296520df589a6ac824a2563"
+    },
+    "tools/build/test-mixed-geometry.luau": {
+      "bytes": 14687,
+      "mode": "0o644",
+      "sha256": "2a7ed04f3adb6bd3d31d658c10a986e5609c813b248da225cf1c6e385a8c544a"
+    }
+  },
+  "patchSha256": "2487ebeea9959664cb48dcc9e74f73ded54ebadd17611e14d7238ff555a469eb"
+}
