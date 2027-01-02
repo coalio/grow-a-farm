@@ -1,0 +1,37 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/fountain-spawn-ring/artifacts/operator.md": {
+      "bytes": 3368,
+      "mode": "0o644",
+      "sha256": "d4e1fd061df5f444258ba3f5d4638c8067c09294b66f1ed57417a9fad22d8d0a"
+    },
+    ".dev/fountain-spawn-ring/artifacts/validation-0101-1814.md": {
+      "bytes": 8470,
+      "mode": "0o644",
+      "sha256": "c74099a1b8ed4de232684f4b2e19c26b02c4d161bf8704f146efd87d0a3af7c8"
+    },
+    ".dev/fountain-spawn-ring/summary.md": {
+      "bytes": 7755,
+      "mode": "0o644",
+      "sha256": "e6cc8bbcf673cac7b7f20f345e6248246934ae9cdf8580c1204f8a3391e3807c"
+    },
+    "src/review/fountain-spawn-ring/FountainArrival.server.ts": {
+      "bytes": 9185,
+      "mode": "0o644",
+      "sha256": "696b9f7727a47abe5401a9e5d4da41ab9d55d44a9f91c9d78a260e2f7c85f353"
+    },
+    "src/review/fountain-spawn-ring/FountainReadiness.client.ts": {
+      "bytes": 4837,
+      "mode": "0o644",
+      "sha256": "9e306d0e9bdcd2cbc3b9146205fd34f7e4ef2bef58a17fb7d3be700caaab4fe8"
+    },
+    "tests/fountain-spawn-ring/runtime.luau": {
+      "bytes": 17936,
+      "mode": "0o644",
+      "sha256": "21d16970b64354ec9d2646c31c80df7f9792f7cba1f264bafe7c1765567e58fc"
+    }
+  },
+  "patchSha256": "3286339bcdb1531a4e5fde98db51c7960934a3eaa9b955a66ea0a2108fe8da60"
+}

@@ -1,5 +1,5 @@
 -- Execute the serialized entry points with deterministic signals and a clock.
--- Spatial queries are fixtures here. place.luau checks the as-built geometry.
+-- Floor samples come from the serialized primitives. Collision and signal delivery are modeled.
 local fs = require("@lune/fs")
 local roblox = require("@lune/roblox")
 local luau = require("@lune/luau")
@@ -56,7 +56,7 @@ local function run(seconds)
         end
         if not best then break end
         local job = table.remove(queue, best)
-        now = job.time
+        now = math.max(now, job.time)
         if job.run then job.run() end
         steps += 1
         assert(steps < 1000, "unbounded work")
@@ -89,6 +89,7 @@ local function makeCharacter()
     function model:GetPivot() return root.CFrame end
     function model:GetBoundingBox() return root.CFrame, V(4, 6, 2) end
     function model:Clone() return makeCharacter() end
+    -- Destruction does not synthesize Player.Character signal delivery in the harness.
     function model:Destroy() self.Parent = nil self.gone = true end
     setmetatable(root, {__index = function(_, key)
         if key == "Position" then return root.CFrame.Position end
@@ -106,7 +107,6 @@ local function makePlayer(id)
         CharacterAdded = signal(), CharacterRemoving = signal(),
     })
     function p:WaitForChild(name) return self[name] end
-    function p:FindFirstChildOfClass(class) return self[class] end
     setmetatable(p, {
         __index = function(t, key)
             if key == "Character" then return rawget(t, "current") end
@@ -122,22 +122,49 @@ local function makePlayer(id)
     return p
 end
 
-local floor = {Anchored = true, CanCollide = true, Name = "Ring-1"}
-local support, obstruction, rayCount = true, false, 0
+local markers, anchors, samples = {}, {}, {}
+local groundAt = require("../six-farm-graybox/physical")(scene)
+local function rayKey(point)
+    return ("%d/%d"):format(math.round(point.X * 1000), math.round(point.Z * 1000))
+end
+local mode = args[2]
+assert(mode == "server" or mode == "client", "pass server or client")
+local half = if mode == "server" then 2.5 else 1.5
+for i = 0, 5 do
+    local marker = assert(scene.Plaza.Slots:FindFirstChild("Slot-" .. i))
+    local anchor = assert(marker:GetAttribute("GroundAnchor"))
+    markers[i], anchors[i] = marker, anchor
+    local frame = roblox.CFrame.lookAt(anchor, anchor + marker.CFrame.LookVector)
+    local offsets = {V(0, 0, 0), V(-half, 0, -half), V(-half, 0, half), V(half, 0, -half), V(half, 0, half)}
+    for j, offset in offsets do
+        local point = if mode == "server" then frame:PointToWorldSpace(offset) else anchor + offset
+        local floor = groundAt(point.X, point.Z, anchor.Y, marker.Name .. " runtime sample")
+        samples[rayKey(point)] = {part = floor, center = j == 1}
+    end
+end
+
+local terrain = scene:FindFirstChild("Terrain")
+local support, rayCount = "full", 0
+local obstructed = {}
 local world = {}
-function floor:IsDescendantOf(ancestor) return ancestor == scene:FindFirstChild("Terrain") end
-function floor:IsA(class) return class == "BasePart" end
 function world:FindFirstChild(name)
     return place.Workspace:FindFirstChild(name)
 end
 function world:Raycast(origin)
     rayCount += 1
-    if support == true or (support == "partial" and origin.Z <= 0) then
-        return {Instance = floor, Position = V(origin.X, 0, origin.Z), Normal = V(0, 1, 0)}
+    local sample = assert(samples[rayKey(origin)], "unexpected sample at " .. tostring(origin))
+    local part = sample.part
+    if (support == "full" or (support == "partial" and sample.center)) and part.CanCollide and part.Parent then
+        return {Instance = part, Position = V(origin.X, 0, origin.Z), Normal = V(0, 1, 0)}
     end
 end
-function world:GetPartBoundsInBox()
-    return if obstruction then {floor} else {}
+function world:GetPartBoundsInBox(frame)
+    for i, anchor in anchors do
+        if obstructed[i] and (V(frame.X, 0, frame.Z) - anchor).Magnitude < .001 then
+            return {samples[rayKey(anchor)].part}
+        end
+    end
+    return {}
 end
 local ui
 local function newInstance(class)
@@ -163,140 +190,249 @@ local function nearSlot(character, marker)
         and frame.LookVector:Dot(marker.CFrame.LookVector) > .999
 end
 
-if args[2] == "server" then
+local function assertSlot(player, index)
+    local character = assert(player.Character, "missing arrival for slot " .. index)
+    assert(nearSlot(character, markers[index]), "wrong landing or facing for slot " .. index)
+    return character
+end
+
+if mode == "server" then
     local scripts = place:FindFirstChild("ServerScriptService")
     local entry = scripts and scripts:FindFirstChild("FountainArrival")
     if entry then
         execute(entry)
     else
-        -- Model the frozen scene's single engine start.
+        -- Negative control for the accepted scene's single engine start.
         players.PlayerAdded:Connect(function(p)
             local character = makeCharacter()
             character:PivotTo(scene.Plaza.ReviewStart.CFrame + V(0, 3.1, 0))
             p.Character = character
         end)
     end
-    local joined = {}
-    for i = 1, 7 do
-        joined[i] = makePlayer(i)
-        table.insert(connected, joined[i])
-        players.PlayerAdded:fire(joined[i])
+    local function join(id)
+        local player = makePlayer(id)
+        table.insert(connected, player)
+        players.PlayerAdded:fire(player)
+        return player
     end
-    run(.1)
-    for i = 1, 6 do
-        assert(nearSlot(assert(joined[i].Character, "missing arrival"), scene.Plaza.Slots["Slot-" .. i-1]),
-            "arrival " .. i .. " does not occupy its distinct slot")
+    local function leave(player)
+        player.Parent = nil
+        players.PlayerRemoving:fire(player)
+        table.remove(connected, assert(table.find(connected, player)))
+        assert(player.CharacterAdded:count() == 0 and player.CharacterRemoving:count() == 0, "departure leaked listeners")
     end
-    assert(not joined[7].Character and joined[7]:GetAttribute("FountainStatus") == "Unavailable",
-        "capacity overflow failed closed")
-    local p = joined[3]
-    local original = p.Character
-    local oldToken = assert(original:GetAttribute("FountainToken"))
-    local staleDied = original.Humanoid.Died:capture()
-    original.Humanoid.Health = 0
-    original.Humanoid.Died:fire()
-    original.Humanoid.Died:fire()
+    local function fill()
+        local joined = {}
+        for i = 0, 5 do joined[i] = join(i + 1) end
+        run(.1)
+        for i, player in joined do assertSlot(player, i) end
+        for i, player in joined do
+            local character = player.Character
+            assert(character:GetAttribute("FountainSlot") == i, "wrong reservation on serialized frame")
+            assert((character:GetAttribute("FountainGround") - anchors[i]).Magnitude < .001, "wrong client ground")
+        end
+        return joined
+    end
+    local function die(character)
+        character.Humanoid.Health = 0
+        character.Humanoid.Died:fire()
+    end
+    local function assertUnavailable(player, context)
+        assert(player.Character == nil and player:GetAttribute("FountainStatus") == "Unavailable",
+            context .. ": expected no published character and unavailable status")
+    end
+
+    local joined = fill()
+    local overflow = join(7)
+    assertUnavailable(overflow, "six occupied reservations")
+    leave(overflow)
+
+    -- All deaths are due together. Deliver duplicate and stale contexts while a
+    -- later reset is pending, including a stale CharacterRemoving callback.
+    local originals, staleDeaths, staleRemovals = {}, {}, {}
+    for i, player in joined do
+        originals[i] = player.Character
+        staleDeaths[i] = player.Character.Humanoid.Died:capture()
+        staleRemovals[i] = player.CharacterRemoving:capture()
+        die(player.Character)
+        staleDeaths[i]()
+        staleRemovals[i](originals[i])
+    end
     run(1.1)
-    local replacement = assert(p.Character)
-    assert(replacement ~= original and original.gone and replacement:GetAttribute("FountainToken") > oldToken)
-    assert(nearSlot(replacement, scene.Plaza.Slots["Slot-2"]))
-    staleDied()
-    players.PlayerAdded:fire(p)
-    run(2)
-    assert(p.Character == replacement, "stale death or duplicate join relocated the new character")
-    local replacedPlayer = joined[5]
-    local displaced = replacedPlayer.Character
-    displaced.Humanoid.Died:fire()
+    local replacements = {}
+    for i, player in joined do
+        local replacement = assertSlot(player, i)
+        replacements[i] = replacement
+        assert(originals[i].gone and replacement ~= originals[i])
+        assert(replacement:GetAttribute("FountainToken") > originals[i]:GetAttribute("FountainToken"))
+        die(replacement)
+        staleDeaths[i]()
+        staleRemovals[i](originals[i])
+        players.PlayerAdded:fire(player)
+    end
     local external = makeCharacter()
-    replacedPlayer.Character = external
+    joined[5].Character = external
+    staleDeaths[5]()
     run(1.1)
-    assert(replacedPlayer.Character == external and displaced.gone and not external:GetAttribute("FountainToken"),
+    for i = 0, 4 do
+        local replacement = assertSlot(joined[i], i)
+        assert(replacements[i].gone and replacement ~= replacements[i])
+        staleRemovals[i](replacements[i])
+        staleDeaths[i]()
+        replacements[i] = replacement
+    end
+    run(1.1)
+    for i = 0, 4 do assert(joined[i].Character == replacements[i], "stale event caused another respawn") end
+    assert(joined[5].Character == external and replacements[5].gone and not external:GetAttribute("FountainToken"),
         "a queued respawn replaced an externally supplied character")
-    local leaving, leaveStale = joined[4], joined[4].Character.Humanoid.Died:capture()
-    leaving.Parent = nil
-    players.PlayerRemoving:fire(leaving)
-    leaveStale()
-    assert(leaving.CharacterAdded:count() == 0 and leaving.CharacterRemoving:count() == 0, "departure leaked listeners")
-    local newcomer = makePlayer(8)
-    players.PlayerAdded:fire(newcomer)
-    run(.1)
-    assert(nearSlot(assert(newcomer.Character), scene.Plaza.Slots["Slot-3"]), "departure did not free slot")
-    newcomer.Parent = nil
-    players.PlayerRemoving:fire(newcomer)
-    joined[1].Character:PivotTo(replacement.HumanoidRootPart.CFrame + V(0, 0, 0))
-    replacement.Humanoid.Health = 0
-    replacement.Humanoid.Died:fire()
-    run(1.1)
-    assert(nearSlot(assert(p.Character), scene.Plaza.Slots["Slot-3"]), "unsafe occupied slot was reused")
-    obstruction = true
-    local blocked = makePlayer(9)
-    players.PlayerAdded:fire(blocked)
-    run(10)
-    assert(not blocked.Character and blocked:GetAttribute("FountainStatus") == "Unavailable")
-    obstruction = false
-    support = false
-    local unsupported = makePlayer(10)
-    players.PlayerAdded:fire(unsupported)
-    run(10)
-    assert(not unsupported.Character and unsupported:GetAttribute("FountainStatus") == "Unavailable")
-    support = true
-    local freeMarker = scene.Plaza.Slots["Slot-2"]
-    freeMarker:Destroy()
-    local missing = makePlayer(11)
-    players.PlayerAdded:fire(missing)
-    run(.1)
-    assert(not missing.Character and missing:GetAttribute("FountainStatus") == "Unavailable",
-        "missing marker used the provisional start")
-    print("PASS six simultaneous arrivals, no slot, respawn, duplicate/stale/external replacements, departure, occupied slot and missing/unsafe support")
-elseif args[2] == "client" then
+    for _, player in joined do leave(player) end
+    print("PASS six distinct concurrent arrivals and resets, duplicate/stale callbacks and external replacement")
+
+    for i = 0, 5 do
+        joined = fill()
+        local player, otherIndex = joined[i], (i + 1) % 6
+        local other = joined[otherIndex]
+        local old, otherHome = player.Character, other.Character:GetPivot()
+        local staleDeath, staleRemoval = old.Humanoid.Died:capture(), player.CharacterRemoving:capture()
+        other.Character:PivotTo(old:GetPivot())
+        die(old)
+        run(1.1)
+        assertUnavailable(player, markers[i].Name .. " blocked held reservation")
+        assert(old.gone and nearSlot(other.Character, markers[i]), "blocked respawn moved its peer or left the old rig")
+
+        other.Character:PivotTo(otherHome)
+        local waiting = join(7)
+        assertUnavailable(waiting, "held reservation after failed placement")
+        leave(waiting)
+        leave(player)
+        local rejoined = join(player.UserId)
+        staleDeath()
+        staleRemoval(old)
+        run(1.1)
+        local reused = assertSlot(rejoined, i)
+        assert(rejoined.Character ~= old and reused:GetAttribute("FountainToken") > old:GetAttribute("FountainToken"))
+        joined[i] = rejoined
+
+        leave(other)
+        joined[otherIndex] = nil
+        obstructed[i] = true
+        die(reused)
+        run(1.1)
+        assertSlot(rejoined, otherIndex)
+        local blocked = join(7)
+        assertUnavailable(blocked, "sole unreserved slot has a blocker")
+        leave(blocked)
+        obstructed[i] = nil
+
+        local marker = markers[i]
+        local slots = marker.Parent
+        marker.Parent = nil
+        local missing = join(7)
+        assertUnavailable(missing, "sole unreserved slot has no marker")
+        leave(missing)
+        marker.Parent = slots
+
+        local floor = samples[rayKey(anchors[i])].part
+        assert(floor:IsDescendantOf(terrain))
+        floor.CanCollide = false
+        local disabled = join(7)
+        assertUnavailable(disabled, "sole unreserved landing support is disabled")
+        leave(disabled)
+        floor.CanCollide = true
+
+        support = "partial"
+        local partial = join(7)
+        assertUnavailable(partial, "sole unreserved landing has incomplete support")
+        leave(partial)
+        support = "full"
+
+        local recovered = join(7)
+        local beforeDeparture = assertSlot(recovered, i)
+        local departingDeath = beforeDeparture.Humanoid.Died:capture()
+        local departingRemoval = recovered.CharacterRemoving:capture()
+        die(beforeDeparture)
+        leave(recovered)
+        local nextPlayer = join(recovered.UserId)
+        local nextArrival = assertSlot(nextPlayer, i)
+        departingDeath()
+        departingRemoval(beforeDeparture)
+        run(1.1)
+        assert(nextPlayer.Character == nextArrival and recovered.Character == nil and beforeDeparture.gone,
+            "pending respawn survived disconnect or interfered with reused slot")
+        joined[otherIndex] = nextPlayer
+        for _, current in joined do leave(current) end
+        print("PASS " .. marker.Name .. " occupied, held without fallback, pending disconnect and same-ID reuse, reassignment, blocked/missing/disabled/partial and restored")
+    end
+else
     local starter = place:FindFirstChild("StarterPlayer")
     local scripts = starter and starter:FindFirstChild("StarterPlayerScripts")
     local entry = scripts and scripts:FindFirstChild("FountainReadiness")
     local p = makePlayer(1)
     players.LocalPlayer = p
-    local ground = scene.Plaza.Slots["Slot-0"]:GetAttribute("GroundAnchor")
-    local function character(token)
+    local serial = 0
+    local function character(i, delayToken)
+        serial += 1
         local model = makeCharacter()
-        model:PivotTo(roblox.CFrame.new(ground + V(0, 3, 0)))
-        model:SetAttribute("FountainGround", ground)
-        model:SetAttribute("FountainToken", token)
+        model:PivotTo(roblox.CFrame.new(anchors[i] + V(0, 3, 0)))
+        model:SetAttribute("FountainGround", anchors[i])
+        if not delayToken then model:SetAttribute("FountainToken", serial) end
         p.Character = model
         return model
     end
-    support = false
+    local function shows(fragment)
+        return ui and ui.Visible and string.find(ui.Text, fragment, 1, true)
+    end
+
     if entry then execute(entry) end
-    local original = character(1)
-    run(.5)
-    assert(ui and ui.Visible, "missing local support was presented as ready")
-    support = "partial"
-    run(.5)
-    assert(ui.Visible, "partial local support was presented as ready")
-    run(9)
-    assert(ui.Visible and ui.Text:find("still", 1, true), "timeout must show delayed local readiness")
-    support = true
-    run(2)
-    assert(not ui.Visible, "late local support did not recover")
-    p:SetAttribute("FountainStatus", "Unavailable")
-    assert(not ui.Visible, "an older player status overrode current character readiness")
-    support = false
-    local nextCharacter = character(nil)
-    original:SetAttribute("FountainToken", 7)
-    run(.5)
-    assert(ui.Visible, "stale token made the new character ready")
-    nextCharacter:SetAttribute("FountainToken", 2)
-    support = true
-    run(1)
-    assert(not ui.Visible and original:GetAttributeChangedSignal("FountainToken"):count() == 0,
-        "current generation did not recover or old observation leaked")
-    support = false
-    character(3)
-    run(90)
-    local count = rayCount
-    run(90)
-    assert(ui.Visible and rayCount == count, "client must stop probing at the recovery limit")
-    p.Character = nil
-    assert(ui.Visible and ui.Text:find("No safe", 1, true), "no-character fallback needs a distinct message")
-    print("PASS local missing and partial support, timeout, late recovery, current token, cleanup and probe cap")
-else
-    error("pass server or client")
+    for i = 0, 5 do
+        local context = markers[i].Name
+        support = "missing"
+        local original = character(i)
+        run(.5)
+        assert(shows("Loading fountain ground"), context .. ": missing support looked ready")
+        support = "partial"
+        run(.5)
+        assert(shows("Loading fountain ground"), context .. ": partial support looked ready")
+        run(8)
+        assert(shows("still loading"), context .. ": delay banner missing")
+        support = "full"
+        run(1)
+        assert(not ui.Visible and p.Character == original, context .. ": in-window recovery failed")
+        p:SetAttribute("FountainStatus", "Unavailable")
+        assert(not ui.Visible, context .. ": old player status overrode ready character")
+
+        support = "missing"
+        local nextCharacter = character(i, true)
+        original:SetAttribute("FountainToken", serial + 10)
+        p.CharacterAdded:fire(original)
+        p.CharacterRemoving:fire(original)
+        run(.5)
+        assert(ui.Visible, context .. ": stale generation interfered")
+        nextCharacter:SetAttribute("FountainToken", serial)
+        local count = rayCount
+        run(30)
+        assert(shows("did not load"), context .. ": hard timeout missing")
+        assert(rayCount - count <= 38, context .. ": exceeded bounded missing-support probes")
+        assert(nextCharacter:GetAttributeChangedSignal("FountainToken"):count() == 0)
+        support = "full"
+        count = rayCount
+        run(4)
+        assert(shows("did not load") and rayCount == count, context .. ": late ground restarted an expired generation")
+        p.Character = nil
+        assert(shows("No safe"), context .. ": unavailable needs a distinct message")
+        local later = character(i)
+        assert(not ui.Visible and p.Character == later, context .. ": later character did not recover")
+
+        support = "missing"
+        local stalled = character(i)
+        run(29)
+        assert(shows("still loading"))
+        now += 2 -- Model a scheduled callback resuming after its deadline.
+        support = "full"
+        count = rayCount
+        run(0)
+        assert(shows("did not load") and rayCount == count and p.Character == stalled,
+            context .. ": an overdue callback accepted support after its deadline")
+        print("PASS " .. context .. " missing, partial, delayed, in-window recovery, hard timeout and later character recovery")
+    end
 end

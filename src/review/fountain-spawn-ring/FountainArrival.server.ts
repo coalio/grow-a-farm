@@ -84,11 +84,12 @@ function slotFrame(index: number, player: Player, old?: Model): CFrame | undefin
   return blockers.isEmpty() ? frame : undefined;
 }
 
-function dropCharacter(session: Session) {
+function dropCharacter(player: Player, session: Session) {
   session.died?.Disconnect();
   session.died = undefined;
   const old = session.character;
   session.character = undefined;
+  if (old && player.Character === old) player.Character = undefined;
   old?.Destroy();
 }
 
@@ -118,7 +119,7 @@ function spawnAtSlot(player: Player, session: Session) {
     }
   }
   if (!frame || selected === undefined) {
-    dropCharacter(session);
+    dropCharacter(player, session);
     player.SetAttribute("FountainStatus", "Unavailable");
     return;
   }
@@ -128,7 +129,7 @@ function spawnAtSlot(player: Player, session: Session) {
   const humanoid = character.FindFirstChildOfClass("Humanoid");
   if (!root || !humanoid) {
     character.Destroy();
-    dropCharacter(session);
+    dropCharacter(player, session);
     player.SetAttribute("FountainStatus", "Unavailable");
     return;
   }
@@ -137,7 +138,7 @@ function spawnAtSlot(player: Player, session: Session) {
   if (session.slot !== undefined) owners.delete(session.slot);
   owners.set(selected, player);
   session.slot = selected;
-  dropCharacter(session);
+  dropCharacter(player, session);
 
   character.Name = player.Name;
   const height = humanoid.HipHeight + root.Size.Y / 2 + .08;
@@ -173,7 +174,7 @@ function track(player: Player) {
     // An external replacement invalidates pending callbacks for our previous rig.
     if (session.due) task.cancel(session.due);
     session.due = undefined;
-    dropCharacter(session);
+    dropCharacter(player, session);
     player.SetAttribute("FountainStatus", "Unavailable");
   }));
   spawnAtSlot(player, session);
@@ -186,7 +187,7 @@ Players.PlayerRemoving.Connect((player) => {
   sessions.delete(player);
   for (const connection of session.connections) connection.Disconnect();
   if (session.due) task.cancel(session.due);
-  dropCharacter(session);
+  dropCharacter(player, session);
   if (session.slot !== undefined) owners.delete(session.slot);
 });
 for (const player of Players.GetPlayers()) track(player);

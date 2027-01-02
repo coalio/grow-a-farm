@@ -96,15 +96,14 @@ if (gui) {
       if (generation !== epoch || !character || player.Character !== character) return;
       if (timer) task.cancel(timer);
       timer = undefined;
-      if (ready(character)) {
-        show();
-        stopObserving();
-        return;
-      }
-
       const elapsed = os.clock() - started;
       if (elapsed >= recoveryLimit) {
         show("Fountain ground did not load. Reset or rejoin to try again.");
+        stopObserving();
+        return;
+      }
+      if (ready(character)) {
+        show();
         stopObserving();
         return;
       }
