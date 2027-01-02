@@ -1,0 +1,62 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/one-field-baseline/artifacts/stats-0101-0606-validation.md": {
+      "bytes": 6560,
+      "mode": "0o644",
+      "sha256": "683169b465d01acdf64efc1c04c22a049d2c56cdb64aab795b7883e594963ea0"
+    },
+    ".dev/one-field-baseline/summary.md": {
+      "bytes": 19395,
+      "mode": "0o644",
+      "sha256": "66ca448605b2bc88586d0354b9af85aa2269d287d3a5bf6752bfa056777a62b2"
+    },
+    "tests/README.md": {
+      "bytes": 4713,
+      "mode": "0o644",
+      "sha256": "f64d314c8635c4d99aa51c139752d81fbed9d87f1b9717dd996bdefeaafbda01"
+    },
+    "tests/studio/resource/README.md": {
+      "bytes": 9882,
+      "mode": "0o644",
+      "sha256": "2c72538869571cf96285a4200765becd1179e122122bc0eb814bd208e098c41c"
+    },
+    "tests/studio/resource/analyze.mjs": {
+      "bytes": 11002,
+      "mode": "0o644",
+      "sha256": "b7ecd7b496db34d9a6747e5417e5afe9678472ece2814b3a0e889faaaa87c25e"
+    },
+    "tests/studio/resource/bundle.mjs": {
+      "bytes": 2377,
+      "mode": "0o644",
+      "sha256": "eb159ad34c3f5398a824628b3fb9fe3929785c477caa8d7fdab426bdc3c2c29f"
+    },
+    "tests/studio/resource/capture.luau": {
+      "bytes": 3956,
+      "mode": "0o644",
+      "sha256": "36837f718d817babc13e951c0f2aa8e17e338992e7a78a0491e87b4d43e19556"
+    },
+    "tests/studio/resource/check-place.luau": {
+      "bytes": 1396,
+      "mode": "0o644",
+      "sha256": "f6f62e35c6b03bc47605e38efda930db5af0d4f87eba8f9442f0e100f94a7328"
+    },
+    "tests/studio/resource/session.luau": {
+      "bytes": 8100,
+      "mode": "0o644",
+      "sha256": "95a23f4e745e9916b79d501815e858cf25159669c55f6452588a7f1b8b1357c1"
+    },
+    "tests/studio/resource/test-analyze.mjs": {
+      "bytes": 5786,
+      "mode": "0o644",
+      "sha256": "60d26bd60aa211ca9ef34961b404384fec1f82ad98ca124a631f8db8e97234b7"
+    },
+    "tests/studio/resource/test-bundles.luau": {
+      "bytes": 16211,
+      "mode": "0o644",
+      "sha256": "c2596b6eadae6f35ed5a984f6815acc2217894c24b63e38ccc19281817a805a2"
+    }
+  },
+  "patchSha256": "dfd8f402ac3ccab944be3812d3eb40347f67a9815a798a8b493766822bf040c9"
+}

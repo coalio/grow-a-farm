@@ -36,4 +36,6 @@ Run `npm run build:fixture` and open `dist/farm-multi.rbxl` separately. The [fix
 
 Use the [one-field baseline protocol](studio/BASELINE.md) for client render callback diagnostics across complete laps, including settle and regrowth. Harvest still reports timing and scene geometry for its standalone correctness check. Run that check in a separate fresh session from the baseline. The baseline guide includes an offline log clipping model and a separate live cancellation proof. Keep the probe out of the completed ON and OFF controls, and verify each export against its own client disk range.
 
+Use the [one-field resource companion](studio/resource/README.md) in its own fresh Play session for bounded client and server resource sampling.
+
 Repeat the walk on phone and tablet presets. Check gate and marker visibility around the thumbstick, the carry count when turning and the stored count after deposit. Scripted movement, local detach and desktop timing leave real touch, memory-driven streaming, poor connections and sustained device performance for [device validation](../ARCHITECTURE.md#8-profiling-testing-and-release-verification).
