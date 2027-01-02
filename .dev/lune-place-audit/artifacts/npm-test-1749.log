@@ -1,0 +1,41 @@
+$ npm test
+
+> grow-a-farm@0.2.0 test
+> npm run check:architecture && npm run test:unit
+
+
+> grow-a-farm@0.2.0 check:architecture
+> depcruise src --config .dependency-cruiser.cjs && eslint src
+
+
+✔ no dependency violations found (46 modules, 97 dependencies cruised)
+
+
+> grow-a-farm@0.2.0 test:unit
+> rbxtsc -p tsconfig.test.json --rojo unit.project.json --includePath dist/unit-include && lunit dist/unit/tests/unit --project unit.project.json
+
+
+[[32m✓[0m] InventoryTests (0ms)
+ │	├── [[32m✓[0m] depositConservesEveryItemOnce (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] rejectInvalidCollections (0ms) [32mPASSED[0m
+
+[[32m✓[0m] ReplicationTests (0ms)
+ │	├── [[32m✓[0m] replacementsHandleDuplicatesGapsAndColdJoin (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] validatesSchemaAndFieldLocalBounds (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] preservesTotalsWhenHintsExceedTheWireBudget (0ms) [32mPASSED[0m
+
+[[32m✓[0m] FarmingTests (1ms)
+ │	├── [[32m✓[0m] movementAndCooldownAreServerDecisions (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] sixPlayersCanFarmIndependently (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] anotherFieldAndPadAreIneligibleEvenWithinTravelBudget (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] partialPatchesAndRadiusUseActualDimensions (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] assignmentSurvivesRespawnAndEndsOnLeave (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] fieldLocalClaimsAndDeadlines (0ms) [32mPASSED[0m
+
+	Ran 11 tests in 1ms
+		Passed: 11
+		Failed: 0
+		Skipped: 0
+
+
+exit=0

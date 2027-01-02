@@ -1,0 +1,13 @@
+$ npm run build
+
+> grow-a-farm@0.2.0 build
+> npm run compile && rojo build default.project.json -o dist/grow-a-farm.rbxl
+
+
+> grow-a-farm@0.2.0 compile
+> node scripts/prepare-dirs.mjs && rbxtsc
+
+Building project 'grow-a-farm'
+Built project to grow-a-farm.rbxl
+
+exit=0

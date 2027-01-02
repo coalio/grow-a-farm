@@ -1,0 +1,8 @@
+$ npm run test:place
+
+> grow-a-farm@0.2.0 test:place
+> lune run tests/check-place.luau
+
+PASS production entry points, Flamework and test isolation
+
+exit=0

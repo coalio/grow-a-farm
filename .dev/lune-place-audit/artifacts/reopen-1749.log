@@ -1,0 +1,9 @@
+$ lune run .dev/lune-place-audit/artifacts/reopen-1749.luau dist/raw/grow-a-farm-1749.rbxl dist/coa4-1749/grow-a-farm.rbxl dist/coa4-1749/apply.json
+PASS final .rbxl reopens, matches raw normalized contents, and matches the apply report
+instances 131
+normalized_sha256 f42313681f97184ac2af240feb9b319e53801722de012a2ba3064c9346751d1b
+bytes 108028
+raw_sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+final_sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+
+exit=0

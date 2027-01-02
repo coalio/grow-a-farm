@@ -1,0 +1,43 @@
+{
+  "after": {
+    "bytes": 108028,
+    "instances": 131,
+    "normalizedSha256": "f42313681f97184ac2af240feb9b319e53801722de012a2ba3064c9346751d1b",
+    "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258",
+    "uniqueMeshAndTextureCount": 0,
+    "uniqueMeshAndTextureRefs": {}
+  },
+  "before": {
+    "instances": 131,
+    "normalizedSha256": "f42313681f97184ac2af240feb9b319e53801722de012a2ba3064c9346751d1b",
+    "uniqueMeshAndTextureCount": 0,
+    "uniqueMeshAndTextureRefs": {}
+  },
+  "candidates": {},
+  "counts": {
+    "accepted": 0,
+    "candidates": 0,
+    "rejected": 0,
+    "skipped": 0
+  },
+  "mode": "apply",
+  "provenance": {
+    "catalogSha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13",
+    "lune": "Lune 0.11.2+748",
+    "manifestSha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484",
+    "rawBytes": 108028,
+    "rawSha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258",
+    "sourceRevision": "a8e44170a113209b171bf9a671cce4633a3fd189",
+    "tool": "place-audit-v1"
+  },
+  "result": "no_candidates",
+  "validation": {
+    "eligibility": "passed",
+    "input": "passed",
+    "preservation": "passed",
+    "publication": "passed",
+    "rawImmutable": "passed",
+    "roundTrip": "passed"
+  },
+  "version": 1
+}

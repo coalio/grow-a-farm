@@ -1,0 +1,24 @@
+$ lune run tools/build/test-place-audit.luau dist/raw/grow-a-farm-1749.rbxl dist/coa4-contract-1749 a8e44170a113209b171bf9a671cce4633a3fd189
+PASS zero-candidate audit, separate readback and raw preservation
+PASS approved visual substitution, preserved proxy/streaming, deterministic rerun
+PASS rejects unknown-source and retains final
+PASS rejects unknown-asset and retains final
+PASS failed same-path rerun leaves an older final beside a rejected report
+PASS rejects already-transformed and retains final
+PASS rejects queryable-visual and retains final
+PASS rejects unknown-metadata and retains final
+PASS rejects attached-instance and retains final
+PASS rejects attached-reference and retains final
+PASS rejects ambiguous-id and retains final
+PASS rejects unsupported-class and retains final
+PASS rejects orphan-metadata and retains final
+PASS rejects malformed-id and retains final
+PASS rejects incompatible-model and retains final
+PASS rejects duplicate-manifest and retains final
+PASS rejects missing-critical-script and retains final
+PASS refuses canonical-alias
+PASS refuses symlink-alias
+PASS refuses hardlink-alias
+PASS focused offline place audit contract
+
+exit=0

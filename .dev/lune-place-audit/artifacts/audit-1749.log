@@ -1,0 +1,4 @@
+$ lune run tools/build/place-audit.luau audit dist/raw/grow-a-farm-1749.rbxl dist/coa4-1749/grow-a-farm.rbxl dist/coa4-1749/audit.json tools/build/static-manifest.tsv tools/build/asset-catalog.tsv a8e44170a113209b171bf9a671cce4633a3fd189
+no_candidates (0 candidates, audit)
+
+exit=0

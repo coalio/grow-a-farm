@@ -1,0 +1,8 @@
+./tools/build/test-place-audit:21: built one-field place must yield an explicit zero-candidate audit report
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tools/build/test-place-audit', Line 21
+[Stack End]
+
+
+exit=1
