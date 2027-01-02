@@ -1,0 +1,10 @@
+./tests/six-farm-graybox/plots:16: missing Plots in Workspace.SixFarmGraybox
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/plots', Line 16
+    Script './tests/six-farm-graybox/plots', Line 25
+    Script './tests/six-farm-graybox/check', Line 83
+    Script './tests/six-farm-graybox/check', Line 103
+[Stack End]
+
+exit=1

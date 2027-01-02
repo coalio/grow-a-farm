@@ -1,8 +1,30 @@
-# COA-31 · Six-farm graybox
+# COA-31 · Graybox the full road network and six clearings
 
-> **Checkpoint:** Accepted for an isolated review scene and reachability only. Six walk-outs and returns were observed with the default camera. Independent review passed; native parent reporting failed, and project acceptance was recorded separately. Not player-camera, pacing or world sign-off.
+**Done** · [Task index](../README.md)
 
-## Historical implementation record
+Parent: [COA-13](../server-map-blockout/summary.md)
+
+On `develop`: [PR #10](https://github.com/coalio/grow-a-farm/pull/10) · [33f84db8](https://github.com/coalio/grow-a-farm/commit/33f84db8168ae3642feb3f654ecf15dc8e6c45d4).
+
+## Objective and scope
+
+Build an independent six-farm primitive scene without changing production wheat.
+
+## Decisions and verified results
+
+The original scene rebuilt as `2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43`. Serialized controls passed. Earlier default-camera play proved six entries and returns only. Independent review passed; parent reporting was interrupted. Project acceptance was recorded separately.
+
+## Files and evidence
+
+[Evidence inventory](artifacts/README.md)
+
+## Limits and next action
+
+Use the corrected COA-41 scene for new fit work. Keep the original revision for COA-53 comparisons. No timed or player-camera pass.
+
+---
+
+## Historical implementation notes
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 

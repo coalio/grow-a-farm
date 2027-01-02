@@ -1,0 +1,16 @@
+PASS 1 Birch starter boundary, rows, inverse and D
+PASS 2 Bramble starter boundary, rows, inverse and D
+PASS 3 Pine starter boundary, rows, inverse and D
+PASS 4 Aspen starter boundary, rows, inverse and D
+PASS 5 Stone starter boundary, rows, inverse and D
+PASS 6 Willow starter boundary, rows, inverse and D
+PASS open/closed faces, vertical headroom, tolerance and diagonal strip controls
+./tests/integration/six-farm-envelope-fit/fit:19: 6 Willow F 7-stud protected route intersects FieldPost-1 local r[-21.5400,-20.8600] i[148.4100,149.0900] y[0.0000,3.0000], world X[272.9100,273.5900] Z[328.4600,329.1400] against F 7-stud protected route local r[-21.5000,0.0000] i[141.5000,148.5000] y[0.0000,10.0000], world X[266.0000,273.0000] Z[328.5000,350.0000]
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/integration/six-farm-envelope-fit/fit', Line 19
+    Script './tests/integration/six-farm-envelope-fit/fit', Line 32
+    Script './tests/integration/six-farm-envelope-fit/fit', Line 210
+    Script './tests/integration/six-farm-envelope-fit/clearance-control', Line 8
+    Script './tests/integration/six-farm-envelope-fit/check', Line 28
+[Stack End]

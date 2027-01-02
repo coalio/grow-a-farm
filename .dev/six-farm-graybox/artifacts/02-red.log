@@ -1,0 +1,9 @@
+./tests/six-farm-graybox/physical:80: slot 0 floor at 16.0000,0.0000 expected 0.0000 got -inf
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/physical', Line 80
+    Script './tests/six-farm-graybox/check', Line 84
+    Script './tests/six-farm-graybox/check', Line 102
+[Stack End]
+
+exit=1

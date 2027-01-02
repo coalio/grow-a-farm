@@ -1,8 +1,30 @@
-# COA-6 · Validated place pipeline
+# COA-6 · Route build and tag CI through validated output
 
-> **Checkpoint:** Accepted offline. Build and tag workflows validate the separate final output. Historical workflow exercises stopped before publication; no release is part of this work.
+**Done** · [Task index](../README.md)
 
-## Historical implementation record
+Parent: [COA-2](../offline-place-pipeline/summary.md)
+
+On `develop`: [PR #8](https://github.com/coalio/grow-a-farm/pull/8) · [577bc153](https://github.com/coalio/grow-a-farm/commit/577bc153627e15bd5ca36bbe14b47837311b2284).
+
+## Objective and scope
+
+Gate the place and audit report on the same successful validation run.
+
+## Decisions and verified results
+
+The tag-only trigger is unchanged. Local build and place checks passed; GitHub ran both build and commit checks for PR #8. This did not run the release job.
+
+## Files and evidence
+
+[Evidence inventory](artifacts/README.md)
+
+## Limits and next action
+
+Treat the report and place as a pair; do not infer deployment or rollback readiness.
+
+---
+
+## Historical implementation notes
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 

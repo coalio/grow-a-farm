@@ -1,0 +1,11 @@
+./tests/six-farm-graybox/physical:71: players clear strip clearance at -165.5000,-339.0350: Workspace.SixFarmGraybox.Plots.1 Birch.Sites.HQ.Barn (-0.0003..18.0003)
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/physical', Line 71
+    Script './tests/six-farm-graybox/bands', Line 23
+    Script './tests/six-farm-graybox/bands', Line 96
+    Script './tests/six-farm-graybox/check', Line 85
+    Script './tests/six-farm-graybox/check', Line 105
+[Stack End]
+
+exit=1

@@ -1,0 +1,180 @@
+$ sh -n tools/build/six-farm-graybox/build.sh
+exit=0
+
+$ git --no-optional-locks diff --check
+exit=0
+
+$ python3 -B -c import\ ast,pathlib\;\ \[ast.parse\(p.read_text\(\),filename=str\(p\)\)\ for\ p\ in\ sorted\(pathlib.Path\(\"tools/build/six-farm-graybox\"\).glob\(\"\*.py\"\)\)\]
+exit=0
+
+$ sha256sum dist/six-farm-graybox.rbxl dist/six-farm-graybox-input/SixFarmGraybox.rbxm dist/six-farm-graybox-input/surfaces.json dist/six-farm-graybox-input/forest.json
+2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43  dist/six-farm-graybox.rbxl
+4e47b7921440b29e403e0b5ea8364c0d72dd8fba4a6249d7078e9183c31def66  dist/six-farm-graybox-input/SixFarmGraybox.rbxm
+379c9afb03c956e2b10be89efa79c9e6e147408e53c788bb53f7ea07c8cb3b85  dist/six-farm-graybox-input/surfaces.json
+06210d8ffae81acb707f8d23f6539faf605723a88f9c4843d62cf4f31de97c1f  dist/six-farm-graybox-input/forest.json
+exit=0
+
+$ sh tools/build/six-farm-graybox/build.sh
+Survey terrain: 3682 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+exit=0
+
+$ test "$before_review" = "$after_review"
+exit=0
+PASS repeat build matches first corrected output and all intermediates
+
+$ lune run tests/six-farm-graybox/check.luau
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+Sign clearance: 1 Birch gate label obscured by fence-right-1
+PASS mutated place rejected gate label behind fence
+Sign clearance: EastFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork obstructs 18-stud sight triangle at 5 Stone
+PASS mutated place rejected fork sign in crossing sightline
+Sign clearance: 1 Birch chevron overlaps P-Hold
+PASS mutated place rejected direction chevron over hold
+Sign clearance: 6 Willow delivery spur obscures D CLOSED
+PASS mutated place rejected delivery spur over exclusion label
+Sign clearance: 1 Birch chevron overlaps P-MergeYield-2
+PASS mutated place rejected exit chevron across yield triangle
+PASS mutated place rejected collider at nominal bay edge
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5814
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 5811
+Workspace 1
+Review SHA-256 2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43
+exit=0
+
+$ stat -c report\ before\ device:inode=%d:%i\ size=%s dist/place-audit.json
+report before device:inode=2096:1637432 size=1319
+exit=0
+
+$ npm test
+
+> grow-a-farm@0.2.0 test
+> npm run check:architecture && npm run test:unit
+
+
+> grow-a-farm@0.2.0 check:architecture
+> depcruise src --config .dependency-cruiser.cjs && eslint src
+
+
+✔ no dependency violations found (46 modules, 97 dependencies cruised)
+
+
+> grow-a-farm@0.2.0 test:unit
+> rbxtsc -p tsconfig.test.json --rojo unit.project.json --includePath dist/unit-include && lunit dist/unit/tests/unit --project unit.project.json
+
+
+[[32m✓[0m] InventoryTests (0ms)
+ │	├── [[32m✓[0m] depositConservesEveryItemOnce (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] rejectInvalidCollections (0ms) [32mPASSED[0m
+
+[[32m✓[0m] ReplicationTests (0ms)
+ │	├── [[32m✓[0m] replacementsHandleDuplicatesGapsAndColdJoin (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] validatesSchemaAndFieldLocalBounds (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] preservesTotalsWhenHintsExceedTheWireBudget (0ms) [32mPASSED[0m
+
+[[32m✓[0m] FarmingTests (1ms)
+ │	├── [[32m✓[0m] movementAndCooldownAreServerDecisions (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] sixPlayersCanFarmIndependently (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] anotherFieldAndPadAreIneligibleEvenWithinTravelBudget (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] partialPatchesAndRadiusUseActualDimensions (0ms) [32mPASSED[0m
+ │	├── [[32m✓[0m] assignmentSurvivesRespawnAndEndsOnLeave (0ms) [32mPASSED[0m
+ │	└── [[32m✓[0m] fieldLocalClaimsAndDeadlines (0ms) [32mPASSED[0m
+
+	Ran 11 tests in 1ms
+		Passed: 11
+		Failed: 0
+		Skipped: 0
+
+exit=0
+
+$ npm run build
+
+> grow-a-farm@0.2.0 build
+> npm run compile && mkdir -p dist/raw && rojo build default.project.json -o dist/raw/grow-a-farm.rbxl && npm run build:validate
+
+
+> grow-a-farm@0.2.0 compile
+> node scripts/prepare-dirs.mjs && rbxtsc
+
+Building project 'grow-a-farm'
+Built project to grow-a-farm.rbxl
+
+> grow-a-farm@0.2.0 build:validate
+> raw=dist/raw/grow-a-farm.rbxl final=dist/grow-a-farm.rbxl report=dist/place-audit.json manifest=tools/build/static-manifest.tsv catalog=tools/build/asset-catalog.tsv && revision=$(git rev-parse HEAD) && previous_report=$(if test -e "$report"; then stat -c "%d:%i" -- "$report"; fi) && lune run tools/build/place-audit.luau apply "$raw" "$final" "$report" "$manifest" "$catalog" "$revision" && node --input-type=module -e 'import assert from "node:assert/strict";
+> import { createHash } from "node:crypto";
+> import { lstatSync, readFileSync } from "node:fs";
+>
+> const [raw, final, reportPath, manifest, catalog, revision, previousReport] = process.argv.slice(1);
+> const current = lstatSync(reportPath, { bigint: true });
+> assert(current.isFile() && current.dev + ":" + current.ino !== previousReport, "apply must publish a fresh report");
+> const report = JSON.parse(readFileSync(reportPath, "utf8"));
+> assert.equal(report.version, 1, "unexpected place report version");
+> assert.equal(report.mode, "apply", "expected an apply report");
+> assert(report.result === "validated" || report.result === "no_candidates", "apply report was unsuccessful");
+> for (const check of ["input", "eligibility", "roundTrip", "preservation", "rawImmutable", "publication"]) {
+>   assert.equal(report.validation[check], "passed", "failed place validation: " + check);
+> }
+> assert.equal(report.provenance.sourceRevision, revision, "place report revision mismatch");
+>
+> function verify(path, sha256) {
+>   const content = readFileSync(path);
+>   assert.equal(createHash("sha256").update(content).digest("hex"), sha256, path + " SHA-256 mismatch");
+>   return content.length;
+> }
+>
+> assert.equal(verify(raw, report.provenance.rawSha256), report.provenance.rawBytes, "raw place size mismatch");
+> verify(manifest, report.provenance.manifestSha256);
+> verify(catalog, report.provenance.catalogSha256);
+> assert.equal(verify(final, report.after.sha256), report.after.bytes, "final place size mismatch");
+> console.log("PASS fresh apply report and exact place provenance");' -- "$raw" "$final" "$report" "$manifest" "$catalog" "$revision" "$previous_report"
+
+no_candidates (0 candidates, apply)
+PASS fresh apply report and exact place provenance
+exit=0
+
+$ npm run test:place
+
+> grow-a-farm@0.2.0 test:place
+> lune run tests/check-place.luau
+
+PASS production entry points, Flamework and test isolation
+exit=0
+
+$ test 2096:1637432 != 2096:1637438
+exit=0
+
+$ lune run tests/six-farm-graybox/production.luau a8e44170a113209b171bf9a671cce4633a3fd189
+PASS reopened dist/raw/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS reopened dist/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS production apply report, manifest and catalog identities
+exit=0
+
+$ stat -c device:inode=%d:%i\ bytes=%s\ %n dist/six-farm-graybox.rbxl dist/raw/grow-a-farm.rbxl dist/grow-a-farm.rbxl dist/place-audit.json
+device:inode=2096:1636620 bytes=242977 dist/six-farm-graybox.rbxl
+device:inode=2096:1637409 bytes=108028 dist/raw/grow-a-farm.rbxl
+device:inode=2096:1637437 bytes=108028 dist/grow-a-farm.rbxl
+device:inode=2096:1637438 bytes=1319 dist/place-audit.json
+exit=0
+
+$ sha256sum dist/six-farm-graybox.rbxl dist/raw/grow-a-farm.rbxl dist/grow-a-farm.rbxl dist/place-audit.json
+2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43  dist/six-farm-graybox.rbxl
+96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258  dist/raw/grow-a-farm.rbxl
+96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258  dist/grow-a-farm.rbxl
+d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f  dist/place-audit.json
+exit=0
+
+$ cmp dist/place-audit.json .dev/six-farm-graybox/artifacts/production-apply.json
+exit=0

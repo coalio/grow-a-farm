@@ -1,8 +1,32 @@
-# One-field baseline
+# COA-9 · Desktop measurements for the one-field wheat loop
 
-> **Checkpoint:** Accepted 0415 exporter only, not the later resource experiment. The long Studio trace supports retention and delivered callbacks, not presented frames. Physical validation is deferred.
+**Done** · [Task index](../README.md)
 
-## Historical implementation record
+Parent: [COA-3](../wheat-loop-verification/summary.md)
+
+On `develop`: [PR #9](https://github.com/coalio/grow-a-farm/pull/9) · [63c8b7c5](https://github.com/coalio/grow-a-farm/commit/63c8b7c5bb7a7fcd9a2dcca4468d682618cce585).
+
+Separate GitHub branch: [wip/coa-9-resource-sampler](https://github.com/coalio/grow-a-farm/tree/wip/coa-9-resource-sampler) · [9ded0772](https://github.com/coalio/grow-a-farm/commit/9ded0772cf19a5bbac3e12c3798934c3e7e7f795).
+
+## Objective and scope
+
+Measure the implemented one-field desktop loop without treating delivered callbacks as displayed frames.
+
+## Decisions and verified results
+
+The accepted 0415 sampler passed bundle, lifecycle, route, export and analyzer replay. The recorded 37 measured laps delivered 55,380 PreRender intervals; p95 was 17.8391 ms. Useful first control and hardware performance are unscored.
+
+## Files and evidence
+
+[Branch and resume point](artifacts/checkpoint.md) · [observations](artifacts/observations.md) · [Evidence inventory](artifacts/README.md)
+
+## Limits and next action
+
+The later resource collector is branch-only. Its independent review passed but final parent acceptance was not observed. Do not activate it or substitute its data for the reference.
+
+---
+
+## Historical implementation notes
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 
@@ -33,7 +57,7 @@ Studio delivery and export were compiled offline. Roblox signal cadence, engine 
 
 ### Operating evidence and reproduction
 
-The independent short ON run used an ordinary StarterPlayerScripts LocalScript in Studio 0.751.0.7511608 after a ready join. At 2027-01-01T08:42:18.710Z the run `a4d9f7b7-d225-4c71-a95b-92481db6d56d` hit “The current thread cannot read 'FrameNumber' (lacking capability InternalTest)” in `OneFieldBaseline:282` from line 365 (`baseline.client.luau:70`, with another access at line 76). It ended `error` before the collector existed. A subsequent Export reported that it needed a finished capture and emitted zero records. The external verifier exited 1 with `unmeasured`, reason `missing end record`. The prior matched OFF route completed two laps. A cancelled OFF was rejected. The two authorized operator evidence files were read and their digests recorded below. No Studio rerun was performed.
+The independent short ON run used an ordinary StarterPlayerScripts LocalScript in Studio 0.751.0.7511608 after a ready join. At 2027-01-01T08:42:18.710Z the run `[trial identifier omitted]` hit “The current thread cannot read 'FrameNumber' (lacking capability InternalTest)” in `OneFieldBaseline:282` from line 365 (`baseline.client.luau:70`, with another access at line 76). It ended `error` before the collector existed. A subsequent Export reported that it needed a finished capture and emitted zero records. The external verifier exited 1 with `unmeasured`, reason `missing end record`. The prior matched OFF route completed two laps. A cancelled OFF was rejected. The two authorized operator evidence files were read and their digests recorded below. No Studio rerun was performed.
 
 At this increment's SessionStart, the same branch and HEAD had 58 approved dirty files, including 41 frozen COA-4 through COA-6 inputs. Before repairing, the real old short ON bundle was generated and loaded under Lune with ordinary-client engine boundaries. Its public Start event reached the same generated line 282 and failed before subscribing. The exact RED command, output and exit 1 are preserved in the [repair RED](artifacts/repair-0101-0300-initial-red.txt) and [validation record](artifacts/repair-0101-0300-validation.md). The existing collector evidence predates this increment and remains in place.
 

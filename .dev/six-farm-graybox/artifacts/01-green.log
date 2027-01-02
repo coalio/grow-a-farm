@@ -1,0 +1,23 @@
+Failed to write document to buffer - Property type mismatch: Expected TextLabel.FontFace to be of type Font, but it was of type EnumItem on instance SixFarmGraybox.Plaza.Slots.Slot-0.Face.Text
+[Stack Begin]
+    Script '[C]'
+    Script '__mlua_async_poll', Line 29
+    Script './tools/build/six-farm-graybox/model', Line 43
+[Stack End]
+
+exit=1
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+Failed to get property 'Position' - missing default value
+[Stack Begin]
+    Script '[C]'
+    Script '__mlua_index', Line 31
+    Script './tests/six-farm-graybox/check', Line 51
+    Script './tests/six-farm-graybox/check', Line 84
+[Stack End]
+
+exit=1
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+PASS serialized isolation, safe review start, outward slots and signed S1
+exit=0

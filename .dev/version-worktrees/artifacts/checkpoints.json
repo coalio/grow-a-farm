@@ -1,0 +1,114 @@
+[
+  {
+    "checkpoint": "4",
+    "subject": "feat(build): audit raw places and write a validated output",
+    "commit": "8af7404a2739b817776f0590926dfa6aef82f069",
+    "retainedBy": "PR #8",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "5",
+    "subject": "test(build): cover mixed scenery and protected geometry",
+    "commit": "872c3176f7d096d7689306e244062f65c455eaf0",
+    "retainedBy": "PR #8",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "6",
+    "subject": "ci(build): gate place artifacts on the validation report",
+    "commit": "577bc153627e15bd5ca36bbe14b47837311b2284",
+    "retainedBy": "PR #8",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "9a",
+    "subject": "test(studio): preserve the reviewed wheat route sampler and exporter",
+    "commit": "63c8b7c5bb7a7fcd9a2dcca4468d682618cce585",
+    "retainedBy": "PR #9",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "9",
+    "subject": "test(studio): checkpoint resource sampling pending final acceptance",
+    "commit": "9ded0772cf19a5bbac3e12c3798934c3e7e7f795",
+    "retainedBy": "wip/coa-9-resource-sampler",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "227",
+    "subject": "test(studio): archive the canceled worker isolation experiment",
+    "commit": "33a3a31502a782df82d3364cd76ac4ae61cc00ac",
+    "retainedBy": "archive/coa-227-studio-isolation",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "31",
+    "subject": "feat(world): add an isolated six-farm review scene",
+    "commit": "33f84db8168ae3642feb3f654ecf15dc8e6c45d4",
+    "retainedBy": "PR #10",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "41",
+    "subject": "test(world): capture the original six-farm envelope overlaps",
+    "commit": "f48206b96d4c06fba925bab7b0d1ff7062200055",
+    "retainedBy": "PR #11",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "41-fit",
+    "subject": "fix(world): clear starter fields and verify all farm envelopes",
+    "commit": "cc02f4802dddd56e100be26ce994ca19e5bc4e33",
+    "retainedBy": "PR #11",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "53",
+    "subject": "test(world): reproduce loaded approach conflicts and recovery",
+    "commit": "414eec3f462402f8e4a86ec097be6dd0e2c53c21",
+    "retainedBy": "wip/coa-53-route-sweeps",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "53-stop",
+    "subject": "test(world): check stock transfers and blocked route recovery",
+    "commit": "c88a04b39ad63340bb31d69ef64c3212542ed6db",
+    "retainedBy": "wip/coa-53-route-sweeps",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "48",
+    "subject": "feat(review): checkpoint fountain arrival slot allocation",
+    "commit": "ec826e1997a95ad37fa355f1a2cc7dc963f32340",
+    "retainedBy": "wip/coa-48-fountain-arrivals",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "48-review",
+    "subject": "fix(review): preserve respawn and readiness corrections",
+    "commit": "32b9174eb06a59b815b37c2f861366ef44eafc56",
+    "retainedBy": "wip/coa-48-fountain-arrivals",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "48-camera",
+    "subject": "feat(review): bind the isometric camera to fountain arrivals",
+    "commit": "5170eb4aa4e83add587d53293d44977a3e394aeb",
+    "retainedBy": "wip/coa-48-fountain-arrivals",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "48-party",
+    "subject": "test(review): checkpoint the unverified six-client arrival scenario",
+    "commit": "4d7b7027e348ffe55036734f1e29af84d228671f",
+    "retainedBy": "wip/coa-48-fountain-arrivals",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  },
+  {
+    "checkpoint": "50-views",
+    "subject": "test(review): pin corrected fences with the isometric camera",
+    "commit": "4602be78894ce237a377f23cf2b74f6a8633c55e",
+    "retainedBy": "wip/coa-50-sightlines",
+    "sourceBase": "a8e44170a113209b171bf9a671cce4633a3fd189"
+  }
+]

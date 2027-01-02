@@ -1,0 +1,26 @@
+$ lune run tests/six-farm-graybox/check.luau
+Sign clearance: 1 Birch gate label obscured by GatePost
+Sign clearance: 1 Birch gate label obscured by fence-right-1
+Sign clearance: 2 Bramble gate label obscured by GatePost
+Sign clearance: 2 Bramble gate label obscured by fence-right-1
+Sign clearance: 3 Pine gate label obscured by GatePost
+Sign clearance: 3 Pine gate label obscured by fence-right-1
+Sign clearance: 4 Aspen gate label obscured by GatePost
+Sign clearance: 4 Aspen gate label obscured by fence-right-1
+Sign clearance: 5 Stone gate label obscured by GatePost
+Sign clearance: 5 Stone gate label obscured by fence-right-1
+Sign clearance: 6 Willow gate label obscured by GatePost
+Sign clearance: 6 Willow gate label obscured by fence-right-1
+Sign clearance: WestFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork obstructs 18-stud sight triangle at 5 Stone
+Sign clearance: WestFork obstructs 18-stud sight triangle at 2 Bramble
+./tests/six-farm-graybox/plots:89: 1 Birch gate label obscured by GatePost
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/plots', Line 89
+    Script './tests/six-farm-graybox/check', Line 85
+    Script './tests/six-farm-graybox/check', Line 145
+[Stack End]
+
+exit=1

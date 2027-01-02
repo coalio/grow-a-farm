@@ -1,0 +1,8 @@
+Slot-0 center (16.000, 0.000, 0.000) face (1.000, -0.000, -0.000) on Ring-1807, Ring-1831, Ring-1853, Ring-1860; water 6.064; vehicle proxy 91.464; nearest avatar centers 16.000; envelope gap 8.929
+Slot-1 center (8.000, 0.000, 13.856) face (0.500, -0.000, 0.866) on Ring-1905, Ring-1905-W, Ring-1914, Ring-1918, Ring-1921, Ring-1942, Ring-1942-E, Ring-1946, Ring-1946-E; water 6.064; vehicle proxy 99.464; nearest avatar centers 16.000; envelope gap 8.929
+Slot-2 center (-8.000, 0.000, 13.856) face (-0.500, -0.000, 0.866) on Ring-1904, Ring-1904-E, Ring-1911, Ring-1915, Ring-1920, Ring-1941, Ring-1941-W, Ring-1945, Ring-1945-W; water 6.064; vehicle proxy 99.464; nearest avatar centers 16.000; envelope gap 8.929
+Slot-3 center (-16.000, 0.000, 0.000) face (-1.000, -0.000, -0.000) on Ring-1806, Ring-1828, Ring-1852, Ring-1857; water 6.064; vehicle proxy 91.464; nearest avatar centers 16.000; envelope gap 8.929
+Slot-4 center (-8.000, 0.000, -13.856) face (-0.500, -0.000, -0.866) on Ring-1705, Ring-1705-W, Ring-1723, Ring-1723-W, Ring-1728, Ring-1730, Ring-1734, Ring-1746, Ring-1746-E; water 6.064; vehicle proxy 99.464; nearest avatar centers 16.000; envelope gap 8.929
+Slot-5 center (8.000, 0.000, -13.856) face (0.500, -0.000, -0.866) on Ring-1706, Ring-1706-E, Ring-1724, Ring-1724-E, Ring-1729, Ring-1733, Ring-1737, Ring-1749, Ring-1749-W; water 6.064; vehicle proxy 99.464; nearest avatar centers 16.000; envelope gap 8.929
+PASS exact frozen world, two isolated mounts, six supported outward arrivals and clear escape probes
+PASS raw and final wheat bytes and explicit review-runtime exclusion

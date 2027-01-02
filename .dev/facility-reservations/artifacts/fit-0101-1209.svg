@@ -1,0 +1,868 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3840" height="3690" viewBox="0 0 3840 3690" role="img" aria-labelledby="title desc">
+<title id="title">Keep a path home | COA-40</title><desc id="desc">Two entrance-relative farm overlays, with the corresponding starter and maximum footprints on both banks. Enlargements show the field pocket and customer bypass.</desc>
+<defs>
+<pattern id="survey" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#6f9375" stroke-width=".52" opacity=".55" fill="none"/><path d="M10 8v4M8 10h4" stroke="#6f9375" stroke-width=".35" opacity=".53"/></pattern>
+<pattern id="grow" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 5L5 -1 M0 12L12 0" stroke="#654f25" opacity=".32" stroke-width="1"/></pattern>
+<pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M3 0V6" stroke="#e1a334" stroke-width="2.3"/></pattern>
+<pattern id="soil" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6V6H0Z" stroke="#986617" opacity=".45" stroke-width=".5" fill="none"/></pattern>
+<g id="tree"><path d="M-7 -4L-1 -10L7 -7L11 1L5 8L-4 9L-10 3Z" fill="#183f34"/><path d="M-10 -3L-4 -10L6 -10L9 -3L4 5L-5 6Z" fill="#35624a"/><path d="M-8 -4L-3 -10L5 -9L0 -4Z" fill="#54815a"/></g>
+<g id="pine"><path d="M0 -13L10 6L2 4L2 9H-2V4L-10 6Z" fill="#0e332d"/><path d="M0 -13V4L-10 6Z" fill="#477958"/></g>
+<g id="brush"><circle r="6" fill="#5f8145"/><circle cx="-2" cy="-2" r="4" fill="#99b467"/><path d="M3 5L5 0L10 1L12 5L9 7H5Z" fill="#8f937c" stroke="#454e3d" stroke-width=".6"/></g>
+<path id="chev" d="M-3 -4L3 0L-3 4" stroke="#fff7d9" fill="none" stroke-width="1.6"/>
+<path id="qdir" d="M-3 -2.5L3 0L-3 2.5Z" fill="#762957"/>
+<path id="merge" d="M0 5L-6 -5H6Z" fill="#fff9df" stroke="#663417" stroke-width="1.35"/>
+</defs>
+<rect x="0" y="0" width="3840" height="3690" fill="#fbf7e8" stroke="none" stroke-width="0" rx="0" />
+<rect x="0" y="0" width="3840" height="158" fill="#123c36" stroke="none" stroke-width="0" rx="0" />
+<rect x="82" y="34" width="9" height="94" fill="#ffca54" stroke="none" stroke-width="0" rx="0" />
+<text x="126" y="57" text-anchor="start" font-family="Arial" font-weight="700" font-size="26" fill="#c4eee2">GROW A FARM     /     WORLD DESIGN                                    COA-40     •     01</text>
+<text x="122" y="128" text-anchor="start" font-family="Georgia" font-weight="700" font-size="68" fill="#fbf7e8">Keep a path home</text>
+<text x="1236" y="69" text-anchor="start" font-family="Georgia" font-weight="700" font-size="42" fill="#fbf7e8">Reserve the full roof. Keep the two cuts open.</text>
+<text x="1238" y="119" text-anchor="start" font-family="Arial" font-weight="400" font-size="31" fill="#c4eee2">Turn the clearing, not the camera. Both maps face inward from G and carry both tiers.</text>
+<text x="3755" y="65" text-anchor="end" font-family="Arial" font-weight="700" font-size="28" fill="#ffca54">FIT    /    0101-1209    •    R1</text>
+<text x="3755" y="117" text-anchor="end" font-family="Arial" font-weight="700" font-size="25" fill="#fbf7e8">RELATIVE UNITS     /     NOT STUDS</text>
+<circle cx="124" cy="211" r="34" fill="#123c36" stroke="none" stroke-width="0" />
+<text x="124" y="224" text-anchor="middle" font-family="Arial" font-weight="700" font-size="37" fill="#fff9df">W</text>
+<text x="193" y="232" text-anchor="start" font-family="Georgia" font-weight="700" font-size="47" fill="#123c36">Starter emphasis</text>
+<text x="1880" y="228" text-anchor="end" font-family="Arial" font-weight="700" font-size="33" fill="#123c36">1  Birch      /      2  Bramble      /      3  Pine</text>
+<text x="80" y="279" text-anchor="start" font-family="Arial" font-weight="400" font-size="27" fill="#405f53">Solid starter • dashed future cores • removable cover on locked plots</text>
+<text x="1880" y="277" text-anchor="end" font-family="Arial" font-weight="700" font-size="26" fill="#123c36">Δ(X, Z) = (−i, −r)</text>
+<g id="W-plan" transform="translate(980 2196) scale(3)">
+<g id="W-drawing">
+<rect x="-300" y="-632" width="600" height="750" fill="#123c36" stroke="none" stroke-width="0" rx="0" />
+<g id="W-belt"><title>Removable natural edge; no planting quantities</title>
+<use xlink:href="#tree" transform="translate(-282 4) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-287 -26) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-277 -50) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-284 -71) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-282 -88) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-283 -116) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-280 -137) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-281 -159) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-284 -184) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-285 -206) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-286 -257) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-283 -326) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-287 -348) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-279 -369) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-279 -387) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-279 -413) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-284 -437) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-278 -456) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-280 -484) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-281 -506) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-284 -525) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-265 -1) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-264 -25) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-255 -48) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-264 -66) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-262 -95) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-255 -118) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-261 -140) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-260 -412) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-260 -441) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-262 -459) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-258 -485) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-257 -507) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-265 -527) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-243 -2) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-243 -21) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-234 -45) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-238 -72) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-240 -96) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-243 -416) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-240 -435) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-238 -460) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-236 -480) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-242 -503) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-234 -526) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-216 4) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-214 -27) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-212 -50) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-219 -69) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-217 -462) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-213 -482) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-212 -505) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-216 -525) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-197 -3) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-189 -21) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-194 -49) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-193 -483) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-191 -510) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-196 -531) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-167 0) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-176 -23) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-175 -509) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-177 -527) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-150 -3) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-133 1) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(176 -508) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(176 -528) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(199 -480) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(207 -505) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(201 -528) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(229 -2) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(224 -24) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(224 -45) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(221 -73) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(219 -463) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(228 -486) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(225 -507) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(229 -528) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(242 -3) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(245 -20) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(249 -44) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(249 -66) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(247 -95) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(250 -116) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(241 -416) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(244 -437) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(250 -456) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(241 -480) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(246 -503) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(251 -527) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(273 0) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(268 -24) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(271 -45) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(264 -69) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(270 -92) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(263 -119) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(271 -138) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(269 -366) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(266 -392) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(264 -413) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(269 -435) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(265 -456) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(265 -480) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(268 -508) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(264 -527) rotate(0) scale(1)"/>
+</g>
+<circle cx="0" cy="-260" r="284" fill="#e7ebcc" stroke="#87a36d" stroke-width="4" id="W-glade"/>
+<circle cx="0" cy="-260" r="284" fill="url(#survey)" stroke="none" stroke-width="0" />
+<rect x="78" y="-64" width="106" height="83" fill="#eee1bb" stroke="#bba576" stroke-width="0.7" rx="0" id="W-forecourt"/>
+<rect x="-18" y="0" width="36" height="58" fill="#e9e2c4" stroke="none" stroke-width="0" rx="0" />
+<rect x="-55" y="-532" width="110" height="25" fill="#eeddb4" stroke="#c1aa7e" stroke-width="1" rx="0" />
+<use xlink:href="#brush" transform="translate(-204 -212) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-204 -181) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-137 -375) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-60 -35) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(204 -212) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(204 -181) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(137 -375) rotate(0) scale(0.75)"/>
+<g id="W-footprints"><title>Outer limits include overhangs; solid seed or dashed future core</title>
+<g id="W-DA"><title>Dairy / maximum height 34 U</title>
+<rect x="-124" y="-464" width="68" height="52" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-DA-max"/>
+<rect x="-124" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-112" y="-452" width="44" height="28" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-DA-starter" stroke-dasharray="3 2"/>
+<text x="-90.0" y="-440.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Dairy</text>
+<text x="-90.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">DA   /   34</text>
+<use xlink:href="#brush" transform="translate(-118 -458) rotate(0) scale(0.55)"/>
+</g>
+<g id="W-OR"><title>Orchard / maximum height 38 U</title>
+<rect x="-34" y="-464" width="68" height="52" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-OR-max"/>
+<rect x="-34" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-22" y="-452" width="44" height="28" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-OR-starter" stroke-dasharray="3 2"/>
+<text x="0.0" y="-440.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Orchard</text>
+<text x="0.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">OR   /   38</text>
+<use xlink:href="#brush" transform="translate(-28 -458) rotate(0) scale(0.55)"/>
+</g>
+<g id="W-WS"><title>Workshop / maximum height 42 U</title>
+<rect x="56" y="-464" width="68" height="52" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-WS-max"/>
+<rect x="56" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="68" y="-452" width="44" height="28" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-WS-starter" stroke-dasharray="3 2"/>
+<text x="90.0" y="-440.756" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="6.8" fill="#123c36">Workshop</text>
+<text x="90.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">WS   /   42</text>
+<use xlink:href="#brush" transform="translate(62 -458) rotate(0) scale(0.55)"/>
+</g>
+<g id="W-WH"><title>Wheat / maximum height 12 U</title>
+<rect x="-194" y="-370" width="167" height="128" fill="#f3ce72" stroke="#123c36" stroke-width="1.35" rx="0" id="W-WH-max"/>
+<rect x="-194" y="-370" width="167" height="128" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-43" y="-281" width="16" height="39" fill="#f2efcb" stroke="#405f53" stroke-width="0.5" rx="0" id="W-recess"/>
+<rect x="-43" y="-298" width="16" height="17" fill="#eeecca" stroke="none" stroke-width="0" rx="0" />
+<rect x="-117" y="-328" width="76" height="76" fill="#faf1c5" stroke="#123c36" stroke-width="0.6" rx="0" id="W-fieldsafe"/>
+<rect x="-115" y="-326" width="72" height="72" fill="#f5dc87" stroke="#123c36" stroke-width="1.25" rx="0" id="W-WH-starter"/>
+<rect x="-115" y="-326" width="72" height="72" fill="url(#grain)" stroke="none" stroke-width="0" rx="0" />
+<g transform="translate(-115 -326)"><rect x="0" y="0" width="72" height="72" fill="url(#soil)" stroke="none" stroke-width="0" rx="0" /></g>
+<path d="M-42.4 -298 L-42.4 -326.6 L-115.6 -326.6 L-115.6 -253.4 L-42.4 -253.4 L-42.4 -282" fill="none" stroke="#73411e" stroke-width="1.2" id="W-field-rail"/>
+<circle cx="-42.4" cy="-282" r="0.68" fill="#123c36" stroke="none" stroke-width="0" />
+<circle cx="-42.4" cy="-298" r="0.68" fill="#123c36" stroke="none" stroke-width="0" />
+<rect x="-99.5" y="-304.5" width="41" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="-79" y="-295.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fbf7e8">START</text>
+<rect x="-99.0" y="-289.0" width="40" height="12" fill="#fff9df" stroke="none" stroke-width="0" rx="2" /><text x="-79" y="-280.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">12 × 12</text>
+<rect x="-170.0" y="-318.5" width="34" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="-153" y="-309.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#ffca54">WH</text>
+<text x="-153" y="-293.7" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="10" fill="#123c36">Wheat</text>
+<text x="-153" y="-281.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">H 10 / 12</text>
+<use xlink:href="#brush" transform="translate(-166 -346) rotate(0) scale(1.1)"/>
+<use xlink:href="#brush" transform="translate(-137 -260) rotate(0) scale(1.1)"/>
+<use xlink:href="#brush" transform="translate(-84 -345) rotate(0) scale(1.1)"/>
+</g>
+<g id="W-LV"><title>Livestock / maximum height 32 U</title>
+<rect x="40" y="-370" width="154" height="128" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-LV-max"/>
+<rect x="40" y="-370" width="154" height="128" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="66" y="-338" width="92" height="70" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-LV-starter" stroke-dasharray="3 2"/>
+<rect x="78.0" y="-315.5" width="68" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="112" y="-306.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fbf7e8">LV   ·   H 0 / 32</text>
+<text x="112" y="-288.37" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="11" fill="#123c36">Livestock</text>
+<text x="112" y="-275.855" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.5" fill="#123c36">COOP  +  RANGE</text>
+<use xlink:href="#brush" transform="translate(65 -346) rotate(0) scale(1.05)"/>
+<use xlink:href="#brush" transform="translate(161 -346) rotate(0) scale(1.05)"/>
+<use xlink:href="#brush" transform="translate(107 -252) rotate(0) scale(1.05)"/>
+<use xlink:href="#brush" transform="translate(176 -274) rotate(0) scale(1.05)"/>
+</g>
+<g id="W-MI"><title>Mill / maximum height 64 U</title>
+<rect x="-180" y="-190" width="84" height="46" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-MI-max"/>
+<rect x="-180" y="-190" width="84" height="46" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-162" y="-181" width="48" height="28" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-MI-starter" stroke-dasharray="3 2"/>
+<text x="-138.0" y="-169.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Mill</text>
+<text x="-138.0" y="-158.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">MI   /   64</text>
+<use xlink:href="#brush" transform="translate(-174 -184) rotate(0) scale(0.55)"/>
+</g>
+<g id="W-BA"><title>Bakery / maximum height 40 U</title>
+<rect x="96" y="-190" width="84" height="46" fill="#f4e8be" stroke="#123c36" stroke-width="1.35" rx="0" id="W-BA-max"/>
+<rect x="96" y="-190" width="84" height="46" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="114" y="-181" width="48" height="28" fill="#dae2ba" stroke="#123c36" stroke-width="1.25" rx="0" id="W-BA-starter" stroke-dasharray="3 2"/>
+<text x="138.0" y="-169.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Bakery</text>
+<text x="138.0" y="-158.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">BA   /   40</text>
+<use xlink:href="#brush" transform="translate(102 -184) rotate(0) scale(0.55)"/>
+</g>
+<g id="W-HQ"><title>Barn / maximum height 52 U</title>
+<rect x="-48" y="-168" width="96" height="86" fill="#e7a186" stroke="#123c36" stroke-width="1.35" rx="0" id="W-HQ-max"/>
+<rect x="-48" y="-168" width="96" height="86" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-32" y="-140" width="64" height="58" fill="#b94b32" stroke="#123c36" stroke-width="1.25" rx="0" id="W-HQ-starter"/>
+<text x="0" y="-119.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#ffca54">HQ</text>
+<text x="0" y="-106.04" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="12" fill="#fff9df">Barn</text>
+<text x="0" y="-93.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">H 36 / 52</text>
+</g>
+<g id="W-ST"><title>Stand / maximum height 22 U</title>
+<rect x="104" y="-96" width="64" height="32" fill="#f7b76d" stroke="#123c36" stroke-width="1.35" rx="0" id="W-ST-max"/>
+<rect x="104" y="-96" width="64" height="32" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="104" y="-88" width="52" height="24" fill="#ffd988" stroke="#123c36" stroke-width="1.25" rx="0" id="W-ST-starter"/>
+<text x="130" y="-72.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#123c36">ST   Stand</text>
+</g>
+</g>
+<rect x="-44" y="-297" width="4" height="14" fill="#f6e0a1" stroke="none" stroke-width="0" rx="0" /><g id="W-reserves"><title>Turn and pass squares; interaction and service aprons; opposing holds</title>
+<rect x="-80" y="-172" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-0"/>
+<rect x="64" y="-172" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-1"/>
+<rect x="-8" y="-350" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-2"/>
+<rect x="-8" y="-398" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-3"/>
+<rect x="-8" y="-68" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-4"/>
+<rect x="-8" y="-28" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-5"/>
+<rect x="92" y="-28" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-6"/>
+<rect x="-54" y="-216" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-7"/>
+<rect x="38" y="-216" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="W-player-pass-8"/>
+<rect x="-230" y="-278" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-0"/>
+<rect x="214" y="-278" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-1"/>
+<rect x="-196" y="-126" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-2"/>
+<rect x="180" y="-126" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-3"/>
+<rect x="-8" y="-498" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-4"/>
+<rect x="-87" y="-234" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-5"/>
+<rect x="-178" y="-430" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-6"/>
+<rect x="162" y="-430" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-worker-pass-7"/>
+<rect x="-97" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-DA"/>
+<rect x="-7" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-OR"/>
+<rect x="83" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-WS"/>
+<rect x="-43" y="-297" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-WH"/>
+<rect x="26" y="-297" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-LV"/>
+<rect x="-143" y="-204" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-MI"/>
+<rect x="129" y="-204" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-BA"/>
+<rect x="-7" y="-82" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-HQ"/>
+<rect x="90" y="-87" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-p-ST"/>
+<rect x="-97" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-DA"/>
+<rect x="-7" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-OR"/>
+<rect x="83" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-WS"/>
+<rect x="-208" y="-337" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-WH"/>
+<rect x="-86" y="-252" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-seed"/>
+<rect x="194" y="-337" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-LV"/>
+<rect x="-194" y="-173" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-MI"/>
+<rect x="180" y="-173" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-BA"/>
+<rect x="-62" y="-125" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-HQl"/>
+<rect x="48" y="-125" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-HQr"/>
+<rect x="133" y="-110" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-w-ST"/>
+<rect x="137" y="-64" width="14" height="14" fill="#f7d9e1" stroke="#762957" stroke-width="1" rx="0" id="W-apron-customer"/>
+<rect x="90" y="5" width="20" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="W-apron-P"/>
+<rect x="-20" y="-529" width="40" height="19" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="W-apron-L"/><rect x="-20" y="-533" width="40" height="4" fill="#ffca54" stroke="#123c36" stroke-width="0.45" rx="0" id="W-sill-L"/><rect x="90" y="19" width="20" height="4" fill="#ffca54" stroke="#123c36" stroke-width="0.45" rx="0" id="W-sill-P"/>
+<rect x="-94" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-hold-0"/>
+<rect x="-62" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-hold-1"/>
+<rect x="48" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-hold-2"/>
+<rect x="80" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="W-hold-3"/>
+<rect x="-43" y="-297" width="16" height="14" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="W-throat"/>
+<rect x="-86" y="-252" width="14" height="10" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="W-stock-cut"/>
+<rect x="-41" y="-279" width="14" height="14" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="W-pad"/>
+<rect x="118" y="-10" width="14" height="12" fill="#ffca54" stroke="#762957" stroke-width="1" rx="0" id="W-spill"/>
+<path d="M-20 0 L-76 0 L-117 -17 L-153 -53" fill="none" stroke="#614023" stroke-width="2.3" id="W-fence-left"/>
+<rect x="-22" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-78" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-119" y="-19" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-155" y="-55" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-50" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<path d="M20 0 L76 0" fill="none" stroke="#614023" stroke-width="2.3" id="W-fence-right"/>
+<rect x="18" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="74" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="46" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+</g>
+<g id="W-lanes"><title>Road and pull-through bands; walking and service reservations in U</title>
+<path d="M0 94 L0 -82 M0 -60 L46 -60 L72 -86 L72 -182 L46 -208 L-46 -208 L-72 -182 L-72 -86 L-46 -60 L0 -60 M0 -208 L0 -412 M-90 -412 L-90 -390 L90 -390 L90 -412 M-136 -190 L-136 -208 L136 -208 L136 -190 M0 -290 L40 -290 M66 -80 L104 -80 M0 -20 L100 -20 L100 12 M100 -4 L114 -4" fill="none" stroke="#c0e6db" stroke-width="12" id="W-players-band" stroke-linejoin="round" />
+<path d="M-43 -290 L0 -290" fill="none" stroke="#c0e6db" stroke-width="14" id="W-approach-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M-34 -290 L-34 -272" fill="none" stroke="#c0e6db" stroke-width="10" id="W-delivery-spur-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M114 -4 L144 -4 L144 -57 L116 -57 L116 -20 L100 -20" fill="none" stroke="#edbed1" stroke-width="10" id="W-customer-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M0 -520 L0 -490 M-114 -490 L114 -490 M-90 -490 L-90 -464 M0 -490 L0 -464 M90 -490 L90 -464 M-114 -490 L-170 -434 L-170 -410 L-222 -358 L-222 -152 L-188 -118 L-48 -118 M-222 -330 L-194 -330 M-222 -166 L-180 -166 M114 -490 L170 -434 L170 -410 L222 -358 L222 -152 L188 -118 L48 -118 M222 -330 L194 -330 M222 -166 L180 -166 M-222 -226 L-79 -226 L-79 -252 M140 -118 L140 -96" fill="none" stroke="#fadbc4" stroke-width="12" id="W-workers-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M-300 94 L300 94" fill="none" stroke="#98ddcd" stroke-width="14" id="W-inner-band" stroke-linejoin="round" />
+<path d="M-300 -612 L300 -612" fill="none" stroke="#98ddcd" stroke-width="14" id="W-outer-band" stroke-linejoin="round" />
+<path d="M-300 57 L300 57" fill="none" stroke="#a34425" stroke-width="18" id="W-cars-band" stroke-linejoin="round" />
+<path d="M300 -574 L-300 -574" fill="none" stroke="#443458" stroke-width="20" id="W-trucks-band" stroke-linejoin="round" />
+<path d="M42 57 L68 31 L183 31 L209 57" fill="none" stroke="#a34425" stroke-width="16" id="W-parking-band" stroke-linejoin="round" />
+<path d="M162 -574 L130 -542 L-130 -542 L-162 -574" fill="none" stroke="#443458" stroke-width="18" id="W-loading-band" stroke-linejoin="round" />
+</g>
+<g id="W-routes"><title>Trace each centerline separately; two-way except shopper and vehicles</title>
+<path d="M0 94 L0 -82 M0 -60 L46 -60 L72 -86 L72 -182 L46 -208 L-46 -208 L-72 -182 L-72 -86 L-46 -60 L0 -60 M0 -208 L0 -412 M-90 -412 L-90 -390 L90 -390 L90 -412 M-136 -190 L-136 -208 L136 -208 L136 -190 M0 -290 L40 -290 M66 -80 L104 -80 M0 -20 L100 -20 L100 12 M100 -4 L114 -4" fill="none" stroke="#006b70" stroke-width="2.25" id="W-players" stroke-linejoin="round" />
+<path d="M-43 -290 L0 -290" fill="none" stroke="#006b70" stroke-width="2.25" id="W-approach" stroke-linejoin="round" />
+<path d="M-34 -290 L-34 -272" fill="none" stroke="#006b70" stroke-width="2.25" id="W-delivery-spur" stroke-linejoin="round" />
+<path d="M114 -4 L144 -4 L144 -57 L116 -57 L116 -20 L100 -20" fill="none" stroke="#762957" stroke-width="2.25" id="W-customer" stroke-linejoin="round" />
+<path d="M0 -520 L0 -490 M-114 -490 L114 -490 M-90 -490 L-90 -464 M0 -490 L0 -464 M90 -490 L90 -464 M-114 -490 L-170 -434 L-170 -410 L-222 -358 L-222 -152 L-188 -118 L-48 -118 M-222 -330 L-194 -330 M-222 -166 L-180 -166 M114 -490 L170 -434 L170 -410 L222 -358 L222 -152 L188 -118 L48 -118 M222 -330 L194 -330 M222 -166 L180 -166 M-222 -226 L-79 -226 L-79 -252 M140 -118 L140 -96" fill="none" stroke="#943b1d" stroke-width="2.25" id="W-workers" stroke-linejoin="round" stroke-dasharray="4 2"/>
+<path d="M-300 94 L300 94" fill="none" stroke="#006b70" stroke-width="2.25" id="W-inner" stroke-linejoin="round" />
+<path d="M-300 -612 L300 -612" fill="none" stroke="#006b70" stroke-width="2.25" id="W-outer" stroke-linejoin="round" />
+<path d="M-300 57 L300 57" fill="none" stroke="#f7dfba" stroke-width="0.85" id="W-cars" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M300 -574 L-300 -574" fill="none" stroke="#f7dfba" stroke-width="0.85" id="W-trucks" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M42 57 L68 31 L183 31 L209 57" fill="none" stroke="#f7dfba" stroke-width="0.85" id="W-parking" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M162 -574 L130 -542 L-130 -542 L-162 -574" fill="none" stroke="#f7dfba" stroke-width="0.85" id="W-loading" stroke-linejoin="round" stroke-dasharray="6 5"/>
+</g>
+<g id="W-controls"><title>Public ports; worker ports; priority and queue</title>
+<g id="W-p-DA"><circle cx="-90" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-OR"><circle cx="0" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-WS"><circle cx="90" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-WH"><circle cx="-43" cy="-290" r="5.3" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /><text x="-43" y="-287.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">F</text></g>
+<g id="W-p-LV"><circle cx="40" cy="-290" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-MI"><circle cx="-136" cy="-190" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-BA"><circle cx="136" cy="-190" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-HQ"><circle cx="0" cy="-82" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-ST"><circle cx="104" cy="-80" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="W-p-P"><circle cx="100" cy="12" r="5.3" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /><text x="100" y="14.211" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">P</text></g>
+<g id="W-p-D"><circle cx="-34" cy="-272" r="5.3" fill="#ffca54" stroke="#006b70" stroke-width="1.25" /><text x="-34" y="-269.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">D</text></g>
+<g id="W-w-DA"><circle cx="-90" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-OR"><circle cx="0" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-WS"><circle cx="90" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-WH"><circle cx="-194" cy="-330" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-seed"><circle cx="-79" cy="-252" r="5.3" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /><text x="-79" y="-249.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#943b1d">S</text></g>
+<g id="W-w-LV"><circle cx="194" cy="-330" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-MI"><circle cx="-180" cy="-166" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-BA"><circle cx="180" cy="-166" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-HQl"><circle cx="-48" cy="-118" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-HQr"><circle cx="48" cy="-118" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-ST"><circle cx="140" cy="-96" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="W-w-L"><circle cx="0" cy="-520" r="5.3" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /><text x="0" y="-517.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#943b1d">L</text></g>
+<path d="M-79 -118 L-72 -125 L-65 -118 L-72 -111 Z" fill="#ffca54" stroke="#123c36" stroke-width="1.3" id="W-yield-72l"/><text x="-72" y="-115.822" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.6" fill="#123c36">Y</text>
+<path d="M65 -118 L72 -125 L79 -118 L72 -111 Z" fill="#ffca54" stroke="#123c36" stroke-width="1.3" id="W-yield-72r"/><text x="72" y="-115.822" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.6" fill="#123c36">Y</text>
+<circle cx="144" cy="-15" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="W-wait-15"/>
+<circle cx="144" cy="-29" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="W-wait-29"/>
+<circle cx="144" cy="-43" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="W-wait-43"/>
+<use xlink:href="#qdir" transform="translate(126 -4) rotate(0) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(144 -22) rotate(-90) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(130 -57) rotate(180) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(116 -38) rotate(90) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(108 -20) rotate(180) scale(1)"/>
+<circle cx="144" cy="-57" r="5" fill="#fff9df" stroke="#762957" stroke-width="1.4" /><text x="144" y="-54.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#762957">Q</text>
+<circle cx="0" cy="0" r="8" fill="#ffca54" stroke="#123c36" stroke-width="1.4" /><text x="0" y="2.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">G</text>
+<use xlink:href="#chev" transform="translate(-254 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-86 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(258 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-254 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-38 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(242 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-90 -542) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(90 -542) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(81 31) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(165 31) rotate(0) scale(1.32)"/>
+<use xlink:href="#merge" transform="translate(196 44) rotate(-45) scale(1.08)"/>
+<use xlink:href="#merge" transform="translate(-146 -558) rotate(135) scale(1.08)"/>
+<g id="W-zebra"><title>One raised crossing; cars yield before stripes</title>
+<rect x="-10" y="63.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="59.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="55.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="51.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="47.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-21" y="48" width="2.6" height="18" fill="#fff9df" stroke="none" stroke-width="0" rx="0" id="W-stopbar"/>
+</g></g>
+</g></g>
+<g id="W-key" transform="translate(980 2196) scale(3)">
+<rect x="-291.0" y="-599.5" width="178" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-202" y="-590.624" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.2" fill="#c4eee2">OUTER WALK    /    N + S LINKS ONLY</text>
+<rect x="122.5" y="-599.5" width="163" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="204" y="-590.624" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.2" fill="#fbf7e8">FREIGHT   /   KEEP DOCK CLEAR</text>
+<rect x="-285.0" y="70.0" width="150" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-210" y="78.343" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.1" fill="#c4eee2">INNER WALK    /    TO PLAZA</text>
+<rect x="123.0" y="70.0" width="148" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="197" y="78.343" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.1" fill="#fbf7e8">CARS   /   SKIP FULL BAYS</text>
+<rect x="-147.5" y="-525.5" width="83" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-106" y="-516.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">L   /   REAR DOCK</text>
+<rect x="182.0" y="7.0" width="74" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="219" y="15.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">P   /   LANDING</text>
+<rect x="-132.0" y="9.5" width="92" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-86" y="18.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#ffca54">OPEN GATE   /   0,0</text>
+<rect x="-292" y="-503" width="105" height="69" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="-239" y="-489.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">GATE FRAME</text>
+<path d="M-271 -473 L-271 -447 L-245 -447" fill="none" stroke="#fff9df" stroke-width="1.2" />
+<path d="M-274 -472 L-268 -472 L-271 -479 Z" fill="#ffca54" stroke="none" stroke-width="0" />
+<path d="M-246 -450 L-246 -444 L-239 -447 Z" fill="#ffca54" stroke="none" stroke-width="0" />
+<text x="-244" y="-470.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">i    −X</text>
+<text x="-214" y="-444.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">r    −Z</text>
+<text x="-253" y="-456.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">G</text>
+<rect x="187" y="-503" width="105" height="69" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="239" y="-489.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">RELATIVE GRID</text>
+<path d="M209 -468H269" fill="none" stroke="#fff9df" stroke-width="1.2" />
+<path d="M209 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M229 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M249 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M269 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<text x="239" y="-447.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">3 × 20 U</text>
+<rect x="-292" y="-97" width="117" height="88" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="-233" y="-82.756" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.8" fill="#c4eee2">PLATE 02    /    ZEBRA TO G</text>
+<g id="key-1">
+<text x="-233" y="-63.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">1 Birch   594 → 495</text>
+</g>
+<g id="key-2">
+<text x="-233" y="-42.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">2 Bramble   510 → 411</text>
+</g>
+<g id="key-3">
+<text x="-233" y="-21.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">3 Pine   581 → 482</text>
+</g>
+<rect x="192" y="-97" width="100" height="77" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="242" y="-82.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">FIXED CAMERA</text>
+<text x="242" y="-64.426" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.8" fill="#fff9df">In   /   up-left</text>
+<text x="242" y="-48.525" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.5" fill="#fff9df">Right   /   up-right</text>
+<text x="242" y="-31.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#ffca54">Not screen-aligned</text>
+</g>
+<circle cx="2004" cy="211" r="34" fill="#123c36" stroke="none" stroke-width="0" />
+<text x="2004" y="224" text-anchor="middle" font-family="Arial" font-weight="700" font-size="37" fill="#fff9df">E</text>
+<text x="2073" y="232" text-anchor="start" font-family="Georgia" font-weight="700" font-size="47" fill="#123c36">Maximum emphasis</text>
+<text x="3760" y="228" text-anchor="end" font-family="Arial" font-weight="700" font-size="33" fill="#123c36">4  Aspen      /      5  Stone      /      6  Willow</text>
+<text x="1960" y="279" text-anchor="start" font-family="Arial" font-weight="400" font-size="27" fill="#405f53">Full hatched envelope • clear aprons and turning squares survive growth</text>
+<text x="3760" y="277" text-anchor="end" font-family="Arial" font-weight="700" font-size="26" fill="#123c36">Δ(X, Z) = (+i, +r)</text>
+<g id="E-plan" transform="translate(2860 2196) scale(3)">
+<g id="E-drawing">
+<rect x="-300" y="-632" width="600" height="750" fill="#123c36" stroke="none" stroke-width="0" rx="0" />
+<g id="E-belt"><title>Removable natural edge; no planting quantities</title>
+<use xlink:href="#tree" transform="translate(-285 0) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-280 -24) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-277 -49) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-284 -69) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-277 -92) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-284 -119) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-283 -136) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-283 -159) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-279 -180) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-287 -251) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-287 -272) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-281 -324) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-282 -344) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-280 -365) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-279 -389) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-278 -416) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-278 -439) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-278 -456) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-286 -479) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-283 -507) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-284 -526) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-255 3) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-259 -19) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-257 -42) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-261 -71) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-259 -95) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-258 -117) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-263 -141) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-263 -417) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-265 -441) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-264 -464) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-262 -484) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-261 -509) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-258 -526) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-236 0) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-238 -24) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-234 -44) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-234 -72) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-242 -89) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-240 -433) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-240 -462) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-238 -481) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-235 -507) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-236 -528) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-211 -2) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-218 -21) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-219 -50) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-219 -67) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-217 -458) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-217 -483) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-214 -502) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-220 -527) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-189 4) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-192 -25) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-190 -46) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(-198 -483) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-195 -503) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-198 -529) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-176 -1) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(-173 -26) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(-168 -507) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(-172 -526) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(-152 4) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(-132 4) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(182 -486) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(184 -507) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(176 -527) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(205 -481) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(201 -505) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(200 -528) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(228 -4) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(224 -27) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(227 -47) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(227 -65) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(229 -459) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(227 -481) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(229 -510) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(226 -532) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(246 3) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(244 -19) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(242 -47) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(250 -72) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(250 -90) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(242 -418) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(242 -434) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(247 -456) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(244 -486) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(243 -510) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(249 -527) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(265 1) rotate(0) scale(0.85)"/>
+<use xlink:href="#pine" transform="translate(265 -22) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(267 -42) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(272 -68) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(267 -93) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(264 -118) rotate(0) scale(1)"/>
+<use xlink:href="#tree" transform="translate(263 -142) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(271 -367) rotate(0) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(267 -387) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(264 -416) rotate(0) scale(1.2)"/>
+<use xlink:href="#pine" transform="translate(267 -437) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(265 -463) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(265 -487) rotate(0) scale(1)"/>
+<use xlink:href="#pine" transform="translate(270 -508) rotate(0) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(268 -527) rotate(0) scale(1)"/>
+</g>
+<circle cx="0" cy="-260" r="284" fill="#e7ebcc" stroke="#87a36d" stroke-width="4" id="E-glade"/>
+<circle cx="0" cy="-260" r="284" fill="url(#survey)" stroke="none" stroke-width="0" />
+<rect x="78" y="-64" width="106" height="83" fill="#eee1bb" stroke="#bba576" stroke-width="0.7" rx="0" id="E-forecourt"/>
+<rect x="-18" y="0" width="36" height="58" fill="#e9e2c4" stroke="none" stroke-width="0" rx="0" />
+<rect x="-55" y="-532" width="110" height="25" fill="#eeddb4" stroke="#c1aa7e" stroke-width="1" rx="0" />
+<use xlink:href="#brush" transform="translate(-204 -212) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-204 -181) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-137 -375) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(-60 -35) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(204 -212) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(204 -181) rotate(0) scale(0.75)"/>
+<use xlink:href="#brush" transform="translate(137 -375) rotate(0) scale(0.75)"/>
+<g id="E-footprints"><title>Outer limits include overhangs; solid seed or dashed future core</title>
+<g id="E-DA"><title>Dairy / maximum height 34 U</title>
+<rect x="-124" y="-464" width="68" height="52" fill="#e8c187" stroke="#123c36" stroke-width="1.35" rx="0" id="E-DA-max"/>
+<rect x="-124" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-112" y="-452" width="44" height="28" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-DA-starter" stroke-dasharray="3 2"/>
+<text x="-90.0" y="-440.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Dairy</text>
+<text x="-90.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">DA   /   34</text>
+</g>
+<g id="E-OR"><title>Orchard / maximum height 38 U</title>
+<rect x="-34" y="-464" width="68" height="52" fill="#c9d985" stroke="#123c36" stroke-width="1.35" rx="0" id="E-OR-max"/>
+<rect x="-34" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-22" y="-452" width="44" height="28" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-OR-starter" stroke-dasharray="3 2"/>
+<text x="0.0" y="-440.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Orchard</text>
+<text x="0.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">OR   /   38</text>
+</g>
+<g id="E-WS"><title>Workshop / maximum height 42 U</title>
+<rect x="56" y="-464" width="68" height="52" fill="#e8c187" stroke="#123c36" stroke-width="1.35" rx="0" id="E-WS-max"/>
+<rect x="56" y="-464" width="68" height="52" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="68" y="-452" width="44" height="28" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-WS-starter" stroke-dasharray="3 2"/>
+<text x="90.0" y="-440.756" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="6.8" fill="#123c36">Workshop</text>
+<text x="90.0" y="-429.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">WS   /   42</text>
+</g>
+<g id="E-WH"><title>Wheat / maximum height 12 U</title>
+<rect x="-194" y="-370" width="167" height="128" fill="#f3ce72" stroke="#123c36" stroke-width="1.35" rx="0" id="E-WH-max"/>
+<rect x="-194" y="-370" width="167" height="128" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-43" y="-281" width="16" height="39" fill="#f2efcb" stroke="#405f53" stroke-width="0.5" rx="0" id="E-recess"/>
+<rect x="-43" y="-298" width="16" height="17" fill="#eeecca" stroke="none" stroke-width="0" rx="0" />
+<rect x="-117" y="-328" width="76" height="76" fill="#faf1c5" stroke="#123c36" stroke-width="0.6" rx="0" id="E-fieldsafe"/>
+<rect x="-115" y="-326" width="72" height="72" fill="#f5dc87" stroke="#123c36" stroke-width="1.25" rx="0" id="E-WH-starter"/>
+<rect x="-115" y="-326" width="72" height="72" fill="url(#grain)" stroke="none" stroke-width="0" rx="0" />
+<g transform="translate(-115 -326)"><rect x="0" y="0" width="72" height="72" fill="url(#soil)" stroke="none" stroke-width="0" rx="0" /></g>
+<path d="M-42.4 -298 L-42.4 -326.6 L-115.6 -326.6 L-115.6 -253.4 L-42.4 -253.4 L-42.4 -282" fill="none" stroke="#73411e" stroke-width="1.2" id="E-field-rail"/>
+<circle cx="-42.4" cy="-282" r="0.68" fill="#123c36" stroke="none" stroke-width="0" />
+<circle cx="-42.4" cy="-298" r="0.68" fill="#123c36" stroke="none" stroke-width="0" />
+<rect x="-99.5" y="-304.5" width="41" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="-79" y="-295.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fbf7e8">START</text>
+<rect x="-99.0" y="-289.0" width="40" height="12" fill="#fff9df" stroke="none" stroke-width="0" rx="2" /><text x="-79" y="-280.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">12 × 12</text>
+<rect x="-170.0" y="-318.5" width="34" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="-153" y="-309.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#ffca54">WH</text>
+<text x="-153" y="-293.7" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="10" fill="#123c36">Wheat</text>
+<text x="-153" y="-281.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">H 10 / 12</text>
+</g>
+<g id="E-LV"><title>Livestock / maximum height 32 U</title>
+<rect x="40" y="-370" width="154" height="128" fill="#bbd286" stroke="#123c36" stroke-width="1.35" rx="0" id="E-LV-max"/>
+<rect x="40" y="-370" width="154" height="128" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="66" y="-338" width="92" height="70" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-LV-starter" stroke-dasharray="3 2"/>
+<rect x="78.0" y="-315.5" width="68" height="13" fill="#123c36" stroke="none" stroke-width="0" rx="2" /><text x="112" y="-306.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fbf7e8">LV   ·   H 0 / 32</text>
+<text x="112" y="-288.37" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="11" fill="#123c36">Livestock</text>
+<text x="112" y="-275.855" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.5" fill="#123c36">COOP  +  RANGE</text>
+</g>
+<g id="E-MI"><title>Mill / maximum height 64 U</title>
+<rect x="-180" y="-190" width="84" height="46" fill="#e8c187" stroke="#123c36" stroke-width="1.35" rx="0" id="E-MI-max"/>
+<rect x="-180" y="-190" width="84" height="46" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-162" y="-181" width="48" height="28" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-MI-starter" stroke-dasharray="3 2"/>
+<text x="-138.0" y="-169.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Mill</text>
+<text x="-138.0" y="-158.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">MI   /   64</text>
+</g>
+<g id="E-BA"><title>Bakery / maximum height 40 U</title>
+<rect x="96" y="-190" width="84" height="46" fill="#e8c187" stroke="#123c36" stroke-width="1.35" rx="0" id="E-BA-max"/>
+<rect x="96" y="-190" width="84" height="46" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="114" y="-181" width="48" height="28" fill="#fcf0cb" stroke="#123c36" stroke-width="1.25" rx="0" id="E-BA-starter" stroke-dasharray="3 2"/>
+<text x="138.0" y="-169.558" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="7.4" fill="#123c36">Bakery</text>
+<text x="138.0" y="-158.888" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.4" fill="#123c36">BA   /   40</text>
+</g>
+<g id="E-HQ"><title>Barn / maximum height 52 U</title>
+<rect x="-48" y="-168" width="96" height="86" fill="#e7a186" stroke="#123c36" stroke-width="1.35" rx="0" id="E-HQ-max"/>
+<rect x="-48" y="-168" width="96" height="86" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="-32" y="-140" width="64" height="58" fill="#b94b32" stroke="#123c36" stroke-width="1.25" rx="0" id="E-HQ-starter"/>
+<text x="0" y="-119.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#ffca54">HQ</text>
+<text x="0" y="-106.04" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="12" fill="#fff9df">Barn</text>
+<text x="0" y="-93.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">H 36 / 52</text>
+</g>
+<g id="E-ST"><title>Stand / maximum height 22 U</title>
+<rect x="104" y="-96" width="64" height="32" fill="#f7b76d" stroke="#123c36" stroke-width="1.35" rx="0" id="E-ST-max"/>
+<rect x="104" y="-96" width="64" height="32" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<rect x="104" y="-88" width="52" height="24" fill="#ffd988" stroke="#123c36" stroke-width="1.25" rx="0" id="E-ST-starter"/>
+<text x="130" y="-72.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#123c36">ST   Stand</text>
+</g>
+</g>
+<rect x="-44" y="-297" width="4" height="14" fill="#f6e0a1" stroke="none" stroke-width="0" rx="0" /><g id="E-reserves"><title>Turn and pass squares; interaction and service aprons; opposing holds</title>
+<rect x="-80" y="-172" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-0"/>
+<rect x="64" y="-172" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-1"/>
+<rect x="-8" y="-350" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-2"/>
+<rect x="-8" y="-398" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-3"/>
+<rect x="-8" y="-68" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-4"/>
+<rect x="-8" y="-28" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-5"/>
+<rect x="92" y="-28" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-6"/>
+<rect x="-54" y="-216" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-7"/>
+<rect x="38" y="-216" width="16" height="16" fill="#f9f2bc" stroke="#006b70" stroke-width="0.9" rx="0" id="E-player-pass-8"/>
+<rect x="-230" y="-278" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-0"/>
+<rect x="214" y="-278" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-1"/>
+<rect x="-196" y="-126" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-2"/>
+<rect x="180" y="-126" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-3"/>
+<rect x="-8" y="-498" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-4"/>
+<rect x="-87" y="-234" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-5"/>
+<rect x="-178" y="-430" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-6"/>
+<rect x="162" y="-430" width="16" height="16" fill="#f9f2bc" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-worker-pass-7"/>
+<rect x="-97" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-DA"/>
+<rect x="-7" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-OR"/>
+<rect x="83" y="-412" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-WS"/>
+<rect x="-43" y="-297" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-WH"/>
+<rect x="26" y="-297" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-LV"/>
+<rect x="-143" y="-204" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-MI"/>
+<rect x="129" y="-204" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-BA"/>
+<rect x="-7" y="-82" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-HQ"/>
+<rect x="90" y="-87" width="14" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-p-ST"/>
+<rect x="-97" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-DA"/>
+<rect x="-7" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-OR"/>
+<rect x="83" y="-478" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-WS"/>
+<rect x="-208" y="-337" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-WH"/>
+<rect x="-86" y="-252" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-seed"/>
+<rect x="194" y="-337" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-LV"/>
+<rect x="-194" y="-173" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-MI"/>
+<rect x="180" y="-173" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-BA"/>
+<rect x="-62" y="-125" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-HQl"/>
+<rect x="48" y="-125" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-HQr"/>
+<rect x="133" y="-110" width="14" height="14" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-w-ST"/>
+<rect x="137" y="-64" width="14" height="14" fill="#f7d9e1" stroke="#762957" stroke-width="1" rx="0" id="E-apron-customer"/>
+<rect x="90" y="5" width="20" height="14" fill="#ccf2e5" stroke="#006b70" stroke-width="1" rx="0" id="E-apron-P"/>
+<rect x="-20" y="-529" width="40" height="19" fill="#ffedd0" stroke="#943b1d" stroke-width="1" rx="0" id="E-apron-L"/><rect x="-20" y="-533" width="40" height="4" fill="#ffca54" stroke="#123c36" stroke-width="0.45" rx="0" id="E-sill-L"/><rect x="90" y="19" width="20" height="4" fill="#ffca54" stroke="#123c36" stroke-width="0.45" rx="0" id="E-sill-P"/>
+<rect x="-94" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-hold-0"/>
+<rect x="-62" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-hold-1"/>
+<rect x="48" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-hold-2"/>
+<rect x="80" y="-125" width="14" height="14" fill="#ffca54" stroke="#943b1d" stroke-width="0.9" rx="0" id="E-hold-3"/>
+<rect x="-43" y="-297" width="16" height="14" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="E-throat"/>
+<rect x="-86" y="-252" width="14" height="10" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="E-stock-cut"/>
+<rect x="-41" y="-279" width="14" height="14" fill="#ffca54" stroke="#123c36" stroke-width="1" rx="0" id="E-pad"/>
+<rect x="118" y="-10" width="14" height="12" fill="#ffca54" stroke="#762957" stroke-width="1" rx="0" id="E-spill"/>
+<path d="M-20 0 L-76 0 L-117 -17 L-153 -53" fill="none" stroke="#614023" stroke-width="2.3" id="E-fence-left"/>
+<rect x="-22" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-78" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-119" y="-19" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-155" y="-55" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="-50" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<path d="M20 0 L76 0" fill="none" stroke="#614023" stroke-width="2.3" id="E-fence-right"/>
+<rect x="18" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="74" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+<rect x="46" y="-2" width="4" height="4" fill="#ffdb91" stroke="#613b23" stroke-width="1" rx="0" />
+</g>
+<g id="E-lanes"><title>Road and pull-through bands; walking and service reservations in U</title>
+<path d="M0 94 L0 -82 M0 -60 L46 -60 L72 -86 L72 -182 L46 -208 L-46 -208 L-72 -182 L-72 -86 L-46 -60 L0 -60 M0 -208 L0 -412 M-90 -412 L-90 -390 L90 -390 L90 -412 M-136 -190 L-136 -208 L136 -208 L136 -190 M0 -290 L40 -290 M66 -80 L104 -80 M0 -20 L100 -20 L100 12 M100 -4 L114 -4" fill="none" stroke="#c0e6db" stroke-width="12" id="E-players-band" stroke-linejoin="round" />
+<path d="M-43 -290 L0 -290" fill="none" stroke="#c0e6db" stroke-width="14" id="E-approach-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M-34 -290 L-34 -272" fill="none" stroke="#c0e6db" stroke-width="10" id="E-delivery-spur-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M114 -4 L144 -4 L144 -57 L116 -57 L116 -20 L100 -20" fill="none" stroke="#edbed1" stroke-width="10" id="E-customer-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M0 -520 L0 -490 M-114 -490 L114 -490 M-90 -490 L-90 -464 M0 -490 L0 -464 M90 -490 L90 -464 M-114 -490 L-170 -434 L-170 -410 L-222 -358 L-222 -152 L-188 -118 L-48 -118 M-222 -330 L-194 -330 M-222 -166 L-180 -166 M114 -490 L170 -434 L170 -410 L222 -358 L222 -152 L188 -118 L48 -118 M222 -330 L194 -330 M222 -166 L180 -166 M-222 -226 L-79 -226 L-79 -252 M140 -118 L140 -96" fill="none" stroke="#fadbc4" stroke-width="12" id="E-workers-band" stroke-linejoin="round" opacity=".56"/>
+<path d="M-300 94 L300 94" fill="none" stroke="#98ddcd" stroke-width="14" id="E-inner-band" stroke-linejoin="round" />
+<path d="M-300 -612 L300 -612" fill="none" stroke="#98ddcd" stroke-width="14" id="E-outer-band" stroke-linejoin="round" />
+<path d="M-300 57 L300 57" fill="none" stroke="#a34425" stroke-width="18" id="E-cars-band" stroke-linejoin="round" />
+<path d="M300 -574 L-300 -574" fill="none" stroke="#443458" stroke-width="20" id="E-trucks-band" stroke-linejoin="round" />
+<path d="M42 57 L68 31 L183 31 L209 57" fill="none" stroke="#a34425" stroke-width="16" id="E-parking-band" stroke-linejoin="round" />
+<path d="M162 -574 L130 -542 L-130 -542 L-162 -574" fill="none" stroke="#443458" stroke-width="18" id="E-loading-band" stroke-linejoin="round" />
+</g>
+<g id="E-routes"><title>Trace each centerline separately; two-way except shopper and vehicles</title>
+<path d="M0 94 L0 -82 M0 -60 L46 -60 L72 -86 L72 -182 L46 -208 L-46 -208 L-72 -182 L-72 -86 L-46 -60 L0 -60 M0 -208 L0 -412 M-90 -412 L-90 -390 L90 -390 L90 -412 M-136 -190 L-136 -208 L136 -208 L136 -190 M0 -290 L40 -290 M66 -80 L104 -80 M0 -20 L100 -20 L100 12 M100 -4 L114 -4" fill="none" stroke="#006b70" stroke-width="2.25" id="E-players" stroke-linejoin="round" />
+<path d="M-43 -290 L0 -290" fill="none" stroke="#006b70" stroke-width="2.25" id="E-approach" stroke-linejoin="round" />
+<path d="M-34 -290 L-34 -272" fill="none" stroke="#006b70" stroke-width="2.25" id="E-delivery-spur" stroke-linejoin="round" />
+<path d="M114 -4 L144 -4 L144 -57 L116 -57 L116 -20 L100 -20" fill="none" stroke="#762957" stroke-width="2.25" id="E-customer" stroke-linejoin="round" />
+<path d="M0 -520 L0 -490 M-114 -490 L114 -490 M-90 -490 L-90 -464 M0 -490 L0 -464 M90 -490 L90 -464 M-114 -490 L-170 -434 L-170 -410 L-222 -358 L-222 -152 L-188 -118 L-48 -118 M-222 -330 L-194 -330 M-222 -166 L-180 -166 M114 -490 L170 -434 L170 -410 L222 -358 L222 -152 L188 -118 L48 -118 M222 -330 L194 -330 M222 -166 L180 -166 M-222 -226 L-79 -226 L-79 -252 M140 -118 L140 -96" fill="none" stroke="#943b1d" stroke-width="2.25" id="E-workers" stroke-linejoin="round" stroke-dasharray="4 2"/>
+<path d="M-300 94 L300 94" fill="none" stroke="#006b70" stroke-width="2.25" id="E-inner" stroke-linejoin="round" />
+<path d="M-300 -612 L300 -612" fill="none" stroke="#006b70" stroke-width="2.25" id="E-outer" stroke-linejoin="round" />
+<path d="M-300 57 L300 57" fill="none" stroke="#f7dfba" stroke-width="0.85" id="E-cars" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M300 -574 L-300 -574" fill="none" stroke="#f7dfba" stroke-width="0.85" id="E-trucks" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M42 57 L68 31 L183 31 L209 57" fill="none" stroke="#f7dfba" stroke-width="0.85" id="E-parking" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M162 -574 L130 -542 L-130 -542 L-162 -574" fill="none" stroke="#f7dfba" stroke-width="0.85" id="E-loading" stroke-linejoin="round" stroke-dasharray="6 5"/>
+</g>
+<g id="E-controls"><title>Public ports; worker ports; priority and queue</title>
+<g id="E-p-DA"><circle cx="-90" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-OR"><circle cx="0" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-WS"><circle cx="90" cy="-412" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-WH"><circle cx="-43" cy="-290" r="5.3" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /><text x="-43" y="-287.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">F</text></g>
+<g id="E-p-LV"><circle cx="40" cy="-290" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-MI"><circle cx="-136" cy="-190" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-BA"><circle cx="136" cy="-190" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-HQ"><circle cx="0" cy="-82" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-ST"><circle cx="104" cy="-80" r="3.2" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /></g>
+<g id="E-p-P"><circle cx="100" cy="12" r="5.3" fill="#fff9df" stroke="#006b70" stroke-width="1.25" /><text x="100" y="14.211" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">P</text></g>
+<g id="E-p-D"><circle cx="-34" cy="-272" r="5.3" fill="#ffca54" stroke="#006b70" stroke-width="1.25" /><text x="-34" y="-269.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#006b70">D</text></g>
+<g id="E-w-DA"><circle cx="-90" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-OR"><circle cx="0" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-WS"><circle cx="90" cy="-464" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-WH"><circle cx="-194" cy="-330" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-seed"><circle cx="-79" cy="-252" r="5.3" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /><text x="-79" y="-249.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#943b1d">S</text></g>
+<g id="E-w-LV"><circle cx="194" cy="-330" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-MI"><circle cx="-180" cy="-166" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-BA"><circle cx="180" cy="-166" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-HQl"><circle cx="-48" cy="-118" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-HQr"><circle cx="48" cy="-118" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-ST"><circle cx="140" cy="-96" r="3.2" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /></g>
+<g id="E-w-L"><circle cx="0" cy="-520" r="5.3" fill="#fff9df" stroke="#943b1d" stroke-width="1.25" /><text x="0" y="-517.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#943b1d">L</text></g>
+<path d="M-79 -118 L-72 -125 L-65 -118 L-72 -111 Z" fill="#ffca54" stroke="#123c36" stroke-width="1.3" id="E-yield-72l"/><text x="-72" y="-115.822" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.6" fill="#123c36">Y</text>
+<path d="M65 -118 L72 -125 L79 -118 L72 -111 Z" fill="#ffca54" stroke="#123c36" stroke-width="1.3" id="E-yield-72r"/><text x="72" y="-115.822" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.6" fill="#123c36">Y</text>
+<circle cx="144" cy="-15" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="E-wait-15"/>
+<circle cx="144" cy="-29" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="E-wait-29"/>
+<circle cx="144" cy="-43" r="4" fill="#fff9df" stroke="#762957" stroke-width="1.1" id="E-wait-43"/>
+<use xlink:href="#qdir" transform="translate(126 -4) rotate(0) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(144 -22) rotate(-90) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(130 -57) rotate(180) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(116 -38) rotate(90) scale(1)"/>
+<use xlink:href="#qdir" transform="translate(108 -20) rotate(180) scale(1)"/>
+<circle cx="144" cy="-57" r="5" fill="#fff9df" stroke="#762957" stroke-width="1.4" /><text x="144" y="-54.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#762957">Q</text>
+<circle cx="0" cy="0" r="8" fill="#ffca54" stroke="#123c36" stroke-width="1.4" /><text x="0" y="2.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#123c36">G</text>
+<use xlink:href="#chev" transform="translate(-254 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-86 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(258 57) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-254 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-38 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(242 -574) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(-90 -542) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(90 -542) rotate(180) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(81 31) rotate(0) scale(1.32)"/>
+<use xlink:href="#chev" transform="translate(165 31) rotate(0) scale(1.32)"/>
+<use xlink:href="#merge" transform="translate(196 44) rotate(-45) scale(1.08)"/>
+<use xlink:href="#merge" transform="translate(-146 -558) rotate(135) scale(1.08)"/>
+<g id="E-zebra"><title>One raised crossing; cars yield before stripes</title>
+<rect x="-10" y="63.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="59.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="55.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="51.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-10" y="47.9" width="20" height="2.2" fill="#fff9df" stroke="none" stroke-width="0" rx="0" />
+<rect x="-21" y="48" width="2.6" height="18" fill="#fff9df" stroke="none" stroke-width="0" rx="0" id="E-stopbar"/>
+</g></g>
+</g></g>
+<g id="E-key" transform="translate(2860 2196) scale(3)">
+<rect x="-291.0" y="-599.5" width="178" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-202" y="-590.624" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.2" fill="#c4eee2">OUTER WALK    /    N + S LINKS ONLY</text>
+<rect x="122.5" y="-599.5" width="163" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="204" y="-590.624" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.2" fill="#fbf7e8">FREIGHT   /   KEEP DOCK CLEAR</text>
+<rect x="-285.0" y="70.0" width="150" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-210" y="78.343" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.1" fill="#c4eee2">INNER WALK    /    TO PLAZA</text>
+<rect x="123.0" y="70.0" width="148" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="197" y="78.343" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.1" fill="#fbf7e8">CARS   /   SKIP FULL BAYS</text>
+<rect x="-147.5" y="-525.5" width="83" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-106" y="-516.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">L   /   REAR DOCK</text>
+<rect x="182.0" y="7.0" width="74" height="12" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="219" y="15.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">P   /   LANDING</text>
+<rect x="-132.0" y="9.5" width="92" height="13" fill="#102f2a" stroke="none" stroke-width="0" rx="2" /><text x="-86" y="18.31" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#ffca54">OPEN GATE   /   0,0</text>
+<rect x="-292" y="-503" width="105" height="69" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="-239" y="-489.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">GATE FRAME</text>
+<path d="M-271 -473 L-271 -447 L-245 -447" fill="none" stroke="#fff9df" stroke-width="1.2" />
+<path d="M-274 -472 L-268 -472 L-271 -479 Z" fill="#ffca54" stroke="none" stroke-width="0" />
+<path d="M-246 -450 L-246 -444 L-239 -447 Z" fill="#ffca54" stroke="none" stroke-width="0" />
+<text x="-244" y="-470.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">i    +X</text>
+<text x="-214" y="-444.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">r    +Z</text>
+<text x="-253" y="-456.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#fff9df">G</text>
+<rect x="187" y="-503" width="105" height="69" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="239" y="-489.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">RELATIVE GRID</text>
+<path d="M209 -468H269" fill="none" stroke="#fff9df" stroke-width="1.2" />
+<path d="M209 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M229 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M249 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<path d="M269 -472V-464" fill="none" stroke="#ffca54" stroke-width="1.6" />
+<text x="239" y="-447.36" text-anchor="middle" font-family="Arial" font-weight="700" font-size="8" fill="#fff9df">3 × 20 U</text>
+<rect x="-292" y="-97" width="117" height="88" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="-233" y="-82.756" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.8" fill="#c4eee2">PLATE 02    /    ZEBRA TO G</text>
+<g id="key-4">
+<text x="-233" y="-63.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">4 Aspen   1038 → 1137</text>
+</g>
+<g id="key-5">
+<text x="-233" y="-42.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">5 Stone   1128 → 1227</text>
+</g>
+<g id="key-6">
+<text x="-233" y="-21.591" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.3" fill="#fff9df">6 Willow   1044 → 1143</text>
+</g>
+<rect x="192" y="-97" width="100" height="77" fill="#102f2a" stroke="#88af88" stroke-width="0.6" rx="4" />
+<text x="242" y="-82.69" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7" fill="#c4eee2">FIXED CAMERA</text>
+<text x="242" y="-64.426" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.8" fill="#fff9df">In   /   down-right</text>
+<text x="242" y="-48.525" text-anchor="middle" font-family="Arial" font-weight="700" font-size="7.5" fill="#fff9df">Right   /   down-left</text>
+<text x="242" y="-31.789" text-anchor="middle" font-family="Arial" font-weight="700" font-size="6.7" fill="#ffca54">Not screen-aligned</text>
+</g>
+<rect x="80" y="2600" width="1800" height="790" fill="#e7ecda" stroke="#123c36" stroke-width="2" rx="22" />
+<rect x="1960" y="2600" width="1800" height="790" fill="#f2e7d4" stroke="#123c36" stroke-width="2" rx="22" />
+<text x="124" y="2667" text-anchor="start" font-family="Georgia" font-weight="700" font-size="40" fill="#123c36">01    /    Field threshold, not a tollgate</text>
+<text x="2004" y="2667" text-anchor="start" font-family="Georgia" font-weight="700" font-size="40" fill="#123c36">02    /    Queue off the return path</text>
+<svg id="field-detail" x="124" y="2710" width="720" height="640" viewBox="-124 -333 144 128" overflow="hidden"><use xlink:href="#E-drawing"/></svg>
+<rect x="124" y="2710" width="720" height="640" fill="none" stroke="#123c36" stroke-width="2" rx="0" />
+<svg id="counter-detail" x="2004" y="2710" width="680" height="640" viewBox="52 -108 136 128" overflow="hidden"><use xlink:href="#E-drawing"/></svg>
+<rect x="2004" y="2710" width="680" height="640" fill="none" stroke="#123c36" stroke-width="2" rx="0" />
+<text x="905" y="2744" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">F   /   ENTER FROM THE SPINE</text>
+<text x="905" y="2786" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Keep a 14 U band from the central path to F.</text>
+<text x="905" y="2825" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">The whole assembly turns: soil, rails, cells, approach,</text>
+<text x="905" y="2864" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">pad and the server’s inclusive test. Never just the gate.</text>
+<text x="905" y="2961" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">D   /   A DELIBERATE TURN</text>
+<text x="905" y="3003" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Only the short branch enters the gold square.</text>
+<text x="905" y="3042" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Its edge stops 4 U short of the approach and 21 U</text>
+<text x="905" y="3081" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">short of the spine. The pad includes its boundary.</text>
+<text x="905" y="3178" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">S   /   SERVICE STOPS OUTSIDE THE RAIL</text>
+<text x="905" y="3220" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">A separate 14 U cut rises from the stock lane.</text>
+<text x="905" y="3259" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Keep the 2 U perimeter strip clear of new planting.</text>
+<text x="905" y="3298" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">S is a transfer edge, not a second opening.</text>
+<text x="2740" y="2744" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">P   /   WALK IN FROM THE LANDING</text>
+<text x="2740" y="2786" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Take teal straight back to G or turn onto plum.</text>
+<text x="2740" y="2825" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">The extra gold slot holds the tail inside the apron.</text>
+<text x="2740" y="2864" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">When full, close entry. Cars stay on the circuit.</text>
+<text x="2740" y="2961" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">Q   /   ORDER, THEN LEAVE TO THE LEFT</text>
+<text x="2740" y="3003" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Three waiting marks, one spill slot, one counter.</text>
+<text x="2740" y="3042" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Exit toward the public junction, not through the line.</text>
+<text x="2740" y="3081" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Restock from above. Use the left face for the player.</text>
+<text x="2740" y="3178" text-anchor="start" font-family="Arial" font-weight="700" font-size="30" fill="#123c36">Y   /   WORKERS GIVE WAY BOTH WAYS</text>
+<text x="2740" y="3220" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">At both barn shoulders, hold before the diamond.</text>
+<text x="2740" y="3259" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">Do not enter without a clear receiving square.</text>
+<text x="2740" y="3298" text-anchor="start" font-family="Arial" font-weight="400" font-size="29" fill="#102f2a">A full bay never becomes a queue on the road.</text>
+<rect x="0" y="3440" width="3840" height="250" fill="#123c36" stroke="none" stroke-width="0" rx="0" />
+<text x="82" y="3503" text-anchor="start" font-family="Arial" font-weight="700" font-size="29" fill="#c4eee2">READ THE RESERVATION</text>
+<text x="3756" y="3503" text-anchor="end" font-family="Arial" font-weight="700" font-size="25" fill="#c4eee2">FACING IN     /     +i TOWARD THE DOCK     /     +r TO YOUR RIGHT     /     H INCLUDES ROOF OR CROWN</text>
+<path d="M82 3571h100" fill="none" stroke="#6cd9cd" stroke-width="8" />
+<circle cx="132" cy="3571" r="13" fill="#fff9df" stroke="#6cd9cd" stroke-width="5" />
+<text x="212" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Player / public</text>
+<path d="M625 3571h100" fill="none" stroke="#ffad7b" stroke-width="8" stroke-dasharray="16 9"/>
+<circle cx="675" cy="3571" r="13" fill="#fff9df" stroke="#ffad7b" stroke-width="5" />
+<text x="755" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Worker / return</text>
+<path d="M1190 3571h100" fill="none" stroke="#ffb4d4" stroke-width="8" />
+<circle cx="1240" cy="3571" r="13" fill="#fff9df" stroke="#ffb4d4" stroke-width="5" />
+<text x="1320" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Queue / one way</text>
+<path d="M1810 3548 L1833 3571 L1810 3594 L1787 3571 Z" fill="#ffca54" stroke="none" stroke-width="0" />
+<text x="1855" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Yield / hold</text>
+<rect x="2310" y="3549" width="44" height="44" fill="#c0e6db" stroke="#fff9df" stroke-width="3" rx="0" />
+<text x="2380" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Apron / pass</text>
+<rect x="2830" y="3549" width="78" height="44" fill="#eed288" stroke="#fff9df" stroke-width="3" rx="0" />
+<rect x="2830" y="3549" width="78" height="44" fill="url(#grow)" stroke="none" stroke-width="0" rx="0" />
+<text x="2932" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Maximum</text>
+<path d="M3375 3550 L3423 3550 L3399 3593 Z" fill="#fff9df" stroke="none" stroke-width="0" />
+<text x="3450" y="3582" text-anchor="start" font-family="Arial" font-weight="600" font-size="32" fill="#fbf7e8">Rejoin yield</text>
+<text x="82" y="3655" text-anchor="start" font-family="Arial" font-weight="400" font-size="28" fill="#fff9df">Gold at D = closed detection area.  Circles mark handoffs, not extra obstacles.  Raised stripes: cars yield.  Outer sidewalk never cuts through L.</text>
+<text x="3756" y="3655" text-anchor="end" font-family="Arial" font-weight="700" font-size="25" fill="#ffca54">DRAWING CHECK ONLY    /    SEE CATALOGUE FOR HEIGHTS AND LIMITS</text>
+</svg>

@@ -1,0 +1,60 @@
+COA-41 | Local verification ledger | 0101-1938
+Worktree: .
+Branch: fix/six-farm-field-clearance
+HEAD: a8e44170a113209b171bf9a671cce4633a3fd189
+Log paths below are relative to the repository root.
+B = dist/coa41-0101-1852
+BEFORE = dist/coa41-0101-1852/six-farm-graybox-before.rbxl
+AFTER = dist/coa41-0101-1852/six-farm-graybox-corrected.rbxl
+FIT = tests/integration/six-farm-envelope-fit/check.luau
+ARCHIVE = .dev
+
+1852 run | Retained original executions
+PASS receipt and completed SessionStart before any worktree mutation. Protected fingerprint c3a2358d1755cac5eb70cbddec2d53dca079147ad7367b0fa468f4f1ee1416c2.
+PASS 196 source / 91 dirty path modes, byte counts, SHA-256s and empty index.
+exit 0 git apply --check - | verified 106345-byte ruby-0101-1801-task.diff, SHA-256 23970f525e61d9d8b5376a2584d0e9001a2013dfe6912f059c6cc094bf89f5bc
+exit 0 git apply - | same bytes used once, unstaged. Both commands warned of two added blank lines at EOF from the frozen patch.
+PASS 215 source / 110 dirty paths matched inventory mode, bytes and SHA-256 exactly. Inventory SHA-256 9651c1af2584df60f3cbe890f447cd05372864f1aa0f60d977fbcb442411c685.
+
+exit 0 sh tools/build/six-farm-graybox/build.sh | B/build-before.log. Matched original SHA-256 before cap change.
+exit 1 lune run FIT | B/fit-before.log, using the original build as dist/six-farm-graybox.rbxl. Expected 36 starter cap overlaps and 18 ACCESS rows.
+exit 1 lune run FIT --cap-red | B/edge-red-before.log. Expected Willow F edge strike before cap placement correction.
+exit 0 sh tools/build/six-farm-graybox/build.sh | B/build-corrected.log; corrected copy retained as AFTER.
+exit 0 python3 -B tests/six-farm-graybox/field-cap-chunks.py BEFORE dist/six-farm-graybox.rbxl | B/chunks.log: header plus 81 chunks identical, 36/5814 Part.CFrame Z values changed.
+exit 0 lune run tests/six-farm-graybox/field-cap-delta.luau BEFORE dist/six-farm-graybox.rbxl | B/delta.log: 12200 instances, 11590 unchanged object CFrames, 36 cap displacements and 120 rail joins.
+exit 0 sh tools/build/six-farm-graybox/build.sh | B/build-repeat.log, cmp against AFTER exit 0. Both exact-delta checks also exited 0 against the repeated build.
+exit 0 lune run tests/six-farm-graybox/check.luau AFTER | B/graybox-full.log, serialized world/route checks and all mutation controls.
+exit 0 lune run tests/six-farm-graybox/check.luau AFTER bay-surfaces | B/graybox-bay-surfaces.log.
+exit 0 lune run tests/six-farm-graybox/check.luau AFTER sign-clearances | B/graybox-sign-clearances.log.
+exit 0 lune run FIT --fit AFTER | B/fit-corrected.log, 18 ACCESS rows and zero actual starter-cap overlaps in every row.
+exit 1 lune run FIT --overlay BEFORE | B/stale-scene.log: expected corrected graybox pin mismatch before export.
+exit 1 lune run FIT --overlay dist/raw/grow-a-farm.rbxl | B/wrong-scene.log: expected corrected graybox pin mismatch before export.
+exit 1 lune run FIT --cap-red AFTER | B/edge-red-corrected.log: expected Willow F 7-stud protected route intersects FieldPost-1.
+exit 0 lune run FIT --controls AFTER | B/controls-corrected.log, pure geometry controls and expected Willow rejection.
+exit 0 lune run FIT --overlay AFTER | B/overlay-corrected.log and B/overlay-repeat.log, same output bytes twice. Reopened 114 occupied and 126 interaction volumes with all six zero overlap annotations.
+
+exit 0 npm test | B/npm-test.log, 46 modules and 97 dependencies cruised, ESLint passed and all 11 Lunit tests passed.
+exit 0 npm run build | B/npm-build.log, fresh apply report and exact place provenance. no_candidates, 0 candidates.
+exit 0 npm run test:place | B/npm-test-place.log, exact production entry points, Flamework mounts and test isolation.
+exit 0 lune run tests/six-farm-graybox/production.luau a8e44170a113209b171bf9a671cce4633a3fd189
+exit 0 lune run tests/integration/six-farm-envelope-fit/production.luau
+exit 0 lune run B/focused-lint.luau tools/build/six-farm-graybox/plots.luau tests/six-farm-graybox/field-cap-delta.luau tests/integration/six-farm-envelope-fit/*.luau | B/focused-lint.log, 13 compiled Luau files.
+
+The 1852 turn stopped before review at 01:07:58 UTC. ARCHIVE/linear-playable-roadmap/artifacts/ruby-0101-1852-end.md and ARCHIVE/six-farm-envelope-fit/artifacts/ruby-0101-1852-candidate-001.json retain the interruption and frozen inventory. The last independent good heartbeat was 37% at 01:07:29 UTC. Later readings were cleanup observations. An unavailable jq was replaced with Python for the local JSON reads. During geometry test development, a direct nominal Size comparison and then an in-memory nominal CFrame equality check failed on round-trip floats. The former tests nominal size under the existing tolerance plus exact serialized properties, and the latter checks the Z motion under the separate 0.00002-stud bound plus exact other components. The final 1852 logs above contain the passing comparisons.
+
+1938 continuation | Additional read-only verification on the held code and files
+PASS 218 full / 113 dirty path modes, byte counts, SHA-256s and empty index matched held 9864015b539e6f9fcdf9e806b1b9c661262579a65f672a5d95d190b9c81bf7e5. Protected 196/91 baseline matched the 1801 inventory without its 19 added paths. Reconciled admitted baseline and held fingerprint, exact root, and 73-item interrupted history.
+PASS accepted COA-31 task patch 195852 bytes SHA-256 1f9ce86615a2e303bf59d178aa1e91c262ab084d98c205f2f4bd3934d961b033. Read-only extraction of original plots.luau matched the protected inventory. Sole inherited file change is the independently composable cap-offset hunk at plots.luau:202.
+PASS current scene and overlay sizes and SHA-256s matched the held artifacts. See verified-0101-1938.sha256 for each file including original scene and placement.
+PASS before transcript duplicated the 36 historical overlaps exactly. The before and after console metrics agreed on all six G and F widths, shoulders, S gap and base grade sample counts. All 18 ACCESS rows in fit and overlay agree with before except for overlaps changing from 6 to 0. The repeat overlay logs were byte-identical. The earlier pin and Willow negative outcomes remain bound to the same source and scene bytes.
+exit 0 lune run tests/six-farm-graybox/check.luau BEFORE | dist/coa41-0101-1938/graybox-before-full.log, identical to corrected check output apart from the expected printed scene digest.
+exit 0 lune run tests/six-farm-graybox/check.luau BEFORE bay-surfaces | dist/coa41-0101-1938/graybox-before-bay-surfaces.log, byte-identical output to corrected.
+exit 0 lune run tests/six-farm-graybox/check.luau BEFORE sign-clearances | dist/coa41-0101-1938/graybox-before-sign-clearances.log, byte-identical output to corrected.
+exit 1 python3 -B tests/six-farm-graybox/field-cap-chunks.py BEFORE BEFORE | expected one changed chunk, found 0.
+exit 1 lune run tests/six-farm-graybox/field-cap-delta.luau BEFORE BEFORE | expected 1 Birch FieldPost-1 signed displacement.
+exit 0 lune run B/focused-lint.luau tools/build/six-farm-graybox/plots.luau tests/six-farm-graybox/field-cap-delta.luau tests/integration/six-farm-envelope-fit/*.luau | PASS Luau compilation and whitespace in 13 files.
+exit 0 python3 -B (compile and whitespace check of tests/six-farm-graybox/field-cap-chunks.py).
+exit 0 lune run tests/six-farm-graybox/production.luau a8e44170a113209b171bf9a671cce4633a3fd189 | raw and final wheat independently reopened at the exact pin. Passed graybox/test absence and runtime mounts, fresh apply report, manifest and catalog identities.
+exit 0 lune run tests/integration/six-farm-envelope-fit/production.luau | overlay, provenance attributes and fixture proxies absent from both pinned wheat places.
+
+The first continuation reconciliation command failed before operation because two shell heredocs were incorrectly joined. The corrected command checked both markers and the controller readout before proceeding. Direct observations included Hermes and native reporting 34% at 01:50:40 and 01:50:38 UTC, respectively. The continuous supervision record is controller-owned. All approval and cleanup records are controller evidence. Studio, actual camera and mobile acceptance are pending.
