@@ -1,0 +1,28 @@
+{
+  "name": "six-farm-graybox",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true
+      },
+      "SixFarmGraybox": {
+        "$path": "dist/six-farm-graybox-input/SixFarmGraybox.rbxm"
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "Unified",
+        "LightingStyle": "Realistic",
+        "ClockTime": 15.85,
+        "GeographicLatitude": 34,
+        "ShadowSoftness": 0.1,
+        "PrioritizeLightingQuality": true,
+        "GlobalShadows": false,
+        "Brightness": 2.7
+      }
+    }
+  }
+}

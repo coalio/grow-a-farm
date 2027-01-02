@@ -1,0 +1,257 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/six-farm-graybox/artifacts/01-green.log": {
+      "bytes": 929,
+      "mode": "0o644",
+      "sha256": "170acf8a1d63a6ad211929a83219259726c1556a602265c70bbfae6b914ae143"
+    },
+    ".dev/six-farm-graybox/artifacts/01-red.log": {
+      "bytes": 356,
+      "mode": "0o644",
+      "sha256": "7b13b30ca810807dad489cabb38487b4b738cfef5263ed10cf0f9d54f14e2e7e"
+    },
+    ".dev/six-farm-graybox/artifacts/02-green.log": {
+      "bytes": 211,
+      "mode": "0o644",
+      "sha256": "bde24b5f103d0f59d8a336958a0bd11456ca94b5e1fe0d00232753f534602d7b"
+    },
+    ".dev/six-farm-graybox/artifacts/02-red.log": {
+      "bytes": 468,
+      "mode": "0o644",
+      "sha256": "b0b45420a6df0ab5642407415b6e0caa648d76036aa3db2307e1b6c248385963"
+    },
+    ".dev/six-farm-graybox/artifacts/03-green.log": {
+      "bytes": 211,
+      "mode": "0o644",
+      "sha256": "bde24b5f103d0f59d8a336958a0bd11456ca94b5e1fe0d00232753f534602d7b"
+    },
+    ".dev/six-farm-graybox/artifacts/03-red.log": {
+      "bytes": 536,
+      "mode": "0o644",
+      "sha256": "b8594220c3eb7462543bc30925efabeff9c185f8196db3cba8777c992b3f0d05"
+    },
+    ".dev/six-farm-graybox/artifacts/03-refactor.log": {
+      "bytes": 324,
+      "mode": "0o644",
+      "sha256": "b1b90d512883a5bdbcf1deaec3ecc9141b5fe7c6a6dfb454075b9c35a9f9f7c5"
+    },
+    ".dev/six-farm-graybox/artifacts/04-green.log": {
+      "bytes": 239,
+      "mode": "0o644",
+      "sha256": "a238f7e0de1904953b367aa1a3e58b47a2d70db553e59fa76c776ec032fa089d"
+    },
+    ".dev/six-farm-graybox/artifacts/04-red.log": {
+      "bytes": 550,
+      "mode": "0o644",
+      "sha256": "94659c7706142e2ceac6471e6fab9d4d63428b5631c13cc7c19e58cb75e84cf7"
+    },
+    ".dev/six-farm-graybox/artifacts/05-contact-probe.log": {
+      "bytes": 714,
+      "mode": "0o644",
+      "sha256": "90889e116564a4fe4d9c2799c03f2c7c372cd4d8067474ceccbb0d24bc282bff"
+    },
+    ".dev/six-farm-graybox/artifacts/05-green.log": {
+      "bytes": 239,
+      "mode": "0o644",
+      "sha256": "a238f7e0de1904953b367aa1a3e58b47a2d70db553e59fa76c776ec032fa089d"
+    },
+    ".dev/six-farm-graybox/artifacts/05-red.log": {
+      "bytes": 449,
+      "mode": "0o644",
+      "sha256": "ab5433a1f20128934d113eb9775fd09891826986c5b435ce403e398cc60ae331"
+    },
+    ".dev/six-farm-graybox/artifacts/06-control-axis.log": {
+      "bytes": 809,
+      "mode": "0o644",
+      "sha256": "dde3ca176cdddbf15e0fb8bb93a1ee9ab7ac132ae277d6ecade59f1910fd5dca"
+    },
+    ".dev/six-farm-graybox/artifacts/06-controls.log": {
+      "bytes": 622,
+      "mode": "0o644",
+      "sha256": "a6e2ab637ccc0043c0e179c468d96175fa142d56b818e18eee05eb66943e5142"
+    },
+    ".dev/six-farm-graybox/artifacts/06-curb-probe.log": {
+      "bytes": 627,
+      "mode": "0o644",
+      "sha256": "f78f9119cccc2d0aab2b77f40a74d6cad18b0ce3a34e5680ab266651eecbbc57"
+    },
+    ".dev/six-farm-graybox/artifacts/07-signs-green.log": {
+      "bytes": 1059,
+      "mode": "0o644",
+      "sha256": "62804c6200e478e55f56406c71235397bdd2cf35ea0a29ea0f85747fa704619e"
+    },
+    ".dev/six-farm-graybox/artifacts/07-signs-red.log": {
+      "bytes": 1533,
+      "mode": "0o644",
+      "sha256": "73636198a4fc9d6f3e8110fb651041a7fea405d4124188d27e64cbf76dd033f6"
+    },
+    ".dev/six-farm-graybox/artifacts/07-signs-validation.log": {
+      "bytes": 8587,
+      "mode": "0o644",
+      "sha256": "408ccfdcfe28669b834e52cc2eb0c5f3155e5b10196f0503cefc42e6384441c2"
+    },
+    ".dev/six-farm-graybox/artifacts/08-floor-labels-green.log": {
+      "bytes": 1283,
+      "mode": "0o644",
+      "sha256": "28ea7c67d3a8842d13c839a324536e134fa31bdbec17a13c2f95a633896b4e1e"
+    },
+    ".dev/six-farm-graybox/artifacts/08-floor-labels-red.log": {
+      "bytes": 3016,
+      "mode": "0o644",
+      "sha256": "9bffcc0496c7824d05e7232fa573d03014bb60052aaeffa4711400ea52d9c3a4"
+    },
+    ".dev/six-farm-graybox/artifacts/08-floor-labels-validation.log": {
+      "bytes": 8999,
+      "mode": "0o644",
+      "sha256": "4991c831ea68759f3c2aa30d2bbffec4aeaa7fce53dbe6faea1fcbc26d4439db"
+    },
+    ".dev/six-farm-graybox/artifacts/09-bay-green.log": {
+      "bytes": 1739,
+      "mode": "0o644",
+      "sha256": "029a198731d882ff3f05fb67aa4dc45a162e369f065f0fb6ce121c3c24af3932"
+    },
+    ".dev/six-farm-graybox/artifacts/09-bay-red.log": {
+      "bytes": 1708,
+      "mode": "0o644",
+      "sha256": "5e708d8fb6bbd8f3a4937b1a0a849887484ec88d056db68255366aa97a2b5c5b"
+    },
+    ".dev/six-farm-graybox/artifacts/09-bay-validation.log": {
+      "bytes": 8371,
+      "mode": "0o644",
+      "sha256": "ea0366d4b191402bb39935a7b8976993b49a8ca641982770fa9af672e324fc04"
+    },
+    ".dev/six-farm-graybox/artifacts/deliverables.sha256": {
+      "bytes": 5411,
+      "mode": "0o644",
+      "sha256": "71da9ea5bd3cfbd301d5329c3d6c54b108894b1030f417af6402ffa93ef6a9ed"
+    },
+    ".dev/six-farm-graybox/artifacts/final-validation.log": {
+      "bytes": 3394,
+      "mode": "0o644",
+      "sha256": "053ac3eac24f7a4638038b2dd86e1ee12fbf159c362d07535b3832b119e9b27a"
+    },
+    ".dev/six-farm-graybox/artifacts/input-check.log": {
+      "bytes": 1162,
+      "mode": "0o644",
+      "sha256": "77969d64dc4ccfc86b6bd62f22c2d45780a0cd6bc865442f9d15927c5d8d0873"
+    },
+    ".dev/six-farm-graybox/artifacts/inputs.sha256": {
+      "bytes": 1971,
+      "mode": "0o644",
+      "sha256": "6b667f4c1eab0a3233611d80f1072faef36d85071e5b7fcde9d717f336f08050"
+    },
+    ".dev/six-farm-graybox/artifacts/production-apply.json": {
+      "bytes": 1319,
+      "mode": "0o600",
+      "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+    },
+    ".dev/six-farm-graybox/artifacts/production.log": {
+      "bytes": 4916,
+      "mode": "0o644",
+      "sha256": "fdea45fb75497062834350c67a61cf490d70712b001633429afc0f0c1d0341c9"
+    },
+    ".dev/six-farm-graybox/summary.md": {
+      "bytes": 17949,
+      "mode": "0o644",
+      "sha256": "6778cb50d4de0d12f4ceba1d517a5c21a8671b9798b3e4083ff3f4209caf6207"
+    },
+    "six-farm-graybox.project.json": {
+      "bytes": 658,
+      "mode": "0o644",
+      "sha256": "f5d2760f7694d6bb44fdb7e351b78d75b805b155b8acf4a4746e001c11b9d9f2"
+    },
+    "tests/six-farm-graybox/bands.luau": {
+      "bytes": 8129,
+      "mode": "0o644",
+      "sha256": "994f0676eb40909ea52e72a665c870486929a124ef126128f9e80d41f1ef8804"
+    },
+    "tests/six-farm-graybox/check.luau": {
+      "bytes": 9620,
+      "mode": "0o644",
+      "sha256": "470338f3fc0010d66cea8d440924dd54df38b6d4894c458e7c8569fade8d042f"
+    },
+    "tests/six-farm-graybox/circulation.luau": {
+      "bytes": 8243,
+      "mode": "0o644",
+      "sha256": "2ed40d5998c4a2b4de10821d7477f92170bec4159ce3b3e410339b4b088f8ffc"
+    },
+    "tests/six-farm-graybox/physical.luau": {
+      "bytes": 3453,
+      "mode": "0o644",
+      "sha256": "40c943d49c5072f001bc8e57afa1486ff6401eb0ad7b7ac2ca6b92999319becc"
+    },
+    "tests/six-farm-graybox/plots.luau": {
+      "bytes": 9416,
+      "mode": "0o644",
+      "sha256": "f41247daafd0dd61e7df76a89fe8307ca0996e8f11df5e5856766a0aab399ce4"
+    },
+    "tests/six-farm-graybox/production.luau": {
+      "bytes": 2452,
+      "mode": "0o644",
+      "sha256": "62259a993f188e216c5cd73edcd0bcfffad7f5e19fa83d83c3104e80bb199911"
+    },
+    "tests/six-farm-graybox/routes.luau": {
+      "bytes": 4458,
+      "mode": "0o644",
+      "sha256": "4cb0cce6a9023c9d7ca1a4683a41a29483c0ee0d5d236d6cf51300eb50756a32"
+    },
+    "tools/build/six-farm-graybox/build.sh": {
+      "bytes": 304,
+      "mode": "0o644",
+      "sha256": "4f9b85169074e9722404aee3d548ee905a6e3c9d61b53fe56058d7c76aaf200b"
+    },
+    "tools/build/six-farm-graybox/circulation.luau": {
+      "bytes": 4056,
+      "mode": "0o644",
+      "sha256": "b35297a95ea54b1513cdf5632cfae8cf3f1c38d4841978ce68d0be77346a933b"
+    },
+    "tools/build/six-farm-graybox/forest.py": {
+      "bytes": 2579,
+      "mode": "0o644",
+      "sha256": "4eefa585d80840e61fae7fcc487cab030c26e7ff1e664da981a752c5f0ac93f4"
+    },
+    "tools/build/six-farm-graybox/grade.py": {
+      "bytes": 12139,
+      "mode": "0o644",
+      "sha256": "d73e8b311752ee635c84cb5b008ebeb272283aa796f88b8ee48ab16e5d35dc61"
+    },
+    "tools/build/six-farm-graybox/landscape.luau": {
+      "bytes": 1081,
+      "mode": "0o644",
+      "sha256": "beeaef24abe7622366cac8e6bae0c69e701db49dea80fb64452b7eb121fc466a"
+    },
+    "tools/build/six-farm-graybox/model.luau": {
+      "bytes": 2148,
+      "mode": "0o644",
+      "sha256": "02dfd991e84a4b2843e3a70a5ce8c5905c432783722c36c39c81aa3a7fa1675a"
+    },
+    "tools/build/six-farm-graybox/parts.luau": {
+      "bytes": 3125,
+      "mode": "0o644",
+      "sha256": "76315b061d4dca307b4d436a948374aa0e0c0fdc338cd1a665bab683f858378a"
+    },
+    "tools/build/six-farm-graybox/plots.luau": {
+      "bytes": 12767,
+      "mode": "0o644",
+      "sha256": "bbc252a07113adb63038ffc3c42cd605be1df4f6fd22de7ebce2a06aa339d329"
+    },
+    "tools/build/six-farm-graybox/surfaces.luau": {
+      "bytes": 3964,
+      "mode": "0o644",
+      "sha256": "6ee2e40f6834a5768fc6dce081b99392d6f62a8efb32fa839a064e8fe6dae6f1"
+    },
+    "world/six-farm-graybox/README.md": {
+      "bytes": 3806,
+      "mode": "0o644",
+      "sha256": "db6253075faa8054d1bb5d41a7042fdc010af4b954f264fbfeb3bd3110eda085"
+    },
+    "world/six-farm-graybox/placement.json": {
+      "bytes": 8779,
+      "mode": "0o644",
+      "sha256": "be9952a5abc4e008bd4fec3be1baf603504d47e59b0df30b9f9acbe98e157793"
+    }
+  },
+  "patchSha256": "1f9ce86615a2e303bf59d178aa1e91c262ab084d98c205f2f4bd3934d961b033"
+}
