@@ -1,0 +1,16 @@
+v24.14.1
+11.11.0
+Rojo 7.8.1
+lune 0.11.2
+
+> grow-a-farm@0.2.0 build
+> npm run compile && rojo build default.project.json -o dist/grow-a-farm.rbxl
+
+
+> grow-a-farm@0.2.0 compile
+> node scripts/prepare-dirs.mjs && rbxtsc
+
+Building project 'grow-a-farm'
+Built project to grow-a-farm.rbxl
+RED: npm run build created dist/grow-a-farm.rbxl without the required current apply report at dist/place-audit.json
+RED check exit: 1

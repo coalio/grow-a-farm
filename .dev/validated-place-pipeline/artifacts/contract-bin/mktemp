@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ "$#" -eq 2 ] && [ "$1" = "-d" ] && [ "$2" = "/tmp/coa4-report-source.XXXXXXXX" ]; then
+  set -- -d "$COA6_CONTRACT_TMP/coa4-report-source.XXXXXXXX"
+fi
+exec /usr/bin/mktemp "$@"

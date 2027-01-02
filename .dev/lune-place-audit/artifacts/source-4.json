@@ -1,0 +1,132 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/lune-place-audit/artifacts/apply-1749.json": {
+      "bytes": 1319,
+      "mode": "0o600",
+      "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+    },
+    ".dev/lune-place-audit/artifacts/apply-1749.log": {
+      "bytes": 282,
+      "mode": "0o644",
+      "sha256": "3df5c74bdbcb0af4c1b8b352387a2294e293c04d78eeb4d65319efb73c692a6a"
+    },
+    ".dev/lune-place-audit/artifacts/audit-1749.json": {
+      "bytes": 1323,
+      "mode": "0o600",
+      "sha256": "7250cbccf47f52b0e2776e8b9767678a793446226842ec19f51026410642707c"
+    },
+    ".dev/lune-place-audit/artifacts/audit-1749.log": {
+      "bytes": 282,
+      "mode": "0o644",
+      "sha256": "09186f9fe4cb5d551700e016d7ea3c36d58e108347eb8abded7e43ad9049efe8"
+    },
+    ".dev/lune-place-audit/artifacts/contract-1749.log": {
+      "bytes": 1174,
+      "mode": "0o644",
+      "sha256": "6f85d94272b2e07c89983fbb038d6e19897e0044818696b68b4da419e79084fe"
+    },
+    ".dev/lune-place-audit/artifacts/implementation-1749.sha256": {
+      "bytes": 770,
+      "mode": "0o644",
+      "sha256": "e4eb8b2309cc2c8ec2b821a0de1cbce1e5c6e855aae907102df1de055682255e"
+    },
+    ".dev/lune-place-audit/artifacts/npm-build-1749.log": {
+      "bytes": 267,
+      "mode": "0o644",
+      "sha256": "36943f73cf852db593617067e53037a7a479b9854121843ab6e2c6fa522b79c3"
+    },
+    ".dev/lune-place-audit/artifacts/npm-test-1749.log": {
+      "bytes": 1610,
+      "mode": "0o644",
+      "sha256": "a7cf0b97b9c663c8b0148fb5e59cb9f5ad11cfee5404474ebb8063600267b581"
+    },
+    ".dev/lune-place-audit/artifacts/npm-test-place-1749.log": {
+      "bytes": 155,
+      "mode": "0o644",
+      "sha256": "a24f2851a11a39d4e9102536a9ab9c081f265d18fe6888903cfc4b79ce9465e4"
+    },
+    ".dev/lune-place-audit/artifacts/red-1749.log": {
+      "bytes": 301,
+      "mode": "0o644",
+      "sha256": "ae44963a4ee2da302eddb8d5c050b041cc226f04f47b8c7c6eb3f05b6cf04000"
+    },
+    ".dev/lune-place-audit/artifacts/rejected-reference-1749.json": {
+      "bytes": 1754,
+      "mode": "0o600",
+      "sha256": "a9823ba3b2df3d9d2cbe3dfae9edd6d1da7ae33bd22239846c1e4051d1e095d7"
+    },
+    ".dev/lune-place-audit/artifacts/reopen-1749.log": {
+      "bytes": 509,
+      "mode": "0o644",
+      "sha256": "452fed622729b517e14bdb5a1315211d7f5bd16e1831101390a46d2fcf23341b"
+    },
+    ".dev/lune-place-audit/artifacts/reopen-1749.luau": {
+      "bytes": 1363,
+      "mode": "0o644",
+      "sha256": "0c16efc81f584342abb06dccbb98690fbc0bbaf24a05601fb547b40df4d569e5"
+    },
+    ".dev/lune-place-audit/artifacts/synthetic-apply-1749.json": {
+      "bytes": 2051,
+      "mode": "0o600",
+      "sha256": "269fdf32c16c9722be69893d9a63bf0b000139652094e435d2b6f3a43ec8d485"
+    },
+    ".dev/lune-place-audit/summary.md": {
+      "bytes": 7820,
+      "mode": "0o644",
+      "sha256": "5b09031e18ad928329020560833f7132dcc67b4afbab14720a95c3558ce057ed"
+    },
+    "tools/build/README.md": {
+      "bytes": 6927,
+      "mode": "0o644",
+      "sha256": "32143491660a9179c2ec7220029c377b83b68a52818818fecdf5418162ba07bd"
+    },
+    "tools/build/asset-catalog.tsv": {
+      "bytes": 25,
+      "mode": "0o644",
+      "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+    },
+    "tools/build/place-audit.luau": {
+      "bytes": 5469,
+      "mode": "0o644",
+      "sha256": "68319af5b7975f9b8a723c11c4dcb3666a85139d9d5264986f11850c111f3a27"
+    },
+    "tools/build/place-invariants.luau": {
+      "bytes": 9530,
+      "mode": "0o644",
+      "sha256": "eda8f1a6d6c6d37063a722dab2c4cd15c2c1a0b216d2e2087d19f45b48867860"
+    },
+    "tools/build/place-paths.luau": {
+      "bytes": 2875,
+      "mode": "0o644",
+      "sha256": "8df8dd151575588945c01b2fe1ef42320075402672fa2f26fd23d2b20456ca0d"
+    },
+    "tools/build/static-manifest.tsv": {
+      "bytes": 26,
+      "mode": "0o644",
+      "sha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484"
+    },
+    "tools/build/static-visual-contract.luau": {
+      "bytes": 322,
+      "mode": "0o644",
+      "sha256": "c5f7f3816606fa1bc1a078ec4209f2f2e417454cf252ced39a4d1759f5cd9876"
+    },
+    "tools/build/static-visual-inputs.luau": {
+      "bytes": 3277,
+      "mode": "0o644",
+      "sha256": "49e3e7cb48173d5bb303966b270b25357c558c3191e3dc1e450e0f2ce9ced798"
+    },
+    "tools/build/static-visuals.luau": {
+      "bytes": 9698,
+      "mode": "0o644",
+      "sha256": "02a19a12dfc6dc2388df6cb25378c864c59f805f286f6cf58ecd9055daeb409b"
+    },
+    "tools/build/test-place-audit.luau": {
+      "bytes": 23589,
+      "mode": "0o644",
+      "sha256": "9ed30195c53adecb53acaf67c156e3a3b7625f3c72d94f2f383dad9feca29636"
+    }
+  },
+  "patchSha256": "2f3b942be76cb7f6d3cc2de51ee73c23bb3908a26337896c48c25de8068d13a3"
+}

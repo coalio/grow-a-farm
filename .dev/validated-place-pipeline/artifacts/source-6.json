@@ -1,0 +1,72 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/validated-place-pipeline/artifacts/approved-inputs.sha256": {
+      "bytes": 3046,
+      "mode": "0o644",
+      "sha256": "419eab237740fa8a8f91bcefc66885dc7a19508784cd7bd9f8b5947ce07a8dee"
+    },
+    ".dev/validated-place-pipeline/artifacts/changed-paths.txt": {
+      "bytes": 937,
+      "mode": "0o644",
+      "sha256": "7b0911b3f3aee5eedefba3b81d468daee9e45078365d03614e99b08fa1522da2"
+    },
+    ".dev/validated-place-pipeline/artifacts/check-output.log": {
+      "bytes": 1202,
+      "mode": "0o644",
+      "sha256": "6b956e3d8981f58d870f966e906d897477893c16c24e987639675e697af89b8f"
+    },
+    ".dev/validated-place-pipeline/artifacts/check-workflows.py": {
+      "bytes": 9968,
+      "mode": "0o644",
+      "sha256": "c469676edc19b134396a730ca2279c3197cd1ffa014c04f225501da4002e23bb"
+    },
+    ".dev/validated-place-pipeline/artifacts/contract-bin/mktemp": {
+      "bytes": 192,
+      "mode": "0o755",
+      "sha256": "21e14e7a67e6568b210da448e529a901c63d5a4a04df153f14158f2f6784e774"
+    },
+    ".dev/validated-place-pipeline/artifacts/red.log": {
+      "bytes": 417,
+      "mode": "0o644",
+      "sha256": "d91c32f0426d69cbe10882cb3cf254b6e1d44107812abb4589b39fd9a84be44c"
+    },
+    ".dev/validated-place-pipeline/artifacts/standalone.sha256": {
+      "bytes": 355,
+      "mode": "0o644",
+      "sha256": "975b3188fc1ee069906445ea7971ab04741fd615e0c4653479ab0f2703183646"
+    },
+    ".dev/validated-place-pipeline/artifacts/validation.md": {
+      "bytes": 3516,
+      "mode": "0o644",
+      "sha256": "e268ea2fd4ceff5420ec43934fc41253153571b8dac4de55f8bcc36974e278ac"
+    },
+    ".dev/validated-place-pipeline/artifacts/workflow-provenance.json": {
+      "bytes": 10468,
+      "mode": "0o644",
+      "sha256": "be5a5292e81e961893dbd0629aaf432e6ff1ba190ce4132c9141a9a25067dd18"
+    },
+    ".dev/validated-place-pipeline/summary.md": {
+      "bytes": 4773,
+      "mode": "0o644",
+      "sha256": "eabde1f7fce4dd8b7fdb83e0318e20710ea6f1bde542ab2e8033912c0e74026a"
+    },
+    ".github/workflows/build.yml": {
+      "bytes": 936,
+      "mode": "0o644",
+      "sha256": "be560da18135904470e5365429824785df7bd63f9e08026f204f99eeb214be9a"
+    },
+    ".github/workflows/release.yml": {
+      "bytes": 1453,
+      "mode": "0o644",
+      "sha256": "5c24f84757ccd6b9f6a2324f61742cd0772f12ac9b44d8e54aad2c1dd2e1d6db"
+    },
+    "package.json": {
+      "bytes": 3916,
+      "mode": "0o644",
+      "sha256": "a9026e9f3d15aeecf872d1002696547d1061a2b6dbc1b9a04d0460d976b9457a"
+    }
+  },
+  "patchSha256": "434ff2443ebb5ed172a195bdf0b358d3fcf750728f31a82f695a41a443d49a57"
+}

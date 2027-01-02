@@ -1,0 +1,308 @@
+{
+  "revision": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "workflow_syntax_and_baseline_comparison": "passed",
+  "build": {
+    "control": {
+      "prefix_exit": 0,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 0,
+        "npm run test:place": 0
+      },
+      "sentinel_hits": 1,
+      "report_identity": [
+        2096,
+        1586089
+      ],
+      "result": "no_candidates",
+      "validation": {
+        "eligibility": "passed",
+        "input": "passed",
+        "preservation": "passed",
+        "publication": "passed",
+        "rawImmutable": "passed",
+        "roundTrip": "passed"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/control/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/control/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/control/report.json",
+          "bytes": 1319,
+          "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/control/manifest.tsv",
+          "bytes": 26,
+          "sha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/control/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      }
+    },
+    "invalid": {
+      "prefix_exit": 1,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 1
+      },
+      "sentinel_hits": 0,
+      "report_identity": [
+        2096,
+        1579360
+      ],
+      "result": "rejected",
+      "validation": {
+        "eligibility": "failed",
+        "input": "passed",
+        "preservation": "not_run",
+        "publication": "not_run",
+        "rawImmutable": "not_run",
+        "roundTrip": "not_run"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/invalid/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/invalid/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/invalid/report.json",
+          "bytes": 908,
+          "sha256": "38d33266a4dcbfe5c258efce7831ec7bf742bf37d6f45223a547a4065eb0da53"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/invalid/manifest.tsv",
+          "bytes": 27,
+          "sha256": "86b7d7ab6521b710dd38c9967bd2a9d90b69bcdfeda607beee7c7e64f89481df"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/invalid/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      },
+      "reason": "unsupported table header: expected static-visual-manifest-v1",
+      "direct_apply_exit": 1,
+      "prior_final_preserved": true,
+      "catalog_unchanged": true
+    },
+    "recovery": {
+      "prefix_exit": 0,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 0,
+        "npm run test:place": 0
+      },
+      "sentinel_hits": 1,
+      "report_identity": [
+        2096,
+        1586117
+      ],
+      "result": "no_candidates",
+      "validation": {
+        "eligibility": "passed",
+        "input": "passed",
+        "preservation": "passed",
+        "publication": "passed",
+        "rawImmutable": "passed",
+        "roundTrip": "passed"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/recovery/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/recovery/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/recovery/report.json",
+          "bytes": 1319,
+          "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/recovery/manifest.tsv",
+          "bytes": 26,
+          "sha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/build/dist/evidence/recovery/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      }
+    }
+  },
+  "release": {
+    "control": {
+      "prefix_exit": 0,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 0,
+        "npm run test:place": 0
+      },
+      "sentinel_hits": 1,
+      "report_identity": [
+        2096,
+        1592639
+      ],
+      "result": "no_candidates",
+      "validation": {
+        "eligibility": "passed",
+        "input": "passed",
+        "preservation": "passed",
+        "publication": "passed",
+        "rawImmutable": "passed",
+        "roundTrip": "passed"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/control/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/control/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/control/report.json",
+          "bytes": 1319,
+          "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/control/manifest.tsv",
+          "bytes": 26,
+          "sha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/control/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      }
+    },
+    "invalid": {
+      "prefix_exit": 1,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 1
+      },
+      "sentinel_hits": 0,
+      "report_identity": [
+        2096,
+        1592711
+      ],
+      "result": "rejected",
+      "validation": {
+        "eligibility": "failed",
+        "input": "passed",
+        "preservation": "not_run",
+        "publication": "not_run",
+        "rawImmutable": "not_run",
+        "roundTrip": "not_run"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/invalid/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/invalid/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/invalid/report.json",
+          "bytes": 908,
+          "sha256": "38d33266a4dcbfe5c258efce7831ec7bf742bf37d6f45223a547a4065eb0da53"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/invalid/manifest.tsv",
+          "bytes": 27,
+          "sha256": "86b7d7ab6521b710dd38c9967bd2a9d90b69bcdfeda607beee7c7e64f89481df"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/invalid/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      },
+      "reason": "unsupported table header: expected static-visual-manifest-v1",
+      "direct_apply_exit": 1,
+      "prior_final_preserved": true,
+      "catalog_unchanged": true
+    },
+    "recovery": {
+      "prefix_exit": 0,
+      "steps": {
+        "npm test": 0,
+        "npm run build": 0,
+        "npm run test:place": 0
+      },
+      "sentinel_hits": 1,
+      "report_identity": [
+        2096,
+        1592844
+      ],
+      "result": "no_candidates",
+      "validation": {
+        "eligibility": "passed",
+        "input": "passed",
+        "preservation": "passed",
+        "publication": "passed",
+        "rawImmutable": "passed",
+        "roundTrip": "passed"
+      },
+      "files": {
+        "raw": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/recovery/raw.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "final": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/recovery/final.rbxl",
+          "bytes": 108028,
+          "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+        },
+        "report": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/recovery/report.json",
+          "bytes": 1319,
+          "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+        },
+        "manifest": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/recovery/manifest.tsv",
+          "bytes": 26,
+          "sha256": "630d002137c9d370910fd8d121167ec4402da0e7a1d5e4e02518d16d412d9484"
+        },
+        "catalog": {
+          "path": "dist/run-2051/workflows/release/dist/evidence/recovery/catalog.tsv",
+          "bytes": 25,
+          "sha256": "4292c4acc65ff2391e4ab82e18ff35a64ec254524981c83f0d7b6a8a2ce78b13"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "after": {
+    "bytes": 109001,
+    "instances": 134,
+    "normalizedSha256": "e2bcdf9b5d91297affe09faf010387f5e96edb8067008566f10de9e916402637",
+    "sha256": "6a3eb97f8cc31c0c357746994242c75338a8db97aefa4edb36d1b52014baee0c",
+    "uniqueMeshAndTextureCount": 2,
+    "uniqueMeshAndTextureRefs": {
+      "rbxassetid://10002": true,
+      "rbxassetid://10003": true
+    }
+  },
+  "before": {
+    "instances": 134,
+    "normalizedSha256": "87c854aaa6125d45899c23a4720afda76e974c0a8cf1492ce371da5db4e01e6a",
+    "uniqueMeshAndTextureCount": 2,
+    "uniqueMeshAndTextureRefs": {
+      "rbxassetid://10001": true,
+      "rbxassetid://10003": true
+    }
+  },
+  "candidates": {
+    "1": {
+      "chunkId": "chunk-one",
+      "class": "MeshPart",
+      "path": [
+        "Workspace",
+        "OfflineVisuals",
+        "Visual"
+      ],
+      "reason": "compatible pre-authored visual mesh",
+      "replacementId": "asset-one",
+      "replacementMesh": "rbxassetid://10002",
+      "replacementModel": "fixture-model.rbxm",
+      "replacementModelSha256": "a8602ed900fe630fa5e8f641d43ecda9b837fb26e070a40a6f2c30fde5604c9c",
+      "sourceId": "visual-one",
+      "sourceMesh": "rbxassetid://10001",
+      "status": "accepted",
+      "texture": "rbxassetid://10003"
+    }
+  },
+  "counts": {
+    "accepted": 1,
+    "candidates": 1,
+    "rejected": 0,
+    "skipped": 0
+  },
+  "mode": "apply",
+  "provenance": {
+    "catalogSha256": "b1dc1a69de6d9fa3d19c87d253af36f99aa6460b93fb0988b92662f308e1b596",
+    "lune": "Lune 0.11.2+748",
+    "manifestSha256": "567542ca48a4a675699704fe1bcf251271e9b53d96dd50aa0e5bd822edfa7818",
+    "rawBytes": 109001,
+    "rawSha256": "4f756e887c2dc25afeeb0f06a81218410d4ace8591645d55833a0d3aa683815a",
+    "sourceRevision": "a8e44170a113209b171bf9a671cce4633a3fd189",
+    "tool": "place-audit-v1"
+  },
+  "result": "validated",
+  "validation": {
+    "eligibility": "passed",
+    "input": "passed",
+    "preservation": "passed",
+    "publication": "passed",
+    "rawImmutable": "passed",
+    "roundTrip": "passed"
+  },
+  "version": 1
+}

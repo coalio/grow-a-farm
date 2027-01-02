@@ -41,6 +41,11 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run test:place
+      - uses: actions/upload-artifact@v7
+        with:
+          name: grow-a-farm-place-report
+          path: dist/place-audit.json
+          if-no-files-found: error
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}

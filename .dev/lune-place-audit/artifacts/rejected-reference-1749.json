@@ -1,0 +1,58 @@
+{
+  "before": {
+    "instances": 135,
+    "normalizedSha256": "bf05007f85b556655970aa28154e77436248f5336159c5de57e0d247d05e4844",
+    "uniqueMeshAndTextureCount": 2,
+    "uniqueMeshAndTextureRefs": {
+      "rbxassetid://10001": true,
+      "rbxassetid://10003": true
+    }
+  },
+  "candidates": {
+    "1": {
+      "chunkId": "chunk-one",
+      "class": "MeshPart",
+      "path": [
+        "Workspace",
+        "OfflineVisuals",
+        "Visual"
+      ],
+      "reason": "serialized reference from Workspace.OfflineVisuals.ProtectVisual.Value",
+      "replacementId": "asset-one",
+      "replacementMesh": "rbxassetid://10002",
+      "replacementModel": "fixture-model.rbxm",
+      "replacementModelSha256": "a8602ed900fe630fa5e8f641d43ecda9b837fb26e070a40a6f2c30fde5604c9c",
+      "sourceId": "visual-one",
+      "sourceMesh": "rbxassetid://10001",
+      "status": "rejected",
+      "texture": "rbxassetid://10003"
+    }
+  },
+  "counts": {
+    "accepted": 0,
+    "candidates": 1,
+    "rejected": 1,
+    "skipped": 0
+  },
+  "error": "rejected static visual input",
+  "mode": "apply",
+  "provenance": {
+    "catalogSha256": "b1dc1a69de6d9fa3d19c87d253af36f99aa6460b93fb0988b92662f308e1b596",
+    "lune": "Lune 0.11.2+748",
+    "manifestSha256": "567542ca48a4a675699704fe1bcf251271e9b53d96dd50aa0e5bd822edfa7818",
+    "rawBytes": 109131,
+    "rawSha256": "f73633197f5c4670df5d75dc8c7883f3b978bfaa95380202670a3d7a407a91ef",
+    "sourceRevision": "a8e44170a113209b171bf9a671cce4633a3fd189",
+    "tool": "place-audit-v1"
+  },
+  "result": "rejected",
+  "validation": {
+    "eligibility": "failed",
+    "input": "passed",
+    "preservation": "not_run",
+    "publication": "not_run",
+    "rawImmutable": "not_run",
+    "roundTrip": "not_run"
+  },
+  "version": 1
+}

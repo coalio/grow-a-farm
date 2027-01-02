@@ -1,0 +1,31 @@
++ npm test
+✔ no dependency violations found (46 modules, 97 dependencies cruised)
+		Passed: 11
+		Failed: 0
+		Skipped: 0
+Exit 0
+
++ npm run build
+no_candidates (0 candidates, apply)
+PASS fresh apply report and exact place provenance
+Exit 0
+
++ npm run test:place
+PASS production entry points, Flamework and test isolation
+Exit 0
+
++ PATH=".dev/validated-place-pipeline/artifacts/contract-bin:$PATH" lune run tools/build/test-place-audit.luau dist/raw/grow-a-farm.rbxl dist/coa6-contract-2051-clean a8e44170a113209b171bf9a671cce4633a3fd189
+PASS focused offline place audit contract
+Exit 0
+
++ lune run tools/build/test-mixed-geometry.luau dist/raw/grow-a-farm.rbxl dist/coa6-mixed-2051-clean a8e44170a113209b171bf9a671cce4633a3fd189
+PASS one exact scenery mapping; two protected crops, prompts and colliders survive serialized apply
+PASS assertion controls catch wrong report path, protected mesh and retargeted reference
+PASS audit/apply normalized place and repeated apply reports agree
+PASS transformed and truncated inputs exit 1, preserve the final, and allow a clean retry
+Exit 0
+
++ npm run build:fixture
+no_candidates (0 candidates, apply)
+PASS fresh apply report and exact place provenance
+Exit 0

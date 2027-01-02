@@ -1,0 +1,25 @@
+Branch and HEAD
+ci/validated-place-pipeline
+a8e44170a113209b171bf9a671cce4633a3fd189
+
+Tracked working-tree changes
+M	.github/workflows/build.yml
+M	.github/workflows/release.yml
+M	package.json
+
+New task paths (porcelain untracked)
+?? .dev/validated-place-pipeline/artifacts/approved-inputs.sha256
+?? .dev/validated-place-pipeline/artifacts/changed-paths.txt
+?? .dev/validated-place-pipeline/artifacts/check-output.log
+?? .dev/validated-place-pipeline/artifacts/check-workflows.py
+?? .dev/validated-place-pipeline/artifacts/contract-bin/mktemp
+?? .dev/validated-place-pipeline/artifacts/red.log
+?? .dev/validated-place-pipeline/artifacts/standalone.sha256
+?? .dev/validated-place-pipeline/artifacts/validation.md
+?? .dev/validated-place-pipeline/artifacts/workflow-provenance.json
+?? .dev/validated-place-pipeline/summary.md
+
+Input and index checks
+All 28 original input hashes verified
+Index has no staged changes
+git diff --check passed

@@ -30,6 +30,11 @@ jobs:
       - run: npm run test:place
       - uses: actions/upload-artifact@v7
         with:
+          name: grow-a-farm-place-report
+          path: dist/place-audit.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
           name: grow-a-farm-place
           path: dist/grow-a-farm.rbxl
           if-no-files-found: error
