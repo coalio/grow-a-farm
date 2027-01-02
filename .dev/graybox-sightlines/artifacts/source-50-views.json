@@ -1,0 +1,12 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    "tools/build/six-farm-graybox/plots.luau": {
+      "bytes": 12932,
+      "mode": "0o644",
+      "sha256": "abb9f40bdd25223f79fdded531bcc30178f8c25df0d29ede3e022101fb4da449"
+    }
+  },
+  "patchSha256": "69a380f9470f009d8c005832e0b4642a1c29cfcf9f1ca58c706d0c53fab3d64f"
+}
