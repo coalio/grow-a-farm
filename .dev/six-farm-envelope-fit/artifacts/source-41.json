@@ -1,0 +1,102 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/six-farm-envelope-fit/artifacts/build-verification.log": {
+      "bytes": 2716,
+      "mode": "0o644",
+      "sha256": "0b2640aaaf62eebdf6e1e6034f8520a30bda3b5169e8b4648317666c7c892f29"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/cap-red.log": {
+      "bytes": 1386,
+      "mode": "0o644",
+      "sha256": "713589afcfb551dd87d7d69644e74fe93f0a28d27ff17e38190e5628165d37cd"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/controls.log": {
+      "bytes": 828,
+      "mode": "0o644",
+      "sha256": "6a4a8964cfd55365de94dc57d1325451de82e0e2a11778375541eb9119392aa6"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/fit.log": {
+      "bytes": 27832,
+      "mode": "0o644",
+      "sha256": "0f8037680395896f9ed88ce8bf68637704473bc64f1abe94afd30385ef2a5e7b"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/overlay.log": {
+      "bytes": 1036,
+      "mode": "0o644",
+      "sha256": "30b139c2c8523f23ef92d35b9b786a1d3927686932b4a0fc4b84817467159ba3"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/verified.sha256": {
+      "bytes": 2128,
+      "mode": "0o644",
+      "sha256": "bfa9a7aeeb9511efc361053b68695a59029ab9e017a547212ccdbe7677aed988"
+    },
+    ".dev/six-farm-envelope-fit/summary.md": {
+      "bytes": 11903,
+      "mode": "0o644",
+      "sha256": "919fdc0ea555fd27af98e759576cac94ef84e1f422ebbec2b63585b792e85d41"
+    },
+    "tests/integration/six-farm-envelope-fit/README.md": {
+      "bytes": 3089,
+      "mode": "0o644",
+      "sha256": "fa5d6856d03e57d4c0f32ec81a96f07c9ccddf437611523c2f458c81b23a347c"
+    },
+    "tests/integration/six-farm-envelope-fit/check.luau": {
+      "bytes": 1716,
+      "mode": "0o644",
+      "sha256": "ac0995c2be1dedc8dde75fb7fdd203854ef7a0151503992448542cdaa6237a1d"
+    },
+    "tests/integration/six-farm-envelope-fit/clearance-control.luau": {
+      "bytes": 713,
+      "mode": "0o644",
+      "sha256": "a480350fd76d7f22362ad18a41f2440e33adc529f27184ef76795a15c02de12f"
+    },
+    "tests/integration/six-farm-envelope-fit/fields.luau": {
+      "bytes": 2266,
+      "mode": "0o644",
+      "sha256": "73f6cadcbf14a99a619b0124f793153203576a17d6ceb94576492a61dd5aa21b"
+    },
+    "tests/integration/six-farm-envelope-fit/fit.luau": {
+      "bytes": 13712,
+      "mode": "0o644",
+      "sha256": "0499f650fc498cfa187911b94977d6e0a9750889416f9baf7b8c230dfe082ac5"
+    },
+    "tests/integration/six-farm-envelope-fit/geometry-controls.luau": {
+      "bytes": 1225,
+      "mode": "0o644",
+      "sha256": "fc3e90e1991be7bfb7afb55a910e8d0596d35e9901e26e5d310a180c750ee7f2"
+    },
+    "tests/integration/six-farm-envelope-fit/geometry.luau": {
+      "bytes": 5452,
+      "mode": "0o644",
+      "sha256": "9b038be361fe514af3e1f669bf42e7af3eb5e8a6f47903f408ae76d73b56ea3a"
+    },
+    "tests/integration/six-farm-envelope-fit/occupancy.luau": {
+      "bytes": 6345,
+      "mode": "0o644",
+      "sha256": "9ed83dc57f600e19ccd82089e9131e96c41437b9dd84e533a5d01570a7d19d2e"
+    },
+    "tests/integration/six-farm-envelope-fit/overlay.luau": {
+      "bytes": 3757,
+      "mode": "0o644",
+      "sha256": "71d7a9817a0307e49653d2bce223b29b5fb65b3dd3f50a7d945b4ceb14050b61"
+    },
+    "tests/integration/six-farm-envelope-fit/production.luau": {
+      "bytes": 1082,
+      "mode": "0o644",
+      "sha256": "c85aea029ebe07e09adb1a111e22c9d44e4bfe53c4e6f4c3cf11eac6c22e47c8"
+    },
+    "tests/integration/six-farm-envelope-fit/routes.luau": {
+      "bytes": 7812,
+      "mode": "0o644",
+      "sha256": "dd4785eab2868f8b4711706872d2e58664ce0161cb753a8e8bfb48d1081066d3"
+    },
+    "tests/integration/six-farm-envelope-fit/scene.luau": {
+      "bytes": 5182,
+      "mode": "0o644",
+      "sha256": "0e41b25839bff1397fc3f7a3dc2571473ef8218226c1b92357693b4c08ffdd80"
+    }
+  },
+  "patchSha256": "23970f525e61d9d8b5376a2584d0e9001a2013dfe6912f059c6cc094bf89f5bc"
+}

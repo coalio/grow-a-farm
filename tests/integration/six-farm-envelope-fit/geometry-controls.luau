@@ -1,0 +1,20 @@
+local V = require("@lune/roblox").Vector2.new
+local G = require("./geometry")
+
+return function()
+    local door = G.rect({0,8,0,10}, "building", 18)
+    local apron = G.rect({-7,0,1,8}, "apron", 10)
+    assert(not G.overlap(door, apron) and G.overlap(door, apron, true), "door face touch and closed boundary")
+    local withinTolerance = G.rect({-7,.0005,1,8}, "ultimately touching", 10)
+    assert(not G.overlap(door, withinTolerance), "serialization tolerance")
+    local obstructed = G.rect({-7,.005,1,8}, "penetrating apron", 10)
+    assert(G.overlap(door, obstructed), "positive face intrusion beyond tolerance")
+    local lintel = G.rect({-7,0,1,8}, "headroom face", 12, 10)
+    assert(not G.overlap(apron, lintel), "10-stud vertical face contact")
+    local low = G.rect({-7,0,1,8}, "below headroom", 12, 9.995)
+    assert(G.overlap(apron, low), "vertical clearance intrusion")
+    local diagonal = G.strip(V(0,0), V(10,10), 6, "diagonal route")
+    assert(not G.overlap(diagonal, G.rect({0,.5,9,10}, "diagonal AABB false positive", 3)))
+    assert(G.overlap(diagonal, G.rect({0,.5,3,4}, "diagonal edge intrusion", 3)))
+    print("PASS open/closed faces, vertical headroom, tolerance and diagonal strip controls")
+end
