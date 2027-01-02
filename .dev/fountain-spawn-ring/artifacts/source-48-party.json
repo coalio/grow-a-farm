@@ -1,0 +1,27 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/fountain-spawn-ring/artifacts/check-0101-1951.luau": {
+      "bytes": 2932,
+      "mode": "0o644",
+      "sha256": "08808504942791af0d27c61b25ff931926ca20ed5635fb405ef141feb67b8a00"
+    },
+    ".dev/fountain-spawn-ring/artifacts/operator-0101-1951.md": {
+      "bytes": 7271,
+      "mode": "0o644",
+      "sha256": "26c4dafb4f0874c4564d6e55a06714ab2b8d5ae6c7cd8b32dc1284a41716d91f"
+    },
+    ".dev/fountain-spawn-ring/summary-0101-1951.md": {
+      "bytes": 9743,
+      "mode": "0o644",
+      "sha256": "6c32db7cd37ccbd1d13fac502a6ad07cbecece9d3a9f7f0c49a6e2840aae5bc5"
+    },
+    "tests/fountain-spawn-ring/six-arrivals.edit.luau": {
+      "bytes": 18661,
+      "mode": "0o644",
+      "sha256": "8d11de6a366d8aaf9d94db11a1652c2fcf970565072c1fb16596f5ab7998429c"
+    }
+  },
+  "patchSha256": "bd82f1811765183a120c5c821585d57d53f811fcb4b42fed2621cf833f95550e"
+}

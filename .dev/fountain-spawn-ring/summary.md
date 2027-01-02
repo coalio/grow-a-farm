@@ -1,5 +1,7 @@
 # COA-48 fountain arrivals and isometric camera
 
+> **Current:** Branch only. Live multiplayer stopped before the server and clients launched. Test all six joins, resets, facing, fallback and replacement under authorized Studio control. Do not treat the offline model as a live pass.
+
 > **Checkpoint:** Camera mounted in the review scene. Solo slot 0 keyboard exit and return were observed; not six-client or streaming proof.
 
 ## Historical implementation record
