@@ -199,7 +199,9 @@ local function buildPlot(parent, survey, template)
     end
     local rail = template.rails["field-rail"]
     for j, at in rail do
-        localBox(fence, "FieldPost-" .. j, at[1], at[2], 1.5, .68, .68, 3, "wood", true)
+        -- Clear the seed edge with the caps while keeping the surveyed rails centered.
+        local capOffset = if j == 3 or j == 4 then -.05 else .05
+        localBox(fence, "FieldPost-" .. j, at[1] + capOffset, at[2], 1.5, .68, .68, 3, "wood", true)
         if j < #rail then
             local b = rail[j+1]
             for _, y in {.68,1.82} do

@@ -50,31 +50,18 @@ local function fences(plot, template, f, obstacles)
     end
     local field = template.rails["field-rail"]
     local lower, upper, stockGap
-    local findings, measured, shifted = {}, {}, {}
     local seedBoundary = G.part(plot, plot.seed, 3)
     seedBoundary.name = "36x36 starter boundary"
+    local collar = G.part(plot, plot.collar)
     for j, point in field do
         local r, i = table.unpack(point)
         local cap = G.part(plot, plot.model.Fences["FieldPost-" .. j])
-        dimensions(cap, {r-.34,r+.34,i-.34,i+.34}, cap.name)
+        clear(plot, seedBoundary, cap)
+        local offset = if j == 3 or j == 4 then -.05 else .05
+        dimensions(cap, {r+offset-.34,r+offset+.34,i-.34,i+.34}, cap.name)
         assert(math.abs(cap.low) < G.epsilon and math.abs(cap.high-3) < G.epsilon, cap.name .. " height")
-        local finding = conflict(plot, seedBoundary, cap)
-        measured[cap.name] = true
-        if finding then
-            local hit = G.rect({math.max(cap.min.X,seedBoundary.min.X), math.min(cap.max.X,seedBoundary.max.X),
-                math.max(cap.min.Y,seedBoundary.min.Y), math.min(cap.max.Y,seedBoundary.max.Y)}, "intrusion", 3)
-            table.insert(findings, finding .. "; " .. G.describe(plot, hit))
-        end
-        -- Check a correction counterfactual without editing the scene or pins.
-        -- Only the r coordinate changes, so the signed F cap i-gap is preserved.
-        local shift = if r < -39.5 then -.05 else .05
-        local candidate = G.rect({cap.min.X+shift,cap.max.X+shift,cap.min.Y,cap.max.Y}, cap.name .. "-offset", cap.high, cap.low)
-        clear(plot, seedBoundary, candidate)
-        local collar = G.part(plot, plot.collar)
-        assert(candidate.min.X > collar.min.X and candidate.max.X < collar.max.X
-            and candidate.min.Y > collar.min.Y and candidate.max.Y < collar.max.Y, "candidate cap exceeds collar")
-        assert(r > candidate.min.X and r < candidate.max.X, "candidate cap disconnects from rail ends")
-        table.insert(shifted, candidate)
+        assert(cap.min.X > collar.min.X and cap.max.X < collar.max.X
+            and cap.min.Y > collar.min.Y and cap.max.Y < collar.max.Y, cap.name .. " exceeds collar")
         if j == 1 then
             upper = cap.min.Y
         elseif j == #field then
@@ -105,7 +92,7 @@ local function fences(plot, template, f, obstacles)
     end
     assert(math.abs((upper-lower)-7.32) < G.epsilon and lower < f.min.Y and upper > f.max.Y, "F cap gap")
     assert(math.abs(stockGap-.55) < G.epsilon, "S stock stop to rail")
-    return {gap = upper-lower, lower = f.min.Y-lower, upper = upper-f.max.Y, stockGap = stockGap, findings = findings, measured = measured, shifted = shifted}
+    return {gap = upper-lower, lower = f.min.Y-lower, upper = upper-f.max.Y, stockGap = stockGap}
 end
 
 local function terrainSamples(plot, probe, shape)
@@ -201,9 +188,7 @@ return function(root, template)
         end
         for _, part in root.Plots:GetDescendants() do
             if part:IsA("BasePart") and part.CanCollide and not replaced[part] then
-                local shape = G.part(plot, part)
-                shape.ownFence = part.Parent == plot.model.Fences
-                table.insert(external, shape)
+                table.insert(external, G.part(plot, part))
             end
         end
         local f = access.paths.approach[1].shape
@@ -212,9 +197,6 @@ return function(root, template)
             assert(not G.overlap(protect, access.closed, true), plot.model.Name .. " " .. protect.name .. " touches closed D")
             for _, obstacle in external do
                 clear(plot, protect, obstacle)
-            end
-            for _, candidate in fence.shifted do
-                clear(plot, protect, candidate)
             end
         end
 
@@ -240,10 +222,6 @@ return function(root, template)
         local seedWalk = access.paths["seed-walk"][1].shape
         print(("%s G=18.000 F=%.3f shoulders=%.3f/%.3f S-stop-to-rail=%.3f baseGradeSamples=%d"):format(
             plot.model.Name, fence.gap, fence.lower, fence.upper, fence.stockGap, grade))
-        for _, finding in fence.findings do
-            print("BLOCKED " .. finding)
-        end
-
         for tier, name in tiers do
             -- A separate graph each tier keeps earlier access extensions from
             -- supplying a path through a full envelope.
@@ -266,13 +244,7 @@ return function(root, template)
                     clear(plot, solid, solids[k])
                 end
                 for _, obstacle in external do
-                    local measuredAtSeed = solid.name:match("^WH%-SeedCover%-") and obstacle.ownFence and fence.measured[obstacle.name]
-                    if not measuredAtSeed then
-                        clear(plot, solid, obstacle)
-                    end
-                end
-                for _, candidate in fence.shifted do
-                    clear(plot, solid, candidate)
+                    clear(plot, solid, obstacle)
                 end
                 for _, protect in access.covered do
                     clear(plot, protect, solid)
@@ -284,13 +256,12 @@ return function(root, template)
                 probe(at.X,at.Z,0,plot.model.Name .. " " .. solid.name .. " floor")
             end
             local result = verifyReturns(plot, scenario, doors, name)
-            print(("ACCESS %s %s solids=%d core-strips=%d player=%s worker=%s Q=active starter-cap-overlaps=%d additional-core-grade=%d"):format(
-                plot.model.Name, name, #solids, #connectors, result.player, result.worker, #fence.findings, coreGrade))
+            print(("ACCESS %s %s solids=%d core-strips=%d player=%s worker=%s Q=active starter-cap-overlaps=0 additional-core-grade=%d"):format(
+                plot.model.Name, name, #solids, #connectors, result.player, result.worker, coreGrade))
             if tier == 3 then
                 sceneSolids = solids
             end
         end
-        print("COUNTERFACTUAL " .. plot.model.Name .. " +-.05 r cap offset clears seed, bands and occupied volumes in all tiers")
-        return {solids = sceneSolids, contacts = contacts, findings = fence.findings}
+        return {solids = sceneSolids, contacts = contacts}
     end
 end

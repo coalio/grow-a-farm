@@ -10,7 +10,8 @@ for _, path in {"dist/raw/grow-a-farm.rbxl", "dist/grow-a-farm.rbxl"} do
     assert(place.Workspace.Field.Spawn:IsA("SpawnLocation"), path .. " missing wheat place spawn")
     for _, item in place:GetDescendants() do
         assert(not item.Name:lower():match("coa41") and item:GetAttribute("StarterCapOverlaps") == nil
-            and item:GetAttribute("GrayboxSha256") == nil and not item.Name:match("%-Envelope$")
+            and item:GetAttribute("GrayboxSha256") == nil and item:GetAttribute("PlacementSha256") == nil
+            and not item.Name:match("%-Envelope$")
             and not item.Name:match("^WH%-SeedCover%-") and not item.Name:match("^WH%-Expansion%-"),
             path .. " contains COA-41 overlay volume " .. item:GetFullName())
     end

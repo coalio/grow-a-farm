@@ -1,0 +1,72 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/six-farm-envelope-fit/artifacts/verification-0101-1938.log": {
+      "bytes": 8227,
+      "mode": "0o644",
+      "sha256": "6bb66563c1dbf50cf68c44fa00282b96866af7a0dc926a1aa85185fa974b58f8"
+    },
+    ".dev/six-farm-envelope-fit/artifacts/verified-0101-1938.sha256": {
+      "bytes": 819,
+      "mode": "0o644",
+      "sha256": "7b9d99b9270577e3eb3802a69c0fdeb1e8c57a86aa82feca6ff1191703401cf5"
+    },
+    ".dev/six-farm-envelope-fit/summary-0101-1801.md": {
+      "bytes": 11903,
+      "mode": "0o644",
+      "sha256": "919fdc0ea555fd27af98e759576cac94ef84e1f422ebbec2b63585b792e85d41"
+    },
+    ".dev/six-farm-envelope-fit/summary.md": {
+      "bytes": 12569,
+      "mode": "0o644",
+      "sha256": "c7f663e455b74117c10de6e8b8050dfa8fac118b7b2a6a684cca8e6bb91501ff"
+    },
+    "tests/integration/six-farm-envelope-fit/README.md": {
+      "bytes": 3717,
+      "mode": "0o644",
+      "sha256": "ccf6d43806415c93844720633c6dd738ecf26cf516eab866529c2e418b119328"
+    },
+    "tests/integration/six-farm-envelope-fit/check.luau": {
+      "bytes": 1762,
+      "mode": "0o644",
+      "sha256": "5dd86aba1390b9b6561171d2d1a8e8ef17b27f895b11c9b8b803ef95b1b2c9c9"
+    },
+    "tests/integration/six-farm-envelope-fit/clearance-control.luau": {
+      "bytes": 1308,
+      "mode": "0o644",
+      "sha256": "25be00cd3c2136afd485811bc7e1ee7ea9d33904ec22bed3da87075f1efd44e3"
+    },
+    "tests/integration/six-farm-envelope-fit/fit.luau": {
+      "bytes": 11898,
+      "mode": "0o644",
+      "sha256": "33187c7dc482635b4cabe62d982f1c19feba0b41e99bb5fbfd1b52ad1f172f63"
+    },
+    "tests/integration/six-farm-envelope-fit/overlay.luau": {
+      "bytes": 4789,
+      "mode": "0o644",
+      "sha256": "9833f7e0bbe8cd50ca3b74d3148ad9195443ad43debc2fd499821e8ed33c6ac0"
+    },
+    "tests/integration/six-farm-envelope-fit/production.luau": {
+      "bytes": 1142,
+      "mode": "0o644",
+      "sha256": "ff289aa17a8b3acb324c36c1d363e57e79c489f2eefceb11a1070875569f3997"
+    },
+    "tests/six-farm-graybox/field-cap-chunks.py": {
+      "bytes": 3122,
+      "mode": "0o644",
+      "sha256": "96d00624761f7ae4fa07c9b0a23b8b17a64c43d1da94b456cee743f2c22842eb"
+    },
+    "tests/six-farm-graybox/field-cap-delta.luau": {
+      "bytes": 7009,
+      "mode": "0o644",
+      "sha256": "b341fb32651784564ecb60db47eac484d88569137bf945072be4a2b34cda75ad"
+    },
+    "tools/build/six-farm-graybox/plots.luau": {
+      "bytes": 12932,
+      "mode": "0o644",
+      "sha256": "abb9f40bdd25223f79fdded531bcc30178f8c25df0d29ede3e022101fb4da449"
+    }
+  },
+  "patchSha256": "f81feb67f5e5e37accbdd5c1cc5359791a76ee3f15aa65c251ca71e8b32e2c1f"
+}
