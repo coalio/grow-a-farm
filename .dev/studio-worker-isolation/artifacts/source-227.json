@@ -1,0 +1,27 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/studio-worker-isolation/artifacts/owner_gate.py": {
+      "bytes": 11173,
+      "mode": "0o644",
+      "sha256": "04309a2634d4f277e0006fb3aae383b73fda8a92b4add0d2638561f58b2ea362"
+    },
+    ".dev/studio-worker-isolation/artifacts/test_owner_gate.py": {
+      "bytes": 16893,
+      "mode": "0o644",
+      "sha256": "9784f64c2877ff3aab3d016556f4803e4ac2c1fea8098c03279eb254207f7b72"
+    },
+    ".dev/studio-worker-isolation/artifacts/validation.md": {
+      "bytes": 5487,
+      "mode": "0o644",
+      "sha256": "8554709f1776d792489e58d95ded34e838a0524c8a4851c779bda165e8a87820"
+    },
+    ".dev/studio-worker-isolation/summary.md": {
+      "bytes": 5364,
+      "mode": "0o644",
+      "sha256": "5173d94104c0ef429feab9b0a7140b92d9b6d00d967073184bb984bcd589eb7a"
+    }
+  },
+  "patchSha256": null
+}
