@@ -1,8 +1,30 @@
-# COA-5 · Mixed geometry Lune fixture
+# COA-5 · Exercise protected and replaceable geometry in Lune
 
-> **Checkpoint:** Accepted offline. Mixed geometry tests cover eligible replacements and protected identities, not phone performance.
+**Done** · [Task index](../README.md)
 
-## Historical implementation record
+Parent: [COA-2](../offline-place-pipeline/summary.md)
+
+On `develop`: [PR #8](https://github.com/coalio/grow-a-farm/pull/8) · [872c3176](https://github.com/coalio/grow-a-farm/commit/872c3176f7d096d7689306e244062f65c455eaf0).
+
+## Objective and scope
+
+Prove eligible scenery can change without affecting protected crops, prompts or collision.
+
+## Decisions and verified results
+
+The mixed fixture produced one exact mapping. Wrong paths, protected mesh changes and retargeted references were detected; repeated apply checks passed.
+
+## Files and evidence
+
+[Evidence inventory](artifacts/README.md)
+
+## Limits and next action
+
+Retain the identity and rejection controls when the asset catalog changes.
+
+---
+
+## Historical implementation notes
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 

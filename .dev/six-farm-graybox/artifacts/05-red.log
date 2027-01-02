@@ -1,0 +1,9 @@
+./tests/six-farm-graybox/bands:123: Birch missing nonblocking P-LandingLabel
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/bands', Line 123
+    Script './tests/six-farm-graybox/check', Line 85
+    Script './tests/six-farm-graybox/check', Line 105
+[Stack End]
+
+exit=1

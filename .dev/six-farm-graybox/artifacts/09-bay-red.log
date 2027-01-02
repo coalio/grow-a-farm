@@ -1,0 +1,27 @@
+$ lune run tests/six-farm-graybox/check.luau dist/six-farm-graybox.rbxl bay-surfaces
+./tests/six-farm-graybox/physical:71: P near-edge round join clearance at -112.9715,-375.7397: Workspace.SixFarmGraybox.Terrain.-1,-4.Curb-P-806-E (-0.5003..0.0003)
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/physical', Line 71
+    Script './tests/six-farm-graybox/bands', Line 38
+    Script './tests/six-farm-graybox/bands', Line 144
+    Script './tests/six-farm-graybox/check', Line 163
+[Stack End]
+
+exit=1
+
+$ lune run tests/six-farm-graybox/check.luau dist/six-farm-graybox.rbxl sign-clearances
+Sign clearance: 1 Birch chevron overlaps P-MergeYield-2
+Sign clearance: 2 Bramble chevron overlaps P-MergeYield-2
+Sign clearance: 3 Pine chevron overlaps P-MergeYield-2
+Sign clearance: 4 Aspen chevron overlaps P-MergeYield-2
+Sign clearance: 5 Stone chevron overlaps P-MergeYield-2
+Sign clearance: 6 Willow chevron overlaps P-MergeYield-2
+./tests/six-farm-graybox/plots:147: 1 Birch chevron overlaps P-MergeYield-2; 2 Bramble chevron overlaps P-MergeYield-2; 3 Pine chevron overlaps P-MergeYield-2; 4 Aspen chevron overlaps P-MergeYield-2; 5 Stone chevron overlaps P-MergeYield-2; 6 Willow chevron overlaps P-MergeYield-2
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/plots', Line 147
+    Script './tests/six-farm-graybox/check', Line 167
+[Stack End]
+
+exit=1

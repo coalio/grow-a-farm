@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1720" height="2200" viewBox="0 0 1720 2200" font-family="Arial, sans-serif" fill="#223d35">
+<title>Grow a Farm | A spring and a hayloft</title>
+<desc>Two original art studies framed to the same isometric camera. The first row compares fountains and the next compares farms. The last pair of rows removes fine detail at a smaller landscape size. Clover and Clay is the recommended direction.</desc>
+<defs>
+<!-- Field marks. One drawing unit is a tenth of a focus-plane unit. -->
+<g id="ear"><path d="M0 10V-14" stroke="#ecd698" stroke-width="2"/><path fill="#ecd698" d="M0-13Q-6-20 0-26Q6-20 0-13M-1-7Q-10-9-9-17Q-1-16-1-7M1-7Q10-9 9-17Q1-16 1-7M-1 3Q-10 1-9-7Q-1-6-1 3M1 3Q10 1 9-7Q1-6 1 3"/></g>
+<g id="rock"><path d="M-14-3L-10-10 0-13 11-10 15-2 6 3-6 3Z" fill="#7b8175"/><path d="M-14-3L-10-10 0-13 11-10 3-4-8-2Z" fill="#e4d8b5"/><path d="M-14-3L-8-2 3-4 6 3-6 3Z" fill="#b6b39b"/></g>
+<g id="rocks"><use xlink:href="#rock"/><use xlink:href="#rock" transform="translate(16 5) scale(.56)"/></g>
+<g id="grass"><path d="M-6 0L-11-8-4-5-3-13 1-4 9-10 6-1Z" fill="#6c9f48"/><path d="M-5-1L-8-5 0-2 4-6 3 0Z" fill="#c6de79"/></g>
+<g id="sprigs"><use xlink:href="#grass"/><use xlink:href="#grass" transform="translate(14 -8) scale(.55)"/><use xlink:href="#grass" transform="translate(-15 8) scale(.6)"/></g>
+<g id="bloom"><path d="M-16-1L-18-10-9-6-5-16-1-7 4-14 9-6 17-10 13 1 2 4Z" fill="#40724b"/><circle cx="-9" cy="-9" r="4" fill="#fff5cc"/><circle cx="-1" cy="-5" r="4.2" fill="#ffb338"/><circle cx="5" cy="-12" r="3.5" fill="#fff6dc"/><circle cx="12" cy="-6" r="3.4" fill="#ee6d47"/></g>
+<g id="crown">
+<path fill="#346a48" d="M-45-4L-40-22-25-37 5-41 29-32 42-17 45 5 33 20 12 30-11 29-34 19Z"/>
+<path fill="#558f48" d="M-45-4L-40-22-25-37 5-41 29-32 42-17 35 0 22 12-7 19-33 12Z"/>
+<path fill="#7eb749" d="M-42-16L-27-34-5-42 19-38 33-25 24-8 6 1-16 3-35-4Z"/>
+<path fill="#a2d153" d="M-33-27L-18-40-2-43 15-38 8-28-14-20Z"/>
+</g>
+<g id="oak">
+<path d="M-12 3L-7-7-6-28-23-49-18-55-5-42 -2-64 7-64 6-36 21-48 23-40 7-25 7-9 14 0 2 4Z" fill="#644331"/><path fill="#956036" d="M-12 3L-7-7-6-28-23-49-18-55-2-37 0-2Z"/>
+<use xlink:href="#crown" transform="translate(12 -61) scale(.95)"/><use xlink:href="#crown" transform="translate(-26 -55) scale(.72)"/><use xlink:href="#crown" transform="translate(-4 -90) scale(.97 1.03)"/>
+<path d="M-29-70L-12-63 4-65-9-58-25-60Z" fill="#427b44"/></g>
+<g id="copse"><use xlink:href="#oak" transform="translate(-39 -18) scale(-.87 .92)"/><use xlink:href="#oak" transform="translate(26 3) scale(1.05 1.12)"/><use xlink:href="#crown" transform="translate(-18 -10) scale(.52 .44)"/></g>
+<g id="hedge"><use xlink:href="#crown" transform="translate(10 -8) scale(.49 .4)"/><use xlink:href="#crown" transform="translate(-15 0) scale(.35 .26)"/></g>
+<g id="tier"><path fill="#243f3e" d="M0-62L42-4 19 9-10 13-42 0Z"/><path fill="#385d50" d="M0-62L17 1-10 13-42 0Z"/><path fill="#5c805e" d="M0-62L-10 0-42 0Z"/></g>
+<g id="fir"><path d="M-6 0V-39H6V0L0 3Z" fill="#493a30"/><path d="M-6 0V-39H0V3Z" fill="#966340"/><use xlink:href="#tier" y="-31"/><use xlink:href="#tier" transform="translate(-1 -53) scale(.85 .98)"/><use xlink:href="#tier" transform="translate(0 -78) scale(.62 1)"/></g>
+<g id="firs"><use xlink:href="#fir" transform="translate(39 -17) scale(.91 1.12)"/><use xlink:href="#fir" transform="translate(-22 -2) scale(1.13 1.05)"/><use xlink:href="#fir" transform="translate(14 17) scale(.63 .7)"/></g>
+<g id="scrub"><path d="M-29 2L-21-13-8-20 4-16 11-22 22-14 30-2 18 7-13 8Z" fill="#42664c"/><path d="M-29 2L-21-13-8-20 4-16-5-3Z" fill="#899a53"/><path d="M-3-5L11-22 22-14 12-5Z" fill="#698155"/></g>
+<g id="seat">
+<path fill="#573d2a" d="M-23-21H-18V0H-23ZM18-21H23V0H18ZM-12-5H-7V13H-12ZM29-5H34V13H29Z"/>
+<path d="M-26-27H26V-15H-26Z" fill="#97542c"/><path d="M-26-27H26V-24H-26Z" fill="#ecaa5e"/>
+<path d="M-26-12H26L37 1H-15Z" fill="#f3b264"/><path d="M-15 1H37V5H-15L-26-8V-12Z" fill="#814426"/>
+<path d="M-21-6H31" fill="none" stroke="#b26d38" stroke-width="1.5"/></g>
+<g id="sign"><path d="M-3 1V-42H4V1L0 3Z" fill="#72442d"/><path d="M0-40H4V1L0 3Z" fill="#503329"/><path d="M-15-35L-10-40H15V-30H-10Z" fill="#ffe6ab"/><path d="M-15-35L-10-39H14V-31H-10Z" fill="#ac582e"/><path d="M-12-35L-7-38V-36H8V-34H-7V-32Z" fill="#fff0c9"/><path d="M-10-27H17L22-22 17-17H-10Z" fill="#865233"/><path d="M-6-23H13V-25L18-22 13-19V-21H-6Z" fill="#fff3ca"/></g>
+<g id="lamp"><path d="M-5 0V-7H-2V-39H2V-7H5V0L0 2Z" fill="#493e33"/><path d="M-6-34L-8-49H8L6-34Z" fill="#323f39"/><path d="M-4-37L-5-47H5L4-37Z" fill="#ffdc8c"/><path d="M-10-49L0-57 10-49 0-46Z" fill="#473b32"/><path d="M-10-49L0-57 0-46Z" fill="#985c30"/></g>
+<g id="walker">
+<path d="M-7-11H-1V-1L-7 1-10-1 -10-4-7-5ZM2-10H8V1L3 3 0 1V-2L2-3Z" fill="#4d3328"/>
+<path d="M-8-16V-5L-2-3V-9L2-8V-3L8-5V-17Z" fill="#344962"/>
+<path d="M-13-14L-11-23-4-26 7-25 13-19 12-11 8-9 5-15-7-12Z" fill="#fff0ce"/><path d="M-7-25L-3-27-3-20 4-19 4-26 8-25V-12L2-9-8-12Z" fill="#406384"/>
+<path d="M-11-30Q-8-36 7-34L9-23 1-20-8-23Z" fill="#b56f43"/><path d="M0-30H10V-23L5-21 0-23Z" fill="#533629"/><ellipse cy="-33" rx="15" ry="8" fill="#a05a2d"/><ellipse cy="-35" rx="15" ry="8" fill="#ffd574"/><path d="M-8-36V-41H8V-36Q0-30-8-36Z" fill="#ba572f"/><ellipse cy="-41" rx="8" ry="4" fill="#ffdf88"/></g>
+<!-- Plaza studies: radial coursing, opposed approaches, open apron. -->
+<g id="lanes" fill="none"><path d="M-348-201L348 201M-348 201L348-201"/></g>
+<g id="paving">
+<g transform="scale(1 .57735)" fill="none" stroke-width="1.6">
+<circle r="92"/><circle r="111"/><circle r="130"/><circle r="148" stroke-width="3"/>
+<path d="M148.0 0.0L162.0 0.0M146.5 21.1L160.4 23.1M142.0 41.7L155.4 45.6M134.6 61.5L147.4 67.3M124.5 80.0L136.3 87.6M111.9 96.9L122.4 106.1M96.9 111.9L106.1 122.4M80.0 124.5L87.6 136.3M61.5 134.6L67.3 147.4M41.7 142.0L45.6 155.4M21.1 146.5L23.1 160.4M0.0 148.0L0.0 162.0M-21.1 146.5L-23.1 160.4M-41.7 142.0L-45.6 155.4M-61.5 134.6L-67.3 147.4M-80.0 124.5L-87.6 136.3M-96.9 111.9L-106.1 122.4M-111.9 96.9L-122.4 106.1M-124.5 80.0L-136.3 87.6M-134.6 61.5L-147.4 67.3M-142.0 41.7L-155.4 45.6M-146.5 21.1L-160.4 23.1M-148.0 0.0L-162.0 0.0M-146.5 -21.1L-160.4 -23.1M-142.0 -41.7L-155.4 -45.6M-134.6 -61.5L-147.4 -67.3M-124.5 -80.0L-136.3 -87.6M-111.9 -96.9L-122.4 -106.1M-96.9 -111.9L-106.1 -122.4M-80.0 -124.5L-87.6 -136.3M-61.5 -134.6L-67.3 -147.4M-41.7 -142.0L-45.6 -155.4M-21.1 -146.5L-23.1 -160.4M-0.0 -148.0L-0.0 -162.0M21.1 -146.5L23.1 -160.4M41.7 -142.0L45.6 -155.4M61.5 -134.6L67.3 -147.4M80.0 -124.5L87.6 -136.3M96.9 -111.9L106.1 -122.4M111.9 -96.9L122.4 -106.1M124.5 -80.0L136.3 -87.6M134.6 -61.5L147.4 -67.3M142.0 -41.7L155.4 -45.6M146.5 -21.1L160.4 -23.1"/>
+<path d="M129.7 9.1L147.6 10.3M126.1 31.4L143.6 35.8M118.8 52.9L135.2 60.2M107.8 72.7L122.7 82.8M93.5 90.3L106.5 102.8M76.4 105.2L87.0 119.7M57.0 116.8L64.9 133.0M35.8 125.0L40.8 142.3M13.6 129.3L15.5 147.2M-9.1 129.7L-10.3 147.6M-31.4 126.1L-35.8 143.6M-52.9 118.8L-60.2 135.2M-72.7 107.8L-82.8 122.7M-90.3 93.5L-102.8 106.5M-105.2 76.4L-119.7 87.0M-116.8 57.0L-133.0 64.9M-125.0 35.8L-142.3 40.8M-129.3 13.6L-147.2 15.5M-129.7 -9.1L-147.6 -10.3M-126.1 -31.4L-143.6 -35.8M-118.8 -52.9L-135.2 -60.2M-107.8 -72.7L-122.7 -82.8M-93.5 -90.3L-106.5 -102.8M-76.4 -105.2L-87.0 -119.7M-57.0 -116.8L-64.9 -133.0M-35.8 -125.0L-40.8 -142.3M-13.6 -129.3L-15.5 -147.2M9.1 -129.7L10.3 -147.6M31.4 -126.1L35.8 -143.6M52.9 -118.8L60.2 -135.2M72.7 -107.8L82.8 -122.7M90.3 -93.5L102.8 -106.5M105.2 -76.4L119.7 -87.0M116.8 -57.0L133.0 -64.9M125.0 -35.8L142.3 -40.8M129.3 -13.6L147.2 -15.5"/>
+<path d="M111.0 0.0L130.0 0.0M108.9 21.7L127.5 25.4M102.6 42.5L120.1 49.7M92.3 61.7L108.1 72.2M78.5 78.5L91.9 91.9M61.7 92.3L72.2 108.1M42.5 102.6L49.7 120.1M21.7 108.9L25.4 127.5M0.0 111.0L0.0 130.0M-21.7 108.9L-25.4 127.5M-42.5 102.6L-49.7 120.1M-61.7 92.3L-72.2 108.1M-78.5 78.5L-91.9 91.9M-92.3 61.7L-108.1 72.2M-102.6 42.5L-120.1 49.7M-108.9 21.7L-127.5 25.4M-111.0 0.0L-130.0 0.0M-108.9 -21.7L-127.5 -25.4M-102.6 -42.5L-120.1 -49.7M-92.3 -61.7L-108.1 -72.2M-78.5 -78.5L-91.9 -91.9M-61.7 -92.3L-72.2 -108.1M-42.5 -102.6L-49.7 -120.1M-21.7 -108.9L-25.4 -127.5M-0.0 -111.0L-0.0 -130.0M21.7 -108.9L25.4 -127.5M42.5 -102.6L49.7 -120.1M61.7 -92.3L72.2 -108.1M78.5 -78.5L91.9 -91.9M92.3 -61.7L108.1 -72.2M102.6 -42.5L120.1 -49.7M108.9 -21.7L127.5 -25.4"/>
+<path d="M91.5 9.6L110.4 11.6M87.1 29.7L105.0 35.9M78.3 48.4L94.4 58.4M65.5 64.6L79.1 77.9M49.5 77.5L59.8 93.5M31.0 86.6L37.4 104.5M11.0 91.3L13.3 110.2M-9.6 91.5L-11.6 110.4M-29.7 87.1L-35.9 105.0M-48.4 78.3L-58.4 94.4M-64.6 65.5L-77.9 79.1M-77.5 49.5L-93.5 59.8M-86.6 31.0L-104.5 37.4M-91.3 11.0L-110.2 13.3M-91.5 -9.6L-110.4 -11.6M-87.1 -29.7L-105.0 -35.9M-78.3 -48.4L-94.4 -58.4M-65.5 -64.6L-79.1 -77.9M-49.5 -77.5L-59.8 -93.5M-31.0 -86.6L-37.4 -104.5M-11.0 -91.3L-13.3 -110.2M9.6 -91.5L11.6 -110.4M29.7 -87.1L35.9 -105.0M48.4 -78.3L58.4 -94.4M64.6 -65.5L77.9 -79.1M77.5 -49.5L93.5 -59.8M86.6 -31.0L104.5 -37.4M91.3 -11.0L110.2 -13.3"/>
+</g></g>
+<g id="park-common">
+<use xlink:href="#seat" transform="matrix(-.91 -.525 0 1 135 -1)"/>
+<use xlink:href="#seat" transform="matrix(.91 -.525 0 1 -135 -1)"/>
+<use xlink:href="#sign" transform="matrix(1.08 -.624 0 1.1 -177 57)"/>
+<use xlink:href="#lamp" x="181" y="-42"/>
+<use xlink:href="#lamp" x="-181" y="-42"/>
+<use xlink:href="#walker" transform="translate(91 69) scale(-1 1)"/>
+</g>
+<g id="park-a">
+<rect x="-295" y="-202" width="590" height="404" fill="#9cc968"/>
+<path fill="#87b85d" d="M-300-200H300V28L262 45 208 19 209-67 117-125 68-104-60-110-192-59-183-20-300 74ZM-110 202L-46 151 3 156 56 132 128 202Z"/>
+<use xlink:href="#lanes" stroke="#b6a878" stroke-width="56"/><use xlink:href="#lanes" stroke="#f9e2aa" stroke-width="51"/><use xlink:href="#lanes" stroke="#e4c990" stroke-width="42"/>
+<ellipse rx="168" ry="97" cy="3" fill="#998360"/><ellipse rx="168" ry="97" fill="#fff0c8"/><ellipse rx="162" ry="93.54" fill="#e2cca5"/><ellipse rx="148" ry="85.45" fill="#ebd7af"/>
+<use xlink:href="#oak" transform="translate(-67 -103) scale(-.88 .9)"/><use xlink:href="#copse" transform="translate(48 -109) scale(.87 .94)"/>
+<use xlink:href="#hedge" x="-46" y="-105"/><use xlink:href="#hedge" x="69" y="-99"/>
+<use xlink:href="#copse" transform="translate(-241 -57) scale(.97 1.12)"/><use xlink:href="#oak" transform="translate(250 -59) scale(1.28 1.2)"/>
+<use xlink:href="#hedge" x="202" y="-14"/><use xlink:href="#hedge" x="-203" y="-17"/>
+<use xlink:href="#oak" transform="translate(-273 42) scale(-.9 .84)"/><use xlink:href="#hedge" x="-241" y="49"/>
+<use xlink:href="#hedge" x="242" y="38"/><use xlink:href="#rocks" x="221" y="59"/>
+<use xlink:href="#hedge" transform="translate(-53 112) scale(-1 1)"/><use xlink:href="#hedge" transform="translate(46 110) scale(.82 .83)"/>
+<use xlink:href="#oak" transform="translate(40 228) scale(.84 .70)"/><use xlink:href="#crown" transform="translate(-49 192) scale(1.22 .86)"/>
+</g>
+<g id="park-a-extra">
+<use xlink:href="#paving" stroke="#d6bd95"/>
+<use xlink:href="#bloom" x="-48" y="109"/><use xlink:href="#bloom" x="46" y="108"/><use xlink:href="#bloom" x="-206" y="-17"/><use xlink:href="#bloom" x="198" y="-11"/>
+<use xlink:href="#sprigs" x="191" y="34"/><use xlink:href="#sprigs" x="-196" y="21"/><use xlink:href="#sprigs" x="-35" y="143"/><use xlink:href="#grass" x="-85" y="135"/>
+</g>
+<g id="lily-bowl">
+<ellipse cy="2" rx="86" ry="49.65" fill="#84664a"/><ellipse cy="-3" rx="86" ry="49.65" fill="#f5ddaf"/>
+<path fill="#846d52" d="M-78-20H78V-5A78 45 0 0 1-78-5Z"/><path fill="#b49570" d="M-78-19H19V37Q-34 46-68 17L-78-5Z"/>
+<path fill="#82674e" d="M-82-24H82V-17A82 47.34 0 0 1-82-17Z"/>
+<path fill="#c8aa81" d="M-82-24H38V24.96A82 47.34 0 0 1-82-17Z"/>
+<ellipse cy="-24" rx="82" ry="47.34" fill="#fff0c8"/>
+<ellipse cy="-24" rx="70" ry="40.41" fill="#175863"/>
+<ellipse cy="-21" rx="68.5" ry="37.4" fill="#21a6b4"/>
+<path fill="#54d3d6" d="M-64-10Q-38-34 1-28T64-32Q75-18 56-1Q32 21-15 15Q-51 12-64-10Z"/>
+<ellipse cy="-24" rx="69" ry="39.84" stroke="#175863" stroke-width="3.6" fill="none"/>
+<ellipse cy="-23" rx="29" ry="15" fill="#158b9e"/><ellipse cy="-26" rx="25" ry="14" fill="#efdaaa"/>
+<path fill="#9e7854" d="M-22-30Q-9-42-14-60H14Q9-42 22-30Q2-17-22-30Z"/><path fill="#ffe6ae" d="M-22-30Q-9-42-14-60H2Q-3-39 3-24Q-10-24-22-30Z"/>
+<path fill="#996c49" d="M-39-71H39Q36-46 0-43Q-36-46-39-71Z"/><path fill="#cfa578" d="M-39-71H7L-1-43Q-37-48-39-71Z"/>
+<path fill="#875938" d="M-41-73H41V-68A41 23.67 0 0 1-41-68Z"/><ellipse cy="-73" rx="41" ry="23.67" fill="#fff0c8"/>
+<ellipse cy="-73" rx="33" ry="18.9" fill="#147c91"/><ellipse cy="-71" rx="32" ry="16.9" fill="#58dadb"/>
+<path fill="#128b9f" d="M-34-69C-56-68-55-39-59-18Q-52-12-41-17Q-39-59-26-65ZM32-69Q54-68 59-18Q53-13 43-17Q42-57 27-65Z"/>
+<path fill="#a4f6e9" d="M-35-70Q-53-69-57-19L-49-19Q-48-55-29-65ZM31-69Q52-67 56-19L48-20Q46-56 29-65Z"/>
+<path fill="#fffadd" d="M-62-20L-55-18-47-21-40-18-49-14-62-16ZM39-20L49-17 55-21 64-18 55-14 45-15Z"/>
+<path fill="#1089a0" d="M-15-69Q-5-83-21-101Q-6-102-2-87Q-10-109 0-126Q11-112 4-92Q13-107 23-101Q8-91 14-70Q0-62-15-69Z"/>
+<path fill="#8cefe6" d="M-12-72Q-6-87-19-99Q-3-94-2-81Q-5-111 0-121Q5-109 2-81Q10-102 19-100Q8-91 9-72Z"/>
+<path fill="#fffbe7" d="M-19-71L-13-76-5-72 1-75 10-72 16-75 20-70 8-67-9-67Z"/>
+</g>
+<g id="ripples" fill="none" stroke="#dbfff2" stroke-linecap="round" stroke-width="2.6"><path d="M-39-5Q-33-1-23-1M8 8Q21 9 37 3M21-16Q31-19 34-24M-22-61Q-13-57-4-58M-42-28L-38-28"/></g>
+<g id="park-b">
+<rect x="-295" y="-202" width="590" height="404" fill="#91a766"/>
+<path fill="#758c5e" d="M-310-220H310V111L231 48 204-57 125-140 50-108-86-98-215-50-212 71-282 120ZM-156 209L-81 149 6 121 110 174 151 209Z"/>
+<use xlink:href="#lanes" stroke="#556454" stroke-width="55"/><use xlink:href="#lanes" stroke="#c1c5ad" stroke-width="51"/><use xlink:href="#lanes" stroke="#a3aa9b" stroke-width="40"/>
+<ellipse rx="168" ry="97" cy="4" fill="#535f52"/><ellipse rx="168" ry="97" fill="#ccd1be"/><ellipse rx="162" ry="93.54" fill="#8b9992"/><ellipse rx="148" ry="85.45" fill="#a6b2a9"/>
+<use xlink:href="#firs" x="-59" y="-115"/><use xlink:href="#firs" transform="translate(48 -106) scale(-1 1.1)"/><use xlink:href="#scrub" x="0" y="-97"/>
+<use xlink:href="#firs" x="-227" y="-56"/><use xlink:href="#firs" x="224" y="-67"/>
+<use xlink:href="#firs" transform="translate(-243 22) scale(-1 1)"/><use xlink:href="#firs" x="248" y="38"/>
+<use xlink:href="#scrub" x="190" y="-4"/><use xlink:href="#scrub" x="-206" y="-5"/>
+<use xlink:href="#fir" transform="translate(265 92) scale(.84 .86)"/><use xlink:href="#fir" transform="translate(-268 91) scale(.98 .99)"/>
+<use xlink:href="#scrub" x="-53" y="110"/><use xlink:href="#scrub" x="50" y="109"/><use xlink:href="#scrub" x="0" y="128"/>
+<use xlink:href="#fir" transform="translate(52 240) scale(.98 .89)"/><use xlink:href="#fir" transform="translate(-46 241) scale(.91 .92)"/>
+</g>
+<g id="park-b-extra"><use xlink:href="#paving" stroke="#879691"/><use xlink:href="#rocks" x="-11" y="132"/><use xlink:href="#bloom" x="206" y="27"/><use xlink:href="#bloom" x="-213" y="32"/><use xlink:href="#rocks" x="213" y="58"/></g>
+<g id="spire">
+<path d="M-85-19L-35-46H35L85-19V20L35 49H-35L-85 20Z" fill="#414e4c"/>
+<path d="M-85-25L-35-51H35L85-25V15L35 44H-35L-85 15Z" fill="#d0c3a2"/>
+<path d="M-78-31H78V13L32 40H-32L-78 13Z" fill="#596563"/><path d="M-78-31L-32-28V40L-78 13Z" fill="#76837b"/>
+<path d="M-82-31H82V2L34 29H-34L-82 2Z" fill="#3c4d50"/><path d="M-82-31L-34-29V29L-82 2Z" fill="#7e8b84"/>
+<path d="M-82-44L-34-72H34L82-44V-5L34 22H-34L-82-5Z" fill="#e2dac1"/>
+<path d="M-69-41L-29-64H29L69-41V-9L29 14H-29L-69-9Z" fill="#254952"/>
+<path d="M-69-32L-27-56H27L69-32V-9L29 14H-29L-69-9Z" fill="#418690"/>
+<path d="M-31-26L0-42 31-26V-19L0-2-31-19Z" fill="#45565a"/><path d="M-31-26L0-43 31-26 0-9Z" fill="#c2b693"/>
+<path d="M-16-89L0-98 16-89V-25L0-15-16-25Z" fill="#555e5a"/><path d="M-16-89L0-79V-15L-16-25Z" fill="#8d9a8f"/>
+<path d="M-20-90L0-102 20-90V-82L0-70-20-82Z" fill="#605046"/><path d="M-20-90L0-102 20-90 0-78Z" fill="#dec59a"/>
+<path d="M-17-91L0-127 17-91 0-81Z" fill="#945333"/><path d="M-17-91L0-127V-81Z" fill="#daa156"/><circle cy="-126" r="5" fill="#f1bd52"/>
+<path d="M-18-55L-5-49V-41L-18-47ZM18-55L5-49V-41L18-47Z" fill="#5b3b2e"/>
+<path fill="none" stroke="#85c8c8" stroke-width="6" d="M-14-48Q-41-73-49-16M14-48Q41-73 49-16"/><path fill="none" stroke="#e0f8ea" stroke-width="2.5" d="M-14-49Q-42-75-51-16M14-49Q42-75 51-16"/>
+<ellipse cx="-49" cy="-16" rx="10" ry="3" fill="#daefe6"/><ellipse cx="49" cy="-16" rx="10" ry="3" fill="#daefe6"/>
+</g>
+<!-- Farm studies. Facades and rails follow the two projected ground axes. -->
+<g id="post"><path d="M-5-29V-2L0 1 5-2V-29Z" fill="#73432b"/><path d="M-5-29V-2L0 1V-26Z" fill="#b7753a"/><path d="M-5-29L0-32 5-29 0-26Z" fill="#f8ce81"/></g>
+<g id="rail"><path d="M0-22H56V-15H0ZM0-12H56V-5H0Z" fill="#8e5733"/><path d="M0-22H56V-20H0ZM0-12H56V-10H0Z" fill="#eeb670"/></g>
+<g id="gate">
+<g transform="matrix(1 .57735 0 1 -124 59)"><use xlink:href="#rail" x="-168"/><use xlink:href="#rail" x="-112"/><use xlink:href="#rail" x="-56"/></g>
+<use xlink:href="#post" x="-292" y="-38"/><use xlink:href="#post" x="-236" y="-5.7"/><use xlink:href="#post" x="-180" y="26.67"/><use xlink:href="#post" x="-124" y="59"/>
+<g transform="matrix(1 .57735 0 1 -34 111)"><use xlink:href="#rail"/><use xlink:href="#rail" x="56"/><use xlink:href="#rail" x="112"/></g>
+<use xlink:href="#post" x="-34" y="111"/><use xlink:href="#post" x="22" y="143.33"/><use xlink:href="#post" x="78" y="175.66"/><use xlink:href="#post" x="134" y="208"/></g>
+<g id="bale"><path d="M-17-21L4-33 19-24V-6L-2 6-17-3Z" fill="#b17027"/><path d="M-17-21L-2-12V6L-17-3Z" fill="#df9e2f"/><path d="M-17-21L4-33 19-24-2-12Z" fill="#ffe386"/><path d="M-11-24L4-15V2M-1-30L14-21V-4" stroke="#92612d" stroke-width="2.2" fill="none"/></g>
+<g id="stack"><use xlink:href="#bale" x="20" y="-11"/><use xlink:href="#bale"/><use xlink:href="#bale" x="11" y="-24"/></g>
+<g id="farm-decor"><use xlink:href="#stack" x="121" y="72"/><use xlink:href="#bale" x="139" y="81"/><use xlink:href="#walker" y="24.495"/><use xlink:href="#gate"/></g>
+<g id="swath"><path d="M-305-204H305V21L220 50 170 0 46-15-37-60-155 7-305-28ZM-293 117L-185 67-186 40-265 9-305 6ZM308 62L208 106 124 87 95 98 125 148 58 205H322Z"/></g>
+<g id="walk"><path fill="none" stroke-width="69" d="M-319 223.75L46 13"/><path fill="none" stroke-width="50" d="M30 23L154 94.6"/></g>
+<g id="farm-a">
+<rect x="-293" y="-204" width="590" height="408" fill="#9cc968"/><use xlink:href="#swath" fill="#84b958"/>
+<path fill="#709c4b" d="M-300-208H310V-61L217-12 152-54 75-38-11-78-121-29-196-5-300-20Z"/>
+<path d="M-319 223.75L46 13" stroke="#749747" stroke-width="75" fill="none"/><use xlink:href="#walk" stroke="#e5c586"/><path fill="#f1d699" d="M-271 213L74 14 36-15-280 168Z"/>
+<use xlink:href="#copse" transform="translate(-180 -115) scale(-1.3 1.16)"/><use xlink:href="#oak" x="-47" y="-120"/><use xlink:href="#copse" transform="translate(58 -112) scale(1.2 1.14)"/>
+<use xlink:href="#copse" transform="translate(238 -92) scale(1.2 1.18)"/>
+<use xlink:href="#oak" transform="translate(-257 -34) scale(.96 1.1)"/><use xlink:href="#oak" transform="translate(-163 -12) scale(1.15 1.12)"/>
+<use xlink:href="#oak" transform="translate(-87 -61) scale(-.81 .78)"/>
+<use xlink:href="#hedge" x="-206" y="-17"/><use xlink:href="#hedge" x="-119" y="-16"/><use xlink:href="#rocks" x="-89" y="-30"/>
+<use xlink:href="#oak" transform="translate(256 -25) scale(.94 1.01)"/><use xlink:href="#hedge" x="221" y="-34"/>
+<use xlink:href="#hayloft" transform="translate(46 13)"/>
+<use xlink:href="#hedge" x="-29" y="-19"/><use xlink:href="#rocks" x="-54" y="-6"/>
+<use xlink:href="#farm-decor"/>
+<use xlink:href="#hedge" x="-175" y="53"/><use xlink:href="#rocks" x="-140" y="67"/><use xlink:href="#hedge" x="13" y="146"/>
+<use xlink:href="#oak" transform="translate(277 132) scale(-1.03 .97)"/><use xlink:href="#hedge" x="225" y="126"/>
+<use xlink:href="#rocks" x="174" y="129"/>
+<use xlink:href="#oak" transform="translate(-280 143) scale(.96 .82)"/>
+<use xlink:href="#crown" transform="translate(229 209) scale(1.53 1.27)"/><use xlink:href="#crown" transform="translate(-8 218) scale(1.21 1.02)"/>
+</g>
+<g id="farm-extra">
+<use xlink:href="#bloom" x="-178" y="49"/><use xlink:href="#bloom" x="9" y="146"/><use xlink:href="#bloom" x="-31" y="-17"/>
+<use xlink:href="#grass" x="-128" y="68"/><use xlink:href="#grass" x="-94" y="19"/><use xlink:href="#grass" x="92" y="76"/><use xlink:href="#sprigs" x="58" y="107"/><use xlink:href="#sprigs" x="116" y="148"/><use xlink:href="#grass" x="184" y="78"/><use xlink:href="#grass" x="-201" y="95"/>
+<path fill="#d4ad70" d="M-46 63L-31 54-26 57-40 66ZM-30 67L-23 63-19 66-26 70ZM-146 121L-129 111-123 114-140 125ZM-121 113L-116 110-110 113-115 116ZM24 43L35 36.65 45 42.42 34 48.77Z"/>
+</g>
+<g id="farm-b-extra"><use xlink:href="#bloom" x="-178" y="49"/><use xlink:href="#bloom" x="-38" y="-10"/><use xlink:href="#grass" x="-100" y="20"/><use xlink:href="#grass" x="92" y="76"/><use xlink:href="#sprigs" x="58" y="107"/><path fill="#ac986d" d="M-46 63L-31 54-26 57-40 66ZM-30 67L-23 63-19 66-26 70ZM-146 121L-129 111-123 114-140 125ZM-121 113L-116 110-110 113-115 116Z"/></g>
+<g id="window"><path fill="#f4cd92" d="M-9-10H9V10H-9Z"/><path fill="#372d2a" d="M-6-7H6V7H-6Z"/><path d="M0-8V7M-7 0H7" stroke="#f4cd92" stroke-width="2"/></g>
+<g id="hayloft">
+<g transform="matrix(1 -.57735 0 1 60 34.641)">
+<path fill="#923833" d="M-1 0V-62H76V0Z"/><path fill="#713331" d="M0-60H76V-47H0Z"/><path fill="#877052" d="M0-9H76V0H0Z"/>
+<path d="M4-54V-8M39-54V-8M72-54V-8" stroke="#ba5436" stroke-width="5"/>
+<use xlink:href="#window" x="21" y="-30"/><use xlink:href="#window" x="56" y="-30"/>
+</g>
+<g transform="matrix(1 .57735 0 1 0 0)">
+<path fill="#ce5036" d="M-60 0V-58L-38-92 0-114 38-92 60-58V0Z"/>
+<path fill="#f6ce93" d="M-60 0V-62H-54V0ZM54 0V-62H60V0Z"/>
+<path fill="#ab8862" d="M-60-9H60V0H-60Z"/><path fill="#f7d7a1" d="M-60-9H60V-6H-60Z"/>
+<path fill="#ffefc6" d="M-32 1V-58H32V1Z"/><path fill="#482d29" d="M-27 1V-51H27V1Z"/>
+<path fill="#923c29" d="M-25-44H-3V-4H-25ZM3-44H25V-4H3Z"/>
+<path d="M-25-44L-3-4M-25-4L-3-44M3-4L25-44M3-44L25-4M-27-45H27M-27-3H27M0-45V0" stroke="#fff0c8" stroke-width="4.2" fill="none"/>
+<path d="M-35-58H35V-54H-35Z" fill="#713331"/>
+<path d="M-13-91H13V-67H-13Z" fill="#fff0c8"/><path d="M-9-88H9V-71H-9Z" fill="#4b3028"/>
+<path d="M-9-84H9M-9-79H9M-9-74H9" stroke="#a35c36" stroke-width="2"/>
+</g>
+<path fill="#233f47" d="M-65-93L-38-115 0-118 80-164 118-117 145-64 65-17 38-69 0-109-38-107Z"/>
+<path fill="#526a73" d="M0-118L80-164 118-117 38-70Z"/><path fill="#314e56" d="M38-70L118-117 145-64 65-17Z"/>
+<path fill="none" d="M0-117L80-163" stroke="#89a09a" stroke-width="4"/>
+<path fill="none" d="M38-70L118-117" stroke="#748783" stroke-width="3"/>
+<path fill="none" d="M-64-91L-38-111 0-114 38-67 65-14" stroke="#633527" stroke-width="11" stroke-linejoin="round"/>
+<path fill="none" d="M-64-94L-38-114 0-117 38-70 65-17" stroke="#fff0c8" stroke-width="7.5" stroke-linejoin="round"/>
+</g>
+<g id="farm-b">
+<rect x="-293" y="-204" width="590" height="408" fill="#91a766"/><use xlink:href="#swath" fill="#7d935b"/>
+<path fill="#527451" d="M-300-208H310V-74L222-18 179-58 71-29-28-55-117-12-207 10-299-21Z"/>
+<use xlink:href="#walk" stroke="#c2b180"/><path fill="#cdbc94" d="M-271 213L74 14 36-15-280 168Z"/>
+<use xlink:href="#firs" x="-251" y="-97"/><use xlink:href="#firs" x="-158" y="-118"/><use xlink:href="#firs" x="-66" y="-116"/><use xlink:href="#firs" x="57" y="-117"/><use xlink:href="#firs" x="162" y="-110"/><use xlink:href="#firs" x="259" y="-97"/>
+<use xlink:href="#firs" transform="translate(-229 -38) scale(1.05 1.25)"/><use xlink:href="#firs" transform="translate(-142 -31) scale(-1.2 1.2)"/><use xlink:href="#firs" x="-57" y="-49"/>
+<use xlink:href="#firs" transform="translate(218 -39) scale(1.13 1.23)"/>
+<use xlink:href="#fir" transform="translate(-164 -4) scale(.83 .86)"/><use xlink:href="#fir" transform="translate(-77 -4) scale(.65 .72)"/>
+<use xlink:href="#scrub" x="-122" y="1"/><use xlink:href="#scrub" x="-202" y="-9"/>
+<use xlink:href="#granary" transform="translate(46 13)"/>
+<use xlink:href="#scrub" x="-38" y="-11"/><use xlink:href="#rocks" x="-65" y="-1"/>
+<use xlink:href="#farm-decor"/>
+<use xlink:href="#scrub" x="-184" y="46"/><use xlink:href="#rocks" x="-139" y="68"/><use xlink:href="#scrub" x="14" y="147"/>
+<use xlink:href="#firs" transform="translate(-265 106) scale(-1 1)"/>
+<use xlink:href="#firs" transform="translate(256 110) scale(.97 1.14)"/><use xlink:href="#fir" x="191" y="135"/><use xlink:href="#scrub" x="223" y="132"/>
+<use xlink:href="#firs" x="139" y="232"/><use xlink:href="#firs" x="250" y="193"/><use xlink:href="#fir" x="8" y="275"/>
+</g>
+<g id="granary">
+<g transform="matrix(1 -.57735 0 1 60 34.641)">
+<path d="M0 0V-59H76V0Z" fill="#93673c"/><path d="M0-17H76V0H0Z" fill="#55615e"/>
+<path d="M3-54V-15L38-51V-15L73-51V-15M0-52H76M0-16H76" stroke="#553f32" stroke-width="6" fill="none"/>
+</g>
+<g transform="matrix(1 .57735 0 1 0 0)">
+<path fill="#c68e48" d="M-60 0V-52L0-116 60-52V0Z"/>
+<path fill="#888b79" d="M-60-17H60V0H-60Z"/>
+<path d="M-57-52V-16H57V-52M-57-19L-29-54M57-19L29-54M-60-56H60M-46-58L0-72 46-58" stroke="#68442b" stroke-width="5.5" fill="none"/>
+<path d="M-27 0V-46L0-55 27-46V0Z" fill="#4a382d"/><path d="M-21 0V-41L0-49 21-41V0Z" fill="#955631"/>
+<path d="M-20-26L0-4 20-26M-20-34H20M0-44V0" fill="none" stroke="#e7ad61" stroke-width="4"/>
+<path d="M-9-96H9V-79H-9Z" fill="#4a382d"/><path d="M-9-89H9M0-96V-79" stroke="#d29e51" stroke-width="3"/>
+</g>
+<path d="M0-121L79-166 150-52 71-6Z" fill="#536863"/>
+<path d="M0-121L79-166 150-52M71-6L150-52" stroke="#849089" stroke-width="4" fill="none"/>
+<path d="M-69-85L0-113 70 0" fill="none" stroke="#49392d" stroke-width="11" stroke-linejoin="round"/>
+<path d="M-69-91L0-119 70-6" fill="none" stroke="#d3c59b" stroke-width="6.5" stroke-linejoin="round"/>
+</g>
+</defs>
+<rect width="1720" height="2200" fill="#faf6ea"/>
+<circle cx="84" cy="74" r="36" fill="#284637"/><g transform="translate(84 82)"><use xlink:href="#ear" transform="rotate(-34 0 8) scale(.87)"/><use xlink:href="#ear" transform="rotate(34 0 8) scale(.87)"/><use xlink:href="#ear" transform="translate(0 -6)"/><path d="M-6 7H6M-5 10H5" stroke="#eabb63" stroke-width="2"/></g>
+<text x="142" y="50" font-size="17" letter-spacing="3" font-weight="bold" fill="#976434">GROW A FARM     /     COUNTRYSIDE STUDIES</text>
+<text x="140" y="106" font-family="Georgia, serif" font-size="54" font-weight="bold" letter-spacing="-1.5">A spring and a hayloft</text>
+<g text-anchor="end"><text x="1672" y="53" font-weight="bold" font-size="18" letter-spacing="1.8">COA-27     /     M0.5     /     ART    01</text><text x="1672" y="87" font-size="22">800 × 600     ·     Isometric     /     64 diagonal</text><text x="1672" y="114" font-size="18" fill="#53685b">Flat colour studies    ·    No cast shadows or effects</text></g>
+<path d="M48 135H1672M48 2147H1672" stroke="#b8bba7" stroke-width="2"/>
+<circle cx="70" cy="180" r="22" fill="#296346"/><text x="70" y="188" font-size="23" text-anchor="middle" fill="#fff6db" font-weight="bold">A</text>
+<text x="107" y="191" font-size="35" font-family="Georgia, serif" font-weight="bold">Clover &amp; Clay</text>
+<text x="401" y="186" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#296346">SELECTED</text>
+<rect x="542" y="165" width="31" height="31" rx="4" fill="#fff0c8" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="576" y="165" width="31" height="31" rx="4" fill="#e2cca5" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="610" y="165" width="31" height="31" rx="4" fill="#8e5733" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="644" y="165" width="31" height="31" rx="4" fill="#ce5036" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="678" y="165" width="31" height="31" rx="4" fill="#314e56" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="712" y="165" width="31" height="31" rx="4" fill="#21a6b4" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="746" y="165" width="31" height="31" rx="4" fill="#9cc968" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="780" y="165" width="31" height="31" rx="4" fill="#558f48" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="814" y="165" width="31" height="31" rx="4" fill="#346a48" stroke="#d4cdbb" stroke-width=".7"/>
+<circle cx="894" cy="180" r="22" fill="#925135"/><text x="894" y="188" font-size="23" text-anchor="middle" fill="#fff6db" font-weight="bold">B</text>
+<text x="931" y="191" font-size="35" font-family="Georgia, serif" font-weight="bold">Slate &amp; Fir</text>
+<text x="1225" y="186" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#925135">REJECTED</text>
+<rect x="1366" y="165" width="31" height="31" rx="4" fill="#e2dac1" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1400" y="165" width="31" height="31" rx="4" fill="#a6b2a9" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1434" y="165" width="31" height="31" rx="4" fill="#68442b" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1468" y="165" width="31" height="31" rx="4" fill="#c68e48" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1502" y="165" width="31" height="31" rx="4" fill="#536863" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1536" y="165" width="31" height="31" rx="4" fill="#418690" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1570" y="165" width="31" height="31" rx="4" fill="#91a766" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1604" y="165" width="31" height="31" rx="4" fill="#5c805e" stroke="#d4cdbb" stroke-width=".7"/>
+<rect x="1638" y="165" width="31" height="31" rx="4" fill="#243f3e" stroke="#d4cdbb" stroke-width=".7"/>
+<svg x="48" y="224" width="800" height="600" viewBox="0 0 800 600" overflow="hidden" id="park-a-large"><g transform="translate(400 300) scale(1.562500000000)"><use xlink:href="#park-a"/><use xlink:href="#park-a-extra"/><use xlink:href="#park-common"/><use xlink:href="#lily-bowl"/><use xlink:href="#ripples"/></g></svg>
+<svg x="48" y="1558" width="480" height="270" viewBox="0 0 480 270" overflow="hidden" id="park-a-small"><g transform="translate(240 135) scale(0.860510613313)"><use xlink:href="#park-a"/><use xlink:href="#park-common"/><use xlink:href="#lily-bowl"/></g></svg>
+<svg x="48" y="844" width="800" height="600" viewBox="0 0 800 600" overflow="hidden" id="farm-a-large"><g transform="translate(400 300) scale(1.562500000000)"><use xlink:href="#farm-a"/><use xlink:href="#farm-extra"/></g></svg>
+<svg x="48" y="1848" width="480" height="270" viewBox="0 0 480 270" overflow="hidden" id="farm-a-small"><g transform="translate(240 135) scale(0.860510613313)"><use xlink:href="#farm-a"/></g></svg>
+<svg x="872" y="224" width="800" height="600" viewBox="0 0 800 600" overflow="hidden" id="park-b-large"><g transform="translate(400 300) scale(1.562500000000)"><use xlink:href="#park-b"/><use xlink:href="#park-b-extra"/><use xlink:href="#park-common"/><use xlink:href="#spire"/></g></svg>
+<svg x="872" y="1558" width="480" height="270" viewBox="0 0 480 270" overflow="hidden" id="park-b-small"><g transform="translate(240 135) scale(0.860510613313)"><use xlink:href="#park-b"/><use xlink:href="#park-common"/><use xlink:href="#spire"/></g></svg>
+<svg x="872" y="844" width="800" height="600" viewBox="0 0 800 600" overflow="hidden" id="farm-b-large"><g transform="translate(400 300) scale(1.562500000000)"><use xlink:href="#farm-b"/><use xlink:href="#farm-b-extra"/></g></svg>
+<svg x="872" y="1848" width="480" height="270" viewBox="0 0 480 270" overflow="hidden" id="farm-b-small"><g transform="translate(240 135) scale(0.860510613313)"><use xlink:href="#farm-b"/></g></svg>
+<text x="48" y="1515" font-size="37" font-family="Georgia, serif" font-weight="bold">Small-screen check</text>
+<text x="1672" y="1512" font-size="21" text-anchor="end">480 × 270     /     Low-detail proxy     ·     Same zoom, wider frame   /   Paver seams, flowers and glints removed</text>
+<path d="M554 1559h294" stroke="#b8bba7" stroke-width="2"/>
+<text x="554" y="1592" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#296346">01    /    PLAZA</text>
+<text x="553" y="1637" font-size="29" font-family="Georgia, serif" font-weight="bold">Two clear rims</text>
+<text x="554" y="1676" font-size="21" >A pale rim frames blue</text>
+<text x="554" y="1704" font-size="21" >water. Two broad spills link</text>
+<text x="554" y="1732" font-size="21" >the bowls without spray.</text>
+<text x="554" y="1760" font-size="21" >Keep the paving quiet.</text>
+<text x="554" y="1810" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#296346">KEEP   /   STEP + SPILL</text>
+<path d="M554 1849h294" stroke="#b8bba7" stroke-width="2"/>
+<text x="554" y="1882" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#296346">02    /    FARM</text>
+<text x="553" y="1927" font-size="29" font-family="Georgia, serif" font-weight="bold">A door to aim for</text>
+<text x="554" y="1966" font-size="21" >The roof bends above</text>
+<text x="554" y="1994" font-size="21" >two pale door braces.</text>
+<text x="554" y="2022" font-size="21" >Let the lane show through</text>
+<text x="554" y="2050" font-size="21" >the gap in the fence.</text>
+<text x="554" y="2100" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#296346">KEEP   /   A CLEAR GATE</text>
+<path d="M1378 1559h294" stroke="#b8bba7" stroke-width="2"/>
+<text x="1378" y="1592" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#925135">01    /    PLAZA</text>
+<text x="1377" y="1637" font-size="29" font-family="Georgia, serif" font-weight="bold">A taller marker</text>
+<text x="1378" y="1676" font-size="21" >The peak reads from afar,</text>
+<text x="1378" y="1704" font-size="21" >but looks like a roof first.</text>
+<text x="1378" y="1732" font-size="21" >Thin streams carry too</text>
+<text x="1378" y="1760" font-size="21" >much of the water cue.</text>
+<text x="1378" y="1810" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#925135">CUT   /   NARROW JETS</text>
+<path d="M1378 1849h294" stroke="#b8bba7" stroke-width="2"/>
+<text x="1378" y="1882" font-size="16" font-weight="bold" letter-spacing="1.6" fill="#925135">02    /    FARM</text>
+<text x="1377" y="1927" font-size="29" font-family="Georgia, serif" font-weight="bold">Too many peaks</text>
+<text x="1378" y="1966" font-size="21" >Close firs make a strong</text>
+<text x="1378" y="1994" font-size="21" >boundary. They repeat the</text>
+<text x="1378" y="2022" font-size="21" >gable, while timber doors</text>
+<text x="1378" y="2050" font-size="21" >blend into the wall.</text>
+<text x="1378" y="2100" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#925135">CUT   /   EVEN DENSITY</text>
+<text x="48" y="2181" font-size="16" font-weight="bold" letter-spacing="1.6">DESIGN ONLY    /    ORIGINAL DRAWINGS</text>
+<text x="1672" y="2181" font-size="19" text-anchor="end">Separate locations, not a site plan. Camera framing is calculated, not captured in Roblox.</text>
+
+</svg>

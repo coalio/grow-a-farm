@@ -1,0 +1,33 @@
+$ sh tools/build/six-farm-graybox/build.sh
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+exit=0
+
+$ lune run tests/six-farm-graybox/check.luau
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+Sign clearance: 1 Birch gate label obscured by fence-right-1
+PASS mutated place rejected gate label behind fence
+Sign clearance: EastFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork obstructs 18-stud sight triangle at 5 Stone
+PASS mutated place rejected fork sign in crossing sightline
+Sign clearance: 1 Birch chevron overlaps P-Hold
+PASS mutated place rejected direction chevron over hold
+Sign clearance: 6 Willow delivery spur obscures D CLOSED
+PASS mutated place rejected delivery spur over exclusion label
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5880
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 6056
+Workspace 1
+Review SHA-256 cd1685db2691d045065b583174a2ca88b7cd47a86b8ff63d0165bb7cb0c9c130
+exit=0

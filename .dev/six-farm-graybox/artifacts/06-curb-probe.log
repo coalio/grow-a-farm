@@ -1,0 +1,13 @@
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+./tests/six-farm-graybox/physical:80: 0.5-stud outside curb floor at 100.7500,-287.0000 expected 0.1000 got -0.2497
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/physical', Line 80
+    Script './tests/six-farm-graybox/check', Line 89
+    Script './tests/six-farm-graybox/check', Line 143
+[Stack End]
+
+exit=1

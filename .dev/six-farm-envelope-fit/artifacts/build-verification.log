@@ -1,0 +1,49 @@
+Survey terrain: 3682 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+Sign clearance: 1 Birch gate label obscured by fence-right-1
+PASS mutated place rejected gate label behind fence
+Sign clearance: EastFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork obstructs 18-stud sight triangle at 5 Stone
+PASS mutated place rejected fork sign in crossing sightline
+Sign clearance: 1 Birch chevron overlaps P-Hold
+PASS mutated place rejected direction chevron over hold
+Sign clearance: 6 Willow delivery spur obscures D CLOSED
+PASS mutated place rejected delivery spur over exclusion label
+Sign clearance: 1 Birch chevron overlaps P-MergeYield-2
+PASS mutated place rejected exit chevron across yield triangle
+PASS mutated place rejected collider at nominal bay edge
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5814
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 5811
+Workspace 1
+Review SHA-256 2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43
+PASS serialized bay surfaces and travel widths
+PASS serialized sign and marking clearances
+✔ no dependency violations found (46 modules, 97 dependencies cruised)
+		Passed: 11
+		Failed: 0
+		Skipped: 0
+PASS fresh apply report and exact place provenance
+PASS production entry points, Flamework and test isolation
+PASS reopened dist/raw/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS reopened dist/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS production apply report, manifest and catalog identities
+PASS COA-41 excluded from dist/raw/grow-a-farm.rbxl (108028 bytes SHA-256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258)
+PASS COA-41 excluded from dist/grow-a-farm.rbxl (108028 bytes SHA-256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258)
+be9952a5abc4e008bd4fec3be1baf603504d47e59b0df30b9f9acbe98e157793  world/six-farm-graybox/placement.json
+2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43  dist/six-farm-graybox.rbxl
+d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f  dist/place-audit.json
+96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258  dist/raw/grow-a-farm.rbxl
+96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258  dist/grow-a-farm.rbxl

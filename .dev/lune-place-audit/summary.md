@@ -1,8 +1,30 @@
-# COA-4 · Lune place audit
+# COA-4 · Validate raw places and emit a separate Lune output
 
-> **Checkpoint:** Accepted offline. The raw wheat place has no opted-in substitutions. Validate the final and report together; a retained file is not a successful new run.
+**Done** · [Task index](../README.md)
 
-## Historical implementation record
+Parent: [COA-2](../offline-place-pipeline/summary.md)
+
+On `develop`: [PR #8](https://github.com/coalio/grow-a-farm/pull/8) · [8af7404a](https://github.com/coalio/grow-a-farm/commit/8af7404a2739b817776f0590926dfa6aef82f069).
+
+## Objective and scope
+
+Audit eligibility and write a second, validated place without mutating raw input.
+
+## Decisions and verified results
+
+Audit, no-op, failed rerun and alias protections passed in the isolated replay. Wheat SHA-256 remained `96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258`.
+
+## Files and evidence
+
+[Evidence inventory](artifacts/README.md)
+
+## Limits and next action
+
+Keep raw and final separate. Do not infer a runtime saving from this no-op.
+
+---
+
+## Historical implementation notes
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 

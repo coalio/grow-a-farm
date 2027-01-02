@@ -1,0 +1,16 @@
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+./tests/six-farm-graybox/check:106: collider in F approach negative control did not reject as expected: nil
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/check', Line 106
+    Script './tests/six-farm-graybox/check', Line 124
+    Script './tests/six-farm-graybox/check', Line 146
+[Stack End]
+
+exit=1

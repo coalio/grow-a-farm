@@ -1,0 +1,10 @@
+./tests/six-farm-graybox/circulation:111: missing N/S link and loop controls
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/circulation', Line 111
+    Script './tests/six-farm-graybox/circulation', Line 169
+    Script './tests/six-farm-graybox/check', Line 84
+    Script './tests/six-farm-graybox/check', Line 104
+[Stack End]
+
+exit=1

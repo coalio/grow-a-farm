@@ -1,0 +1,44 @@
+$ sh tools/build/six-farm-graybox/build.sh
+Survey terrain: 3682 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+exit=0
+
+$ lune run tests/six-farm-graybox/check.luau dist/six-farm-graybox.rbxl bay-surfaces
+PASS serialized bay surfaces and travel widths
+exit=0
+
+$ lune run tests/six-farm-graybox/check.luau dist/six-farm-graybox.rbxl sign-clearances
+PASS serialized sign and marking clearances
+exit=0
+
+$ lune run tests/six-farm-graybox/check.luau
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+Sign clearance: 1 Birch gate label obscured by fence-right-1
+PASS mutated place rejected gate label behind fence
+Sign clearance: EastFork must sit alongside the straight walking arm outside its seven-stud width
+Sign clearance: EastFork obstructs 18-stud sight triangle at 5 Stone
+PASS mutated place rejected fork sign in crossing sightline
+Sign clearance: 1 Birch chevron overlaps P-Hold
+PASS mutated place rejected direction chevron over hold
+Sign clearance: 6 Willow delivery spur obscures D CLOSED
+PASS mutated place rejected delivery spur over exclusion label
+Sign clearance: 1 Birch chevron overlaps P-MergeYield-2
+PASS mutated place rejected exit chevron across yield triangle
+PASS mutated place rejected collider at nominal bay edge
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5814
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 5811
+Workspace 1
+Review SHA-256 2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43
+exit=0

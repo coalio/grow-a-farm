@@ -1,0 +1,20 @@
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5828
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 6056
+Workspace 1
+Review SHA-256 61a9532f3bc766037fb55771de5fc7cce3a0ed432921ddd47230028982997e3b
+exit=0

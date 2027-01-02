@@ -1,0 +1,8 @@
+./tests/six-farm-graybox/check:43: expected exactly one safe review start
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/check', Line 43
+    Script './tests/six-farm-graybox/check', Line 84
+[Stack End]
+
+exit=1

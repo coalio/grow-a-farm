@@ -1,0 +1,819 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3660" height="2520" viewBox="0 0 3660 2520" role="img" aria-labelledby="title desc">
+<title id="title">Through the farm gate · COA-38</title>
+<desc id="desc">Two entrance-up farm zoning plans, west and east banks. In each, the gate is at the bottom, the mill and wheat on the left, the stand, bakery and livestock on the right. The middle diagram identifies the six gates. The bottom strip compares the fixed camera, current east-facing field and proposed rotated field pocket. No scale implied.</desc>
+<defs>
+<clipPath id="frame"><rect width="1480" height="1710" rx="30"/></clipPath>
+<pattern id="hatch" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 17L17 0M16 18L18 16" stroke="#8e6733" opacity=".26" stroke-width="3"/></pattern>
+<pattern id="grain" width="13" height="20" patternUnits="userSpaceOnUse"><rect width="13" height="20" fill="#f5c756"/><path d="M2 0V20" stroke="#cb902a" stroke-width="5"/></pattern>
+<g id="leaf"><circle r="24" cy="6" fill="#254f3b"/><circle cx="-9" r="17" fill="#699857"/><circle cx="10" r="16" fill="#5b884c"/><circle cy="-12" r="16" fill="#79a85c"/><path d="M-11 -15Q-3 -26 7 -20" stroke="#acc575" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="fir"><path d="M0 -29L20 2H12L25 24H-25L-12 2H-20Z" fill="#143e36"/><path d="M0 -29L-15 -1H-6L-18 18H0Z" fill="#44745a"/></g>
+<g id="bush"><circle r="20" cy="4" fill="#446f40"/><circle r="18" fill="#8ab153"/><path d="M-11 -6Q-6 -15 5 -12" stroke="#c5db7c" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+<g id="berry"><circle r="17" fill="#628d46"/><circle r="6" cx="-7" cy="-5" fill="#ffac41"/><circle r="6" cx="8" cy="-3" fill="#fff3b5"/><circle r="6" cy="8" fill="#e96943"/></g>
+<g id="stone"><path d="M-19 3L-8 -14L12 -12L22 3L7 13H-13Z" fill="#748770"/><path d="M-17 0L-8 -14L12 -12L6 1L-7 6Z" fill="#c5cbae"/></g>
+<pattern id="forest" width="255" height="202" patternUnits="userSpaceOnUse"><rect width="255" height="202" fill="#27543f"/>
+
+<use xlink:href="#fir" transform="translate(28 19) rotate(0) scale(0.67)"/>
+<use xlink:href="#leaf" transform="translate(82 19) rotate(0) scale(0.76)"/>
+<use xlink:href="#leaf" transform="translate(127 23) rotate(0) scale(0.68)"/>
+<use xlink:href="#leaf" transform="translate(181 33) rotate(0) scale(0.75)"/>
+<use xlink:href="#fir" transform="translate(228 24) rotate(0) scale(0.74)"/>
+<use xlink:href="#leaf" transform="translate(17 83) rotate(0) scale(1.04)"/>
+<use xlink:href="#leaf" transform="translate(68 81) rotate(0) scale(0.7)"/>
+<use xlink:href="#leaf" transform="translate(123 77) rotate(0) scale(0.89)"/>
+<use xlink:href="#fir" transform="translate(177 71) rotate(0) scale(0.82)"/>
+<use xlink:href="#leaf" transform="translate(222 72) rotate(0) scale(0.78)"/>
+<use xlink:href="#fir" transform="translate(28 134) rotate(0) scale(1.04)"/>
+<use xlink:href="#fir" transform="translate(80 135) rotate(0) scale(0.78)"/>
+<use xlink:href="#leaf" transform="translate(120 133) rotate(0) scale(0.9)"/>
+<use xlink:href="#leaf" transform="translate(179 129) rotate(0) scale(1.03)"/>
+<use xlink:href="#fir" transform="translate(220 122) rotate(0) scale(0.98)"/>
+<use xlink:href="#fir" transform="translate(32 177) rotate(0) scale(0.96)"/>
+<use xlink:href="#fir" transform="translate(79 174) rotate(0) scale(0.82)"/>
+<use xlink:href="#leaf" transform="translate(121 182) rotate(0) scale(0.82)"/>
+<use xlink:href="#fir" transform="translate(184 178) rotate(0) scale(0.85)"/>
+<use xlink:href="#fir" transform="translate(220 180) rotate(0) scale(0.68)"/>
+</pattern>
+<g id="arrow"><path d="M-8 -9L3 0L-8 9" stroke="#fff9e8" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="merge"><path d="M-13 0L8 -11V11Z" fill="#fff9e8" stroke="#fff9e8" stroke-width="3" stroke-linejoin="round"/><path d="M-7 0L5 -6V6Z" fill="#83341e"/></g>
+<g id="give"><path d="M0 -22L22 0L0 22L-22 0Z" fill="#ffcf62" stroke="#753a19" stroke-width="4"/><path d="M0 -12V12" stroke="#006a79" stroke-width="7"/></g>
+<g id="crossing"><rect x="-30" y="-26" width="60" height="52" rx="4" fill="#763a25"/><path d="M-23 -21H23M-23 -11H23M-23 0H23M-23 11H23M-23 21H23" stroke="#fff9e8" stroke-width="6"/><path d="M-42 -16V16" stroke="#fff9e8" stroke-width="5"/></g>
+<g id="sail"><path d="M-20 23L-12 -11L0 -20L12 -11L20 23Z" fill="#f9efc5" stroke="#714931" stroke-width="3"/><path d="M-20 -9L0 -24L20 -9" fill="#a04e29" stroke="#714931" stroke-width="3"/><path d="M-27 -27L27 27M27 -27L-27 27" stroke="#714931" stroke-width="7"/><circle r="6" fill="#ffe7a1" stroke="#714931" stroke-width="3"/></g>
+<g id="oven"><path d="M-24 22V-1A24 24 0 0 1 24 -1V22Z" fill="#c5753f" stroke="#763d24" stroke-width="4"/><path d="M-12 20V5A12 12 0 0 1 12 5V20Z" fill="#593723"/><path d="M-5 18L2 4L7 18Z" fill="#ffd761"/></g>
+<g id="coop"><path d="M-26 20V-6L0 -24L26 -6V20Z" fill="#f6db96" stroke="#75451f" stroke-width="4"/><path d="M-35 -1L0 -27L35 -1" stroke="#ae5031" stroke-width="7" fill="none"/><rect x="-9" width="18" height="21" fill="#74411d"/></g>
+<g id="wheat"><path d="M0 29V-21M0 18L-14 6M0 4L-14 -8M0 -10L-10 -22M0 18L14 6M0 4L14 -8M0 -10L10 -22" fill="none" stroke="#a25e18" stroke-width="7" stroke-linecap="round"/></g>
+<g id="inward"><path d="M-14 1L0 -14L14 1M0 -14V18" fill="none" stroke="#fff9e8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</defs>
+<rect x="0" y="0" width="3660" height="2520" rx="0" fill="#fcf7e9" stroke="none" stroke-width="0" />
+<rect x="0" y="0" width="3660" height="17" rx="0" fill="#163f39" stroke="none" stroke-width="0" />
+<rect x="58" y="48" width="10" height="98" rx="0" fill="#c07234" stroke="none" stroke-width="0" />
+<text x="94" y="69" fill="#45775a" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">GROW A FARM     /     WORLD DESIGN                                      M0.5</text>
+<text x="91" y="151" fill="#163f39" font-size="79" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="start">Through the farm gate</text>
+<text x="1152" y="135" fill="#163f39" font-size="40" font-weight="400" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="start">The farm turns with the entrance. The camera does not.</text>
+<text x="3602" y="83" fill="#163f39" font-size="30" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="end">COA-38    /    ZONING</text>
+<text x="3602" y="133" fill="#45775a" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="1" text-anchor="end">FULL BUILD-OUT     ·     NOT TO SCALE</text>
+<path d="M58 175H3602" stroke="#9eb192" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="58" y="196" width="68" height="65" rx="32" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="92" y="239" fill="#fff9e8" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">W</text>
+<text x="149" y="243" fill="#163f39" font-size="46" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="start">West bank</text>
+<text x="1534" y="238" fill="#163f39" font-size="29" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="end">1   Birch       2   Bramble       3   Pine</text>
+<text x="58" y="287" fill="#45775a" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">FROM THE PLAZA    /    FACE WEST</text>
+<text x="1536" y="287" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="end">IN   −X      ·      RIGHT   −Z      ·      FRONT   +X      ·      LEFT   +Z</text>
+<g id="bank-W" transform="translate(58 308)" clip-path="url(#frame)">
+<rect x="0" y="0" width="1480" height="1710" rx="0" fill="url(#forest)" stroke="none" stroke-width="0" />
+<circle cx="740" cy="844" r="711" fill="#709456" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="844" r="680" fill="#a8c773" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="844" r="650" fill="#e0e8ac" stroke="#fff2bd" stroke-width="6"/>
+<use xlink:href="#bush" transform="translate(1424 844) rotate(0) scale(1.19)"/>
+<use xlink:href="#bush" transform="translate(1444 893) rotate(0) scale(1.36)"/>
+<use xlink:href="#bush" transform="translate(1417 939) rotate(0) scale(1.34)"/>
+<use xlink:href="#bush" transform="translate(1424 989) rotate(0) scale(1.1)"/>
+<use xlink:href="#berry" transform="translate(1395 1032) rotate(0) scale(1.22)"/>
+<use xlink:href="#leaf" transform="translate(1388 1080) rotate(0) scale(1.35)"/>
+<use xlink:href="#leaf" transform="translate(1384 1131) rotate(0) scale(1.28)"/>
+<use xlink:href="#bush" transform="translate(1340 1163) rotate(0) scale(1.27)"/>
+<use xlink:href="#bush" transform="translate(1312 1202) rotate(0) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(1292 1245) rotate(0) scale(0.89)"/>
+<use xlink:href="#bush" transform="translate(1262 1282) rotate(0) scale(1.02)"/>
+<use xlink:href="#leaf" transform="translate(1226 1313) rotate(0) scale(1.24)"/>
+<use xlink:href="#leaf" transform="translate(1198 1352) rotate(0) scale(0.9)"/>
+<use xlink:href="#bush" transform="translate(1160 1382) rotate(0) scale(0.94)"/>
+<use xlink:href="#bush" transform="translate(1117 1403) rotate(0) scale(0.98)"/>
+<use xlink:href="#berry" transform="translate(1088 1447) rotate(0) scale(1.01)"/>
+<use xlink:href="#leaf" transform="translate(1042 1462) rotate(0) scale(1.11)"/>
+<use xlink:href="#leaf" transform="translate(488 1469) rotate(0) scale(0.95)"/>
+<use xlink:href="#leaf" transform="translate(445 1450) rotate(0) scale(0.99)"/>
+<use xlink:href="#fir" transform="translate(389 1453) rotate(0) scale(1.13)"/>
+<use xlink:href="#berry" transform="translate(350 1423) rotate(0) scale(1.3)"/>
+<use xlink:href="#leaf" transform="translate(326 1374) rotate(0) scale(1.16)"/>
+<use xlink:href="#leaf" transform="translate(272 1364) rotate(0) scale(1.37)"/>
+<use xlink:href="#berry" transform="translate(248 1319) rotate(0) scale(0.93)"/>
+<use xlink:href="#bush" transform="translate(214 1285) rotate(0) scale(1.04)"/>
+<use xlink:href="#berry" transform="translate(183 1249) rotate(0) scale(1.17)"/>
+<use xlink:href="#leaf" transform="translate(162 1205) rotate(0) scale(1.35)"/>
+<use xlink:href="#leaf" transform="translate(145 1160) rotate(0) scale(0.89)"/>
+<use xlink:href="#leaf" transform="translate(94 1132) rotate(0) scale(1.17)"/>
+<use xlink:href="#fir" transform="translate(97 1078) rotate(0) scale(0.99)"/>
+<use xlink:href="#bush" transform="translate(68 1037) rotate(0) scale(1.29)"/>
+<use xlink:href="#leaf" transform="translate(71 986) rotate(0) scale(1.23)"/>
+<use xlink:href="#fir" transform="translate(75 938) rotate(0) scale(0.98)"/>
+<use xlink:href="#fir" transform="translate(36 893) rotate(0) scale(1.37)"/>
+<use xlink:href="#leaf" transform="translate(54 844) rotate(0) scale(1.35)"/>
+<use xlink:href="#berry" transform="translate(52 796) rotate(0) scale(1.27)"/>
+<use xlink:href="#leaf" transform="translate(41 746) rotate(0) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(79 703) rotate(0) scale(1.26)"/>
+<use xlink:href="#fir" transform="translate(83 656) rotate(0) scale(1.22)"/>
+<use xlink:href="#fir" transform="translate(104 612) rotate(0) scale(1.36)"/>
+<use xlink:href="#fir" transform="translate(116 566) rotate(0) scale(1.26)"/>
+<use xlink:href="#berry" transform="translate(125 517) rotate(0) scale(1.07)"/>
+<use xlink:href="#berry" transform="translate(158 480) rotate(0) scale(0.92)"/>
+<use xlink:href="#leaf" transform="translate(179 436) rotate(0) scale(0.93)"/>
+<use xlink:href="#berry" transform="translate(216 404) rotate(0) scale(1.37)"/>
+<use xlink:href="#leaf" transform="translate(232 354) rotate(0) scale(1.22)"/>
+<use xlink:href="#leaf" transform="translate(270 322) rotate(0) scale(1.26)"/>
+<use xlink:href="#berry" transform="translate(307 289) rotate(0) scale(1.14)"/>
+<use xlink:href="#fir" transform="translate(364 287) rotate(0) scale(1.11)"/>
+<use xlink:href="#fir" transform="translate(400 255) rotate(0) scale(0.83)"/>
+<use xlink:href="#leaf" transform="translate(444 237) rotate(0) scale(1.33)"/>
+<use xlink:href="#bush" transform="translate(486 215) rotate(0) scale(0.88)"/>
+<use xlink:href="#berry" transform="translate(523 175) rotate(0) scale(1.16)"/>
+<use xlink:href="#bush" transform="translate(569 158) rotate(0) scale(1.03)"/>
+<use xlink:href="#berry" transform="translate(904 186) rotate(0) scale(1.08)"/>
+<use xlink:href="#bush" transform="translate(949 200) rotate(0) scale(1.18)"/>
+<use xlink:href="#bush" transform="translate(998 205) rotate(0) scale(1.05)"/>
+<use xlink:href="#bush" transform="translate(1043 223) rotate(0) scale(1.2)"/>
+<use xlink:href="#berry" transform="translate(1078 259) rotate(0) scale(1.21)"/>
+<use xlink:href="#leaf" transform="translate(1128 269) rotate(0) scale(1.28)"/>
+<use xlink:href="#leaf" transform="translate(1156 312) rotate(0) scale(1.24)"/>
+<use xlink:href="#bush" transform="translate(1213 319) rotate(0) scale(0.86)"/>
+<use xlink:href="#berry" transform="translate(1237 364) rotate(0) scale(1.14)"/>
+<use xlink:href="#fir" transform="translate(1274 396) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1308 431) rotate(0) scale(1.25)"/>
+<use xlink:href="#leaf" transform="translate(1318 483) rotate(0) scale(1.08)"/>
+<use xlink:href="#fir" transform="translate(1362 513) rotate(0) scale(1.31)"/>
+<use xlink:href="#leaf" transform="translate(1361 567) rotate(0) scale(1.19)"/>
+<use xlink:href="#fir" transform="translate(1382 610) rotate(0) scale(0.85)"/>
+<use xlink:href="#bush" transform="translate(1411 652) rotate(0) scale(1.13)"/>
+<use xlink:href="#bush" transform="translate(1421 699) rotate(0) scale(0.88)"/>
+<use xlink:href="#leaf" transform="translate(1412 750) rotate(0) scale(1.35)"/>
+<use xlink:href="#leaf" transform="translate(1433 796) rotate(0) scale(1.29)"/>
+<use xlink:href="#berry" transform="translate(418 500) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1065 504) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(165 548) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(1300 547) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(194 834) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1287 849) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(342 1243) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(391 1258) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(447 1314) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(1180 1247) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(1141 1290) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(625 1380) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1233 918) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(261 982) rotate(0) scale(0.87)"/>
+<rect x="0" y="0" width="1480" height="61" rx="0" fill="#789952" stroke="none" stroke-width="0" />
+<g id="W-outer">
+<path d="M0 24H1480" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 24H1480" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M1480 85H0" stroke="#fff9e8" stroke-width="44" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1480 85H0" stroke="#533759" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" id="W-truck"/>
+<path d="M1480 85H0" stroke="#e3bedd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="13 18"/>
+<rect x="530" y="115" width="420" height="80" rx="16" fill="#f5d699" stroke="#533759" stroke-width="4" />
+<path d="M1075 85L1029 131H451L405 85" stroke="#fff9e8" stroke-width="38" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1049 85H1100M385 85H432" stroke="#533759" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1075 85L1029 131H451L405 85" stroke="#533759" stroke-width="29" stroke-linejoin="round" stroke-linecap="round" fill="none" id="W-loading"/>
+<use xlink:href="#merge" transform="translate(428 108) rotate(-135) scale(1.1)"/>
+<use xlink:href="#arrow" transform="translate(119 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(388 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(595 131) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(886 131) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1146 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1387 85) rotate(180) scale(1)"/>
+<text x="740" y="176" fill="#533759" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">L    /    REAR DOCK</text>
+<rect x="33" y="128" width="318" height="52" rx="26" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="192" y="161" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">WALK BEYOND TRUCKS</text>
+<rect x="1126" y="128" width="310" height="52" rx="26" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="1281" y="161" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">NO PATH THROUGH L</text>
+<rect x="36" y="246" width="286" height="175" rx="22" fill="#10352f" stroke="#163f39" stroke-width="3" />
+<text x="179" y="285" fill="#cadf9d" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">LOCAL AXES</text>
+<path d="M110 390V315M110 390H191" stroke="#fff9e8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<use xlink:href="#inward" transform="translate(110 326) rotate(0) scale(0.7)"/>
+<use xlink:href="#inward" transform="translate(184 390) rotate(90) scale(0.7)"/>
+<text x="137" y="339" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">IN  −X</text>
+<text x="211" y="397" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">R  −Z</text>
+<rect x="1158" y="246" width="286" height="175" rx="22" fill="#10352f" stroke="#163f39" stroke-width="3" />
+<text x="1301" y="284" fill="#cadf9d" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">FIXED  +X</text>
+<text x="1301" y="334" fill="#fff9e8" font-size="34" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Front</text>
+<text x="1301" y="376" fill="#fff9e8" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">If left unturned</text>
+<rect x="440" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="W-Dairy"/>
+<rect x="440" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#bush" transform="translate(530 401) rotate(0) scale(0.96)"/>
+<text x="530" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Dairy</text>
+<rect x="650" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="W-Orchard"/>
+<rect x="650" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#leaf" transform="translate(740 401) rotate(0) scale(0.96)"/>
+<text x="740" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Orchard</text>
+<rect x="860" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="W-Workshop"/>
+<rect x="860" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#stone" transform="translate(950 401) rotate(0) scale(0.96)"/>
+<text x="950" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Workshop</text>
+<rect x="223" y="610" width="408" height="268" rx="18" fill="#f6df8d" stroke="none" stroke-width="0" id="W-Wheat"/>
+<rect x="223" y="610" width="408" height="268" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="850" y="610" width="407" height="268" rx="18" fill="#c4d795" stroke="none" stroke-width="0" id="W-Livestock"/>
+<rect x="850" y="610" width="407" height="268" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="238" y="1002" width="267" height="136" rx="18" fill="#f4dfac" stroke="none" stroke-width="0" id="W-Mill"/>
+<rect x="238" y="1002" width="267" height="136" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="975" y="1002" width="267" height="136" rx="18" fill="#f4dfac" stroke="none" stroke-width="0" id="W-Bakery"/>
+<rect x="975" y="1002" width="267" height="136" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#berry" transform="translate(278 647) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(308 669) rotate(0) scale(1)"/>
+<use xlink:href="#bush" transform="translate(269 821) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(316 812) rotate(0) scale(1)"/>
+<use xlink:href="#bush" transform="translate(1195 664) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(1164 674) rotate(0) scale(1)"/>
+<use xlink:href="#berry" transform="translate(899 828) rotate(0) scale(1)"/>
+<use xlink:href="#leaf" transform="translate(1200 811) rotate(0) scale(1)"/>
+<text x="438" y="670" fill="#163f39" font-size="43" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Wheat</text>
+<use xlink:href="#wheat" transform="translate(372 753) rotate(0) scale(1.16)"/>
+<rect x="440" y="715" width="175" height="151" rx="12" fill="url(#grain)" stroke="#163f39" stroke-width="5" id="W-Starter"/>
+<rect x="460" y="763" width="126" height="46" rx="23" fill="#fff0b2" stroke="none" stroke-width="0" />
+<text x="523" y="795" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Starter</text>
+<use xlink:href="#coop" transform="translate(1051 679) rotate(0) scale(1.2)"/>
+<text x="1051" y="763" fill="#163f39" font-size="40" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Livestock</text>
+<text x="1051" y="814" fill="#163f39" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">COOP + RANGE</text>
+<use xlink:href="#sail" transform="translate(288 1067) rotate(0) scale(1.08)"/>
+<text x="405" y="1065" fill="#163f39" font-size="34" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Mill</text>
+<text x="405" y="1101" fill="#163f39" font-size="22" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Processing</text>
+<use xlink:href="#oven" transform="translate(1197 1067) rotate(0) scale(1)"/>
+<text x="1070" y="1065" fill="#163f39" font-size="33" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Bakery</text>
+<text x="1070" y="1101" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Manufacturing</text>
+<rect x="595" y="1040" width="290" height="240" rx="14" fill="#a9442d" stroke="#723922" stroke-width="5" id="W-Barn"/>
+<rect x="609" y="1054" width="262" height="212" rx="6" fill="#be5134" stroke="#e18651" stroke-width="4" />
+<path d="M618 1062L652 1096H828L862 1062M618 1257L652 1223H828L862 1257" stroke="#f9c77d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="740" y="1160" fill="#fff9e8" font-size="48" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Barn</text>
+<text x="740" y="1200" fill="#fff9e8" font-size="20" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">HEADQUARTERS</text>
+<rect x="935" y="1250" width="185" height="80" rx="10" fill="#f6d99b" stroke="#7d4a27" stroke-width="4" id="W-Stand"/>
+<rect x="940" y="1264" width="175" height="13" rx="3" fill="#bd502f" stroke="none" stroke-width="0" />
+<rect x="952" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="977" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1002" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1027" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1052" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1077" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1102" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<text x="1027" y="1312" fill="#163f39" font-size="28" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Stand</text>
+<path d="M980 1353V1438M1098 1353V1438" stroke="#785333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="988" y="1343" width="100" height="115" rx="20" fill="#f5dbe1" stroke="none" stroke-width="0" />
+<g id="W-service">
+<path d="M740 195V277H478L368 387V503L318 553H249L165 637V1098L245 1178H595M740 277H1002L1112 387V503L1162 553H1231L1315 637V1098L1235 1178H885M530 277V350M740 277V350M950 277V350M165 734H223M1315 734H1257M165 915H534V866M165 1070H238M1315 1070H1242M1044 1178V1250" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M740 195V277H478L368 387V503L318 553H249L165 637V1098L245 1178H595M740 277H1002L1112 387V503L1162 553H1231L1315 637V1098L1235 1178H885M530 277V350M740 277V350M950 277V350M165 734H223M1315 734H1257M165 915H534V866M165 1070H238M1315 1070H1242M1044 1178V1250" stroke="#8b4319" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="11 12"/>
+</g>
+<g id="W-players">
+<path d="M740 1641V1280M740 1338H625L551 1264V1030L621 960H859L929 1030V1244L835 1338H740M740 960V495M530 495V545H950V495M615 786H850M676 786V851M365 1002V960H1115V1002M879 1294H935M740 1420H950V1500M950 1477H1040" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M740 1641V1280M740 1338H625L551 1264V1030L621 960H859L929 1030V1244L835 1338H740M740 960V495M530 495V545H950V495M615 786H850M676 786V851M365 1002V960H1115V1002M879 1294H935M740 1420H950V1500M950 1477H1040" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<circle cx="740" cy="195" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="530" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="740" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="950" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="223" cy="734" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1257" cy="734" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="534" cy="866" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="238" cy="1070" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1242" cy="1070" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="595" cy="1178" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="885" cy="1178" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1044" cy="1250" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="530" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="740" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="950" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="850" cy="786" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="365" cy="1002" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="1115" cy="1002" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="740" cy="1280" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="935" cy="1294" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<use xlink:href="#give" transform="translate(551 1178) rotate(0) scale(1)"/>
+<use xlink:href="#give" transform="translate(929 1178) rotate(0) scale(1)"/>
+<circle cx="615" cy="786" r="21" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<text x="615" y="794" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">F</text>
+<rect x="652" y="827" width="48" height="48" rx="7" fill="#ffcf62" stroke="#163f39" stroke-width="4" id="W-Delivery"/>
+<text x="676" y="860" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">D</text>
+<g id="W-queue">
+<path d="M1040 1477V1330H950V1420" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1040 1477V1330H950V1420" stroke="#853668" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<circle cx="1040" cy="1366" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1400" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1434" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1330" r="12" fill="#fff9e8" stroke="#853668" stroke-width="5"/>
+<path d="M1029 1464L1040 1451L1051 1464M938 1380L950 1393L962 1380" fill="none" stroke="#853668" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950 1408V1435M938 1420H950M1028 1477H1040" stroke="#006a79" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M1099 1396H1145" stroke="#853668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="1145" y="1372" width="181" height="49" rx="24" fill="#853668" stroke="none" stroke-width="0" />
+<text x="1235" y="1404" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Queue</text>
+<path d="M318 1282L409 1373L548 1432L685 1464" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M318 1282L409 1373L548 1432L685 1464" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M795 1464L911 1443" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M795 1464L911 1443" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1153 1350L1211 1292" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1153 1350L1211 1292" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="310" y="1274" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="401" y="1365" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="470" y="1394" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="540" y="1424" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="613" y="1441" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="677" y="1456" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="787" y="1456" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="846" y="1445" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="903" y="1435" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="1145" y="1342" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="1203" y="1284" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<path d="M685 1464L707 1437M795 1464L773 1437" stroke="#81512a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="740" cy="1464" r="24" fill="#163f39" stroke="#fff9e8" stroke-width="3"/>
+<text x="740" y="1472" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">G</text>
+<rect x="217" y="1377" width="149" height="47" rx="23" fill="#10352f" stroke="none" stroke-width="0" />
+<text x="291" y="1407" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Fence</text>
+<path d="M367 1399L407 1375" stroke="#fff9e8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="267" y="1479" width="365" height="55" rx="27" fill="#10352f" stroke="none" stroke-width="0" />
+<text x="449" y="1513" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">G    /    FRONT FACES  +X</text>
+<path d="M725 1538L740 1523L755 1538" fill="none" stroke="#006a79" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="865" y="1500" width="357" height="75" rx="14" fill="#f6d18a" stroke="#804725" stroke-width="4" id="W-Parking"/>
+<circle cx="950" cy="1500" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<text x="1057" y="1531" fill="#a14627" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">P    /    PARKING</text>
+<path d="M0 1595H1480" stroke="#fff9e8" stroke-width="45" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 1595H1480" stroke="#a14627" stroke-width="36" stroke-linejoin="round" stroke-linecap="round" fill="none" id="W-car"/>
+<path d="M818 1595L858 1555H1220L1260 1595" stroke="#fff9e8" stroke-width="37" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M798 1595H842M1238 1595H1283" stroke="#a14627" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M818 1595L858 1555H1220L1260 1595" stroke="#a14627" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" fill="none" id="W-bay"/>
+<use xlink:href="#merge" transform="translate(1241 1576) rotate(45) scale(1.02)"/>
+<use xlink:href="#arrow" transform="translate(160 1595) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(598 1595) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(952 1555) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1139 1555) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1392 1595) rotate(0) scale(1)"/>
+<use xlink:href="#crossing" transform="translate(740 1595) rotate(0) scale(1)"/>
+<rect x="0" y="1622" width="1480" height="88" rx="0" fill="#83a967" stroke="none" stroke-width="0" />
+<g id="W-inner">
+<path d="M0 1641H1480" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 1641H1480" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M740 1621V1641" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="85" y="1659" width="420" height="43" rx="20" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="295" y="1688" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">INNER WALK   /   FROM PLAZA</text>
+<rect x="1004" y="1659" width="380" height="43" rx="20" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="1194" y="1688" fill="#fff9e8" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Raised zebra · cars yield</text>
+</g>
+<rect x="2122" y="196" width="68" height="65" rx="32" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="2156" y="239" fill="#fff9e8" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">E</text>
+<text x="2213" y="243" fill="#163f39" font-size="46" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="start">East bank</text>
+<text x="3598" y="238" fill="#163f39" font-size="29" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="end">4   Aspen       5   Stone       6   Willow</text>
+<text x="2122" y="287" fill="#45775a" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">FROM THE PLAZA    /    FACE EAST</text>
+<text x="3600" y="287" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="end">IN   +X      ·      RIGHT   +Z      ·      FRONT   −X      ·      LEFT   −Z</text>
+<g id="bank-E" transform="translate(2122 308)" clip-path="url(#frame)">
+<rect x="0" y="0" width="1480" height="1710" rx="0" fill="url(#forest)" stroke="none" stroke-width="0" />
+<circle cx="740" cy="844" r="711" fill="#709456" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="844" r="680" fill="#a8c773" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="844" r="650" fill="#e0e8ac" stroke="#fff2bd" stroke-width="6"/>
+<use xlink:href="#leaf" transform="translate(1431 844) rotate(0) scale(1.32)"/>
+<use xlink:href="#leaf" transform="translate(1442 893) rotate(0) scale(0.86)"/>
+<use xlink:href="#stone" transform="translate(1423 940) rotate(0) scale(1.02)"/>
+<use xlink:href="#fir" transform="translate(1413 987) rotate(0) scale(1.29)"/>
+<use xlink:href="#stone" transform="translate(1390 1030) rotate(0) scale(0.92)"/>
+<use xlink:href="#leaf" transform="translate(1395 1082) rotate(0) scale(1.36)"/>
+<use xlink:href="#leaf" transform="translate(1371 1125) rotate(0) scale(1.19)"/>
+<use xlink:href="#bush" transform="translate(1334 1160) rotate(0) scale(0.8)"/>
+<use xlink:href="#leaf" transform="translate(1330 1213) rotate(0) scale(1.34)"/>
+<use xlink:href="#stone" transform="translate(1294 1247) rotate(0) scale(0.95)"/>
+<use xlink:href="#bush" transform="translate(1273 1291) rotate(0) scale(1.3)"/>
+<use xlink:href="#fir" transform="translate(1227 1314) rotate(0) scale(1.19)"/>
+<use xlink:href="#leaf" transform="translate(1194 1348) rotate(0) scale(0.97)"/>
+<use xlink:href="#fir" transform="translate(1168 1392) rotate(0) scale(1.2)"/>
+<use xlink:href="#leaf" transform="translate(1120 1408) rotate(0) scale(1.31)"/>
+<use xlink:href="#bush" transform="translate(1091 1451) rotate(0) scale(1.23)"/>
+<use xlink:href="#leaf" transform="translate(1041 1461) rotate(0) scale(1.12)"/>
+<use xlink:href="#stone" transform="translate(393 1445) rotate(0) scale(1.16)"/>
+<use xlink:href="#stone" transform="translate(356 1413) rotate(0) scale(1.11)"/>
+<use xlink:href="#leaf" transform="translate(305 1400) rotate(0) scale(0.82)"/>
+<use xlink:href="#leaf" transform="translate(291 1343) rotate(0) scale(1.24)"/>
+<use xlink:href="#fir" transform="translate(237 1330) rotate(0) scale(0.89)"/>
+<use xlink:href="#stone" transform="translate(211 1288) rotate(0) scale(0.85)"/>
+<use xlink:href="#bush" transform="translate(188 1245) rotate(0) scale(1.23)"/>
+<use xlink:href="#leaf" transform="translate(142 1218) rotate(0) scale(1.37)"/>
+<use xlink:href="#stone" transform="translate(130 1168) rotate(0) scale(0.95)"/>
+<use xlink:href="#leaf" transform="translate(108 1125) rotate(0) scale(1.31)"/>
+<use xlink:href="#fir" transform="translate(76 1086) rotate(0) scale(0.98)"/>
+<use xlink:href="#leaf" transform="translate(73 1035) rotate(0) scale(1.06)"/>
+<use xlink:href="#stone" transform="translate(67 987) rotate(0) scale(0.81)"/>
+<use xlink:href="#leaf" transform="translate(46 942) rotate(0) scale(0.89)"/>
+<use xlink:href="#leaf" transform="translate(50 892) rotate(0) scale(0.95)"/>
+<use xlink:href="#stone" transform="translate(43 844) rotate(0) scale(1.07)"/>
+<use xlink:href="#bush" transform="translate(44 795) rotate(0) scale(1.18)"/>
+<use xlink:href="#stone" transform="translate(72 750) rotate(0) scale(1.24)"/>
+<use xlink:href="#fir" transform="translate(77 703) rotate(0) scale(1.06)"/>
+<use xlink:href="#fir" transform="translate(90 658) rotate(0) scale(1.15)"/>
+<use xlink:href="#bush" transform="translate(78 603) rotate(0) scale(1.01)"/>
+<use xlink:href="#fir" transform="translate(118 567) rotate(0) scale(0.84)"/>
+<use xlink:href="#leaf" transform="translate(116 512) rotate(0) scale(0.81)"/>
+<use xlink:href="#leaf" transform="translate(141 470) rotate(0) scale(1.07)"/>
+<use xlink:href="#leaf" transform="translate(175 434) rotate(0) scale(1.02)"/>
+<use xlink:href="#leaf" transform="translate(200 391) rotate(0) scale(1.11)"/>
+<use xlink:href="#leaf" transform="translate(256 376) rotate(0) scale(1.07)"/>
+<use xlink:href="#leaf" transform="translate(283 336) rotate(0) scale(1.18)"/>
+<use xlink:href="#leaf" transform="translate(315 300) rotate(0) scale(1.18)"/>
+<use xlink:href="#bush" transform="translate(347 262) rotate(0) scale(1.18)"/>
+<use xlink:href="#leaf" transform="translate(395 247) rotate(0) scale(0.92)"/>
+<use xlink:href="#stone" transform="translate(432 212) rotate(0) scale(0.81)"/>
+<use xlink:href="#leaf" transform="translate(480 201) rotate(0) scale(0.99)"/>
+<use xlink:href="#stone" transform="translate(525 181) rotate(0) scale(1.01)"/>
+<use xlink:href="#fir" transform="translate(578 193) rotate(0) scale(1.03)"/>
+<use xlink:href="#leaf" transform="translate(907 175) rotate(0) scale(1.14)"/>
+<use xlink:href="#leaf" transform="translate(958 174) rotate(0) scale(1.22)"/>
+<use xlink:href="#stone" transform="translate(996 211) rotate(0) scale(0.83)"/>
+<use xlink:href="#leaf" transform="translate(1039 230) rotate(0) scale(1.25)"/>
+<use xlink:href="#fir" transform="translate(1093 233) rotate(0) scale(0.81)"/>
+<use xlink:href="#leaf" transform="translate(1130 266) rotate(0) scale(1.26)"/>
+<use xlink:href="#bush" transform="translate(1163 303) rotate(0) scale(1.25)"/>
+<use xlink:href="#bush" transform="translate(1191 343) rotate(0) scale(0.84)"/>
+<use xlink:href="#stone" transform="translate(1228 373) rotate(0) scale(1.25)"/>
+<use xlink:href="#bush" transform="translate(1272 397) rotate(0) scale(1.24)"/>
+<use xlink:href="#leaf" transform="translate(1312 428) rotate(0) scale(1.04)"/>
+<use xlink:href="#bush" transform="translate(1329 476) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1362 513) rotate(0) scale(1.01)"/>
+<use xlink:href="#bush" transform="translate(1379 559) rotate(0) scale(1.01)"/>
+<use xlink:href="#leaf" transform="translate(1391 607) rotate(0) scale(1.34)"/>
+<use xlink:href="#leaf" transform="translate(1393 657) rotate(0) scale(0.89)"/>
+<use xlink:href="#leaf" transform="translate(1398 704) rotate(0) scale(0.82)"/>
+<use xlink:href="#bush" transform="translate(1419 749) rotate(0) scale(1.03)"/>
+<use xlink:href="#leaf" transform="translate(1423 796) rotate(0) scale(0.92)"/>
+<use xlink:href="#berry" transform="translate(418 500) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1065 504) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(165 548) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(1300 547) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(194 834) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1287 849) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(342 1243) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(391 1258) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(447 1314) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(1180 1247) rotate(0) scale(0.87)"/>
+<use xlink:href="#stone" transform="translate(1141 1290) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(625 1380) rotate(0) scale(0.87)"/>
+<use xlink:href="#bush" transform="translate(1233 918) rotate(0) scale(0.87)"/>
+<use xlink:href="#berry" transform="translate(261 982) rotate(0) scale(0.87)"/>
+<rect x="0" y="0" width="1480" height="61" rx="0" fill="#789952" stroke="none" stroke-width="0" />
+<g id="E-outer">
+<path d="M0 24H1480" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 24H1480" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M1480 85H0" stroke="#fff9e8" stroke-width="44" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1480 85H0" stroke="#533759" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" id="E-truck"/>
+<path d="M1480 85H0" stroke="#e3bedd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="13 18"/>
+<rect x="530" y="115" width="420" height="80" rx="16" fill="#f5d699" stroke="#533759" stroke-width="4" />
+<path d="M1075 85L1029 131H451L405 85" stroke="#fff9e8" stroke-width="38" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1049 85H1100M385 85H432" stroke="#533759" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1075 85L1029 131H451L405 85" stroke="#533759" stroke-width="29" stroke-linejoin="round" stroke-linecap="round" fill="none" id="E-loading"/>
+<use xlink:href="#merge" transform="translate(428 108) rotate(-135) scale(1.1)"/>
+<use xlink:href="#arrow" transform="translate(119 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(388 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(595 131) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(886 131) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1146 85) rotate(180) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1387 85) rotate(180) scale(1)"/>
+<text x="740" y="176" fill="#533759" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">L    /    REAR DOCK</text>
+<rect x="33" y="128" width="318" height="52" rx="26" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="192" y="161" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">WALK BEYOND TRUCKS</text>
+<rect x="1126" y="128" width="310" height="52" rx="26" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="1281" y="161" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">NO PATH THROUGH L</text>
+<rect x="36" y="246" width="286" height="175" rx="22" fill="#10352f" stroke="#163f39" stroke-width="3" />
+<text x="179" y="285" fill="#cadf9d" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">LOCAL AXES</text>
+<path d="M110 390V315M110 390H191" stroke="#fff9e8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<use xlink:href="#inward" transform="translate(110 326) rotate(0) scale(0.7)"/>
+<use xlink:href="#inward" transform="translate(184 390) rotate(90) scale(0.7)"/>
+<text x="137" y="339" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">IN  +X</text>
+<text x="211" y="397" fill="#fff9e8" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">R  +Z</text>
+<rect x="1158" y="246" width="286" height="175" rx="22" fill="#10352f" stroke="#163f39" stroke-width="3" />
+<text x="1301" y="284" fill="#cadf9d" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">FIXED  +X</text>
+<text x="1301" y="334" fill="#fff9e8" font-size="34" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Rear</text>
+<text x="1301" y="376" fill="#fff9e8" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">If left unturned</text>
+<rect x="440" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="E-Dairy"/>
+<rect x="440" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#bush" transform="translate(530 401) rotate(0) scale(0.96)"/>
+<text x="530" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Dairy</text>
+<rect x="650" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="E-Orchard"/>
+<rect x="650" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#leaf" transform="translate(740 401) rotate(0) scale(0.96)"/>
+<text x="740" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Orchard</text>
+<rect x="860" y="350" width="180" height="145" rx="18" fill="#f3deaa" stroke="none" stroke-width="0" id="E-Workshop"/>
+<rect x="860" y="350" width="180" height="145" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#stone" transform="translate(950 401) rotate(0) scale(0.96)"/>
+<text x="950" y="465" fill="#163f39" font-size="27" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Workshop</text>
+<rect x="223" y="610" width="408" height="268" rx="18" fill="#f6df8d" stroke="none" stroke-width="0" id="E-Wheat"/>
+<rect x="223" y="610" width="408" height="268" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="850" y="610" width="407" height="268" rx="18" fill="#c4d795" stroke="none" stroke-width="0" id="E-Livestock"/>
+<rect x="850" y="610" width="407" height="268" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="238" y="1002" width="267" height="136" rx="18" fill="#f4dfac" stroke="none" stroke-width="0" id="E-Mill"/>
+<rect x="238" y="1002" width="267" height="136" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<rect x="975" y="1002" width="267" height="136" rx="18" fill="#f4dfac" stroke="none" stroke-width="0" id="E-Bakery"/>
+<rect x="975" y="1002" width="267" height="136" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<use xlink:href="#berry" transform="translate(278 647) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(308 669) rotate(0) scale(1)"/>
+<use xlink:href="#bush" transform="translate(269 821) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(316 812) rotate(0) scale(1)"/>
+<use xlink:href="#bush" transform="translate(1195 664) rotate(0) scale(1)"/>
+<use xlink:href="#stone" transform="translate(1164 674) rotate(0) scale(1)"/>
+<use xlink:href="#berry" transform="translate(899 828) rotate(0) scale(1)"/>
+<use xlink:href="#leaf" transform="translate(1200 811) rotate(0) scale(1)"/>
+<text x="438" y="670" fill="#163f39" font-size="43" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Wheat</text>
+<use xlink:href="#wheat" transform="translate(372 753) rotate(0) scale(1.16)"/>
+<rect x="440" y="715" width="175" height="151" rx="12" fill="url(#grain)" stroke="#163f39" stroke-width="5" id="E-Starter"/>
+<rect x="460" y="763" width="126" height="46" rx="23" fill="#fff0b2" stroke="none" stroke-width="0" />
+<text x="523" y="795" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Starter</text>
+<use xlink:href="#coop" transform="translate(1051 679) rotate(0) scale(1.2)"/>
+<text x="1051" y="763" fill="#163f39" font-size="40" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Livestock</text>
+<text x="1051" y="814" fill="#163f39" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">COOP + RANGE</text>
+<use xlink:href="#sail" transform="translate(288 1067) rotate(0) scale(1.08)"/>
+<text x="405" y="1065" fill="#163f39" font-size="34" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Mill</text>
+<text x="405" y="1101" fill="#163f39" font-size="22" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Processing</text>
+<use xlink:href="#oven" transform="translate(1197 1067) rotate(0) scale(1)"/>
+<text x="1070" y="1065" fill="#163f39" font-size="33" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Bakery</text>
+<text x="1070" y="1101" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Manufacturing</text>
+<rect x="595" y="1040" width="290" height="240" rx="14" fill="#a9442d" stroke="#723922" stroke-width="5" id="E-Barn"/>
+<rect x="609" y="1054" width="262" height="212" rx="6" fill="#be5134" stroke="#e18651" stroke-width="4" />
+<path d="M618 1062L652 1096H828L862 1062M618 1257L652 1223H828L862 1257" stroke="#f9c77d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="740" y="1160" fill="#fff9e8" font-size="48" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Barn</text>
+<text x="740" y="1200" fill="#fff9e8" font-size="20" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2" text-anchor="middle">HEADQUARTERS</text>
+<rect x="935" y="1250" width="185" height="80" rx="10" fill="#f6d99b" stroke="#7d4a27" stroke-width="4" id="E-Stand"/>
+<rect x="940" y="1264" width="175" height="13" rx="3" fill="#bd502f" stroke="none" stroke-width="0" />
+<rect x="952" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="977" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1002" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1027" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1052" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1077" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<rect x="1102" y="1264" width="12" height="13" rx="0" fill="#fff9e8" stroke="none" stroke-width="0" />
+<text x="1027" y="1312" fill="#163f39" font-size="28" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Stand</text>
+<path d="M980 1353V1438M1098 1353V1438" stroke="#785333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="988" y="1343" width="100" height="115" rx="20" fill="#f5dbe1" stroke="none" stroke-width="0" />
+<g id="E-service">
+<path d="M740 195V277H478L368 387V503L318 553H249L165 637V1098L245 1178H595M740 277H1002L1112 387V503L1162 553H1231L1315 637V1098L1235 1178H885M530 277V350M740 277V350M950 277V350M165 734H223M1315 734H1257M165 915H534V866M165 1070H238M1315 1070H1242M1044 1178V1250" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M740 195V277H478L368 387V503L318 553H249L165 637V1098L245 1178H595M740 277H1002L1112 387V503L1162 553H1231L1315 637V1098L1235 1178H885M530 277V350M740 277V350M950 277V350M165 734H223M1315 734H1257M165 915H534V866M165 1070H238M1315 1070H1242M1044 1178V1250" stroke="#8b4319" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="11 12"/>
+</g>
+<g id="E-players">
+<path d="M740 1641V1280M740 1338H625L551 1264V1030L621 960H859L929 1030V1244L835 1338H740M740 960V495M530 495V545H950V495M615 786H850M676 786V851M365 1002V960H1115V1002M879 1294H935M740 1420H950V1500M950 1477H1040" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M740 1641V1280M740 1338H625L551 1264V1030L621 960H859L929 1030V1244L835 1338H740M740 960V495M530 495V545H950V495M615 786H850M676 786V851M365 1002V960H1115V1002M879 1294H935M740 1420H950V1500M950 1477H1040" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<circle cx="740" cy="195" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="530" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="740" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="950" cy="350" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="223" cy="734" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1257" cy="734" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="534" cy="866" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="238" cy="1070" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1242" cy="1070" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="595" cy="1178" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="885" cy="1178" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="1044" cy="1250" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<circle cx="530" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="740" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="950" cy="495" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="850" cy="786" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="365" cy="1002" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="1115" cy="1002" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="740" cy="1280" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="935" cy="1294" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<use xlink:href="#give" transform="translate(551 1178) rotate(0) scale(1)"/>
+<use xlink:href="#give" transform="translate(929 1178) rotate(0) scale(1)"/>
+<circle cx="615" cy="786" r="21" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<text x="615" y="794" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">F</text>
+<rect x="652" y="827" width="48" height="48" rx="7" fill="#ffcf62" stroke="#163f39" stroke-width="4" id="E-Delivery"/>
+<text x="676" y="860" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">D</text>
+<g id="E-queue">
+<path d="M1040 1477V1330H950V1420" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1040 1477V1330H950V1420" stroke="#853668" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<circle cx="1040" cy="1366" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1400" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1434" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<circle cx="1040" cy="1330" r="12" fill="#fff9e8" stroke="#853668" stroke-width="5"/>
+<path d="M1029 1464L1040 1451L1051 1464M938 1380L950 1393L962 1380" fill="none" stroke="#853668" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950 1408V1435M938 1420H950M1028 1477H1040" stroke="#006a79" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M1099 1396H1145" stroke="#853668" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="1145" y="1372" width="181" height="49" rx="24" fill="#853668" stroke="none" stroke-width="0" />
+<text x="1235" y="1404" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Queue</text>
+<path d="M318 1282L409 1373L548 1432L685 1464" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M318 1282L409 1373L548 1432L685 1464" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M795 1464L911 1443" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M795 1464L911 1443" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1153 1350L1211 1292" stroke="#72441f" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M1153 1350L1211 1292" stroke="#f4ca83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="310" y="1274" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="401" y="1365" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="470" y="1394" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="540" y="1424" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="613" y="1441" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="677" y="1456" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="787" y="1456" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="846" y="1445" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="903" y="1435" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="1145" y="1342" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<rect x="1203" y="1284" width="16" height="16" rx="2" fill="#865537" stroke="#55381b" stroke-width="3" />
+<path d="M685 1464L707 1437M795 1464L773 1437" stroke="#81512a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="740" cy="1464" r="24" fill="#163f39" stroke="#fff9e8" stroke-width="3"/>
+<text x="740" y="1472" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">G</text>
+<rect x="217" y="1377" width="149" height="47" rx="23" fill="#10352f" stroke="none" stroke-width="0" />
+<text x="291" y="1407" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Fence</text>
+<path d="M367 1399L407 1375" stroke="#fff9e8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="267" y="1479" width="365" height="55" rx="27" fill="#10352f" stroke="none" stroke-width="0" />
+<text x="449" y="1513" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">G    /    FRONT FACES  −X</text>
+<path d="M725 1538L740 1523L755 1538" fill="none" stroke="#006a79" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="865" y="1500" width="357" height="75" rx="14" fill="#f6d18a" stroke="#804725" stroke-width="4" id="E-Parking"/>
+<circle cx="950" cy="1500" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<text x="1057" y="1531" fill="#a14627" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">P    /    PARKING</text>
+<path d="M0 1595H1480" stroke="#fff9e8" stroke-width="45" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 1595H1480" stroke="#a14627" stroke-width="36" stroke-linejoin="round" stroke-linecap="round" fill="none" id="E-car"/>
+<path d="M818 1595L858 1555H1220L1260 1595" stroke="#fff9e8" stroke-width="37" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M798 1595H842M1238 1595H1283" stroke="#a14627" stroke-width="35" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M818 1595L858 1555H1220L1260 1595" stroke="#a14627" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" fill="none" id="E-bay"/>
+<use xlink:href="#merge" transform="translate(1241 1576) rotate(45) scale(1.02)"/>
+<use xlink:href="#arrow" transform="translate(160 1595) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(598 1595) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(952 1555) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1139 1555) rotate(0) scale(1)"/>
+<use xlink:href="#arrow" transform="translate(1392 1595) rotate(0) scale(1)"/>
+<use xlink:href="#crossing" transform="translate(740 1595) rotate(0) scale(1)"/>
+<rect x="0" y="1622" width="1480" height="88" rx="0" fill="#83a967" stroke="none" stroke-width="0" />
+<g id="E-inner">
+<path d="M0 1641H1480" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 1641H1480" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<path d="M740 1621V1641" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="85" y="1659" width="420" height="43" rx="20" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="295" y="1688" fill="#fff9e8" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">INNER WALK   /   FROM PLAZA</text>
+<rect x="1004" y="1659" width="380" height="43" rx="20" fill="#163f39" stroke="none" stroke-width="0" />
+<text x="1194" y="1688" fill="#fff9e8" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Raised zebra · cars yield</text>
+</g>
+<g id="key" transform="translate(1578 308)">
+<rect x="0" y="0" width="504" height="1710" rx="27" fill="#e8edda" stroke="#bfceb3" stroke-width="2" />
+<text x="252" y="52" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="1" text-anchor="middle">PLATE 02   /   GATE INDEX</text>
+<text x="252" y="95" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">−Z</text>
+<path d="M252 106V465M46 284H458" stroke="#b8caaf" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="7 9"/>
+<text x="252" y="499" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">+Z</text>
+<text x="142" y="222" fill="#163f39" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">−X</text>
+<text x="361" y="222" fill="#163f39" font-size="21" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">+X</text>
+<circle cx="102" cy="137" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="102" cy="137" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="102" y="148" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">1</text>
+<path d="M201 137H149" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M149 137l18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M149 117V127M149 147V157" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="75" cy="278" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="75" cy="278" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="75" y="289" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">2</text>
+<path d="M174 278H122" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M122 278l18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M122 258V268M122 288V298" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="97" cy="424" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="97" cy="424" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="97" y="435" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">3</text>
+<path d="M196 424H144" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M144 424l18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M144 404V414M144 434V444" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="400" cy="157" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="400" cy="157" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="400" y="168" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">4</text>
+<path d="M301 157H353" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M353 157l-18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M353 137V147M353 167V177" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="429" cy="302" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="429" cy="302" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="429" y="313" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">5</text>
+<path d="M330 302H382" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M382 302l-18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M382 282V292M382 312V322" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="402" cy="445" r="48" fill="#a4c669" stroke="#45775a" stroke-width="4"/>
+<circle cx="402" cy="445" r="33" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="402" y="456" fill="#163f39" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">6</text>
+<path d="M303 445H355" stroke="#006a79" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M355 445l-18 -12v24Z" fill="#006a79" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M355 425V435M355 455V465" stroke="#163f39" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="252" cy="285" r="44" fill="#fff9e8" stroke="#163f39" stroke-width="4"/>
+<circle cx="252" cy="285" r="29" fill="#75c8c5" stroke="#006a79" stroke-width="5"/>
+<circle cx="252" cy="285" r="10" fill="#fff9e8" stroke="none" stroke-width="0"/>
+<text x="252" y="365" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Plaza</text>
+<text x="252" y="546" fill="#163f39" font-size="24" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Arrows point into each farm.</text>
+<path d="M31 577H473" stroke="#9cb197" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="31" y="625" fill="#163f39" font-size="33" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Reading the paths</text>
+<g id="sample-walk">
+<path d="M47 675H122" stroke="#fff9e8" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M47 675H122" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="153" y="683" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Player</text>
+<g id="sample-work">
+<path d="M47 733H122" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M47 733H122" stroke="#8b4319" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="11 12"/>
+</g>
+<text x="153" y="741" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Worker · both ways</text>
+<g id="sample-queue">
+<path d="M47 791H122" stroke="#fff9e8" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M47 791H122" stroke="#853668" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<circle cx="84" cy="791" r="8" fill="#fff9e8" stroke="#853668" stroke-width="4"/>
+<text x="153" y="799" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Queue + exit</text>
+<use xlink:href="#give" transform="translate(84 852) rotate(0) scale(1)"/>
+<text x="153" y="860" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Worker yields</text>
+<circle cx="67" cy="911" r="12" fill="#fff9e8" stroke="#006a79" stroke-width="5"/>
+<circle cx="104" cy="911" r="12" fill="#fff9e8" stroke="#8b4319" stroke-width="5"/>
+<text x="153" y="920" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Interaction edges</text>
+<rect x="47" y="949" width="75" height="42" rx="7" fill="#b44b31" stroke="#71331d" stroke-width="4" />
+<text x="153" y="979" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Built example</text>
+<rect x="47" y="1013" width="75" height="42" rx="18" fill="#f2dea1" stroke="none" stroke-width="0" id="sample-site"/>
+<rect x="47" y="1013" width="75" height="42" rx="18" fill="url(#hatch)" stroke="#846032" stroke-width="4" stroke-dasharray="13 8"/>
+<text x="153" y="1043" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Expansion reserve</text>
+<path d="M31 1095H473" stroke="#9cb197" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="31" y="1146" fill="#163f39" font-size="33" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Out and back</text>
+<circle cx="55" cy="1207" r="22" fill="#163f39" stroke="#fff9e8" stroke-width="3"/>
+<text x="55" y="1215" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">G</text>
+<text x="103" y="1214" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Start at the front gate.</text>
+<text x="103" y="1251" fill="#163f39" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Loop around HQ either way.</text>
+<circle cx="55" cy="1329" r="22" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<text x="55" y="1337" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">F</text>
+<text x="103" y="1336" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Enter the starter here.</text>
+<text x="103" y="1373" fill="#163f39" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Return on the same spur.</text>
+<rect x="32" y="1428" width="46" height="46" rx="7" fill="#ffcf62" stroke="#163f39" stroke-width="4" />
+<text x="55" y="1460" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">D</text>
+<text x="103" y="1458" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Step aside to deposit.</text>
+<text x="103" y="1495" fill="#163f39" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Keep the spine clear.</text>
+<circle cx="55" cy="1573" r="22" fill="#163f39" stroke="#fff9e8" stroke-width="3"/>
+<text x="55" y="1581" fill="#fff9e8" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">L</text>
+<text x="103" y="1580" fill="#163f39" font-size="24" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Work from the rear dock.</text>
+<text x="103" y="1617" fill="#163f39" font-size="23" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Retrace the outer branches.</text>
+<text x="252" y="1682" fill="#45775a" font-size="22" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">F and D show the proposal.</text>
+</g>
+<path d="M58 2050H3602" stroke="#9daf8f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g id="projection-W" transform="translate(58 2075)">
+<rect x="0" y="0" width="1480" height="360" rx="26" fill="#efe9d3" stroke="none" stroke-width="0" />
+<text x="36" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">W    /    FIXED CAMERA</text>
+<text x="520" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">FIXED +X FIELD</text>
+<text x="998" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">ROTATED RESERVE</text>
+<path d="M482 29V328M970 29V328" stroke="#c7c6a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="238" cy="171" r="14" fill="#163f39" stroke="none" stroke-width="0"/>
+<path d="M89 85L387 257M89 257L387 85" stroke="#c9caad" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M238 171L113 99" stroke="#006a79" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(113 99) rotate(-150.058)" d="M14 0L-9 -13V13Z" fill="#006a79"/>
+<text x="72" y="106" fill="#006a79" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">IN</text>
+<path d="M238 171L363 99" stroke="#8b4319" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(363 99) rotate(-29.942)" d="M14 0L-9 -13V13Z" fill="#8b4319"/>
+<text x="404" y="106" fill="#8b4319" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">R</text>
+<text x="38" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">In: up left    /    Right: up right</text>
+<text x="38" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Ground headings, not a game view.</text>
+<g transform="translate(607 165) rotate(90)">
+<rect x="-54" y="-54" width="108" height="108" rx="8" fill="url(#grain)" stroke="#163f39" stroke-width="4" />
+<path d="M55 0H103" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="54" cy="0" r="11" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<rect x="58" y="19" width="22" height="22" rx="3" fill="#ffcf62" stroke="#163f39" stroke-width="3" />
+</g>
+<text x="727" y="150" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Exit  +X</text>
+<text x="727" y="189" fill="#45775a" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Front</text>
+<text x="727" y="227" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">D: front left</text>
+<g transform="translate(1084 165) rotate(0)">
+<rect x="-54" y="-54" width="108" height="108" rx="8" fill="url(#grain)" stroke="#163f39" stroke-width="4" />
+<path d="M55 0H103" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="54" cy="0" r="11" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<rect x="58" y="19" width="22" height="22" rx="3" fill="#ffcf62" stroke="#163f39" stroke-width="3" />
+</g>
+<text x="1204" y="150" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Exit  −Z</text>
+<text x="1204" y="189" fill="#45775a" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Local right</text>
+<text x="1204" y="227" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">D: front right</text>
+<text x="519" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">The existing gate stays east.</text>
+<text x="519" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">It does not face the spine.</text>
+<text x="998" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Turn gate and stock together.</text>
+<text x="998" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Requires an orientation decision.</text>
+</g>
+<g id="projection-E" transform="translate(2122 2075)">
+<rect x="0" y="0" width="1480" height="360" rx="26" fill="#efe9d3" stroke="none" stroke-width="0" />
+<text x="36" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">E    /    FIXED CAMERA</text>
+<text x="520" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">FIXED +X FIELD</text>
+<text x="998" y="48" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">ROTATED RESERVE</text>
+<path d="M482 29V328M970 29V328" stroke="#c7c6a5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="238" cy="171" r="14" fill="#163f39" stroke="none" stroke-width="0"/>
+<path d="M89 85L387 257M89 257L387 85" stroke="#c9caad" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M238 171L363 243" stroke="#006a79" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(363 243) rotate(29.942)" d="M14 0L-9 -13V13Z" fill="#006a79"/>
+<text x="404" y="250" fill="#006a79" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">IN</text>
+<path d="M238 171L113 243" stroke="#8b4319" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(113 243) rotate(150.058)" d="M14 0L-9 -13V13Z" fill="#8b4319"/>
+<text x="72" y="250" fill="#8b4319" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">R</text>
+<text x="38" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">In: down right    /    Right: down left</text>
+<text x="38" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Ground headings, not a game view.</text>
+<g transform="translate(607 165) rotate(-90)">
+<rect x="-54" y="-54" width="108" height="108" rx="8" fill="url(#grain)" stroke="#163f39" stroke-width="4" />
+<path d="M55 0H103" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="54" cy="0" r="11" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<rect x="58" y="19" width="22" height="22" rx="3" fill="#ffcf62" stroke="#163f39" stroke-width="3" />
+</g>
+<text x="727" y="150" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Exit  +X</text>
+<text x="727" y="189" fill="#45775a" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Rear</text>
+<text x="727" y="227" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">D: rear right</text>
+<g transform="translate(1084 165) rotate(0)">
+<rect x="-54" y="-54" width="108" height="108" rx="8" fill="url(#grain)" stroke="#163f39" stroke-width="4" />
+<path d="M55 0H103" stroke="#006a79" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="54" cy="0" r="11" fill="#006a79" stroke="#fff9e8" stroke-width="3"/>
+<rect x="58" y="19" width="22" height="22" rx="3" fill="#ffcf62" stroke="#163f39" stroke-width="3" />
+</g>
+<text x="1204" y="150" fill="#163f39" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Exit  +Z</text>
+<text x="1204" y="189" fill="#45775a" font-size="26" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Local right</text>
+<text x="1204" y="227" fill="#163f39" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">D: front right</text>
+<text x="519" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">The existing gate stays east.</text>
+<text x="519" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">It does not face the spine.</text>
+<text x="998" y="302" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Turn gate and stock together.</text>
+<text x="998" y="334" fill="#57746a" font-size="21" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">Requires an orientation decision.</text>
+</g>
+<text x="1830" y="2132" fill="#163f39" font-size="35" font-weight="700" font-family="Georgia, sans-serif" letter-spacing="0" text-anchor="middle">Local to world</text>
+<text x="1830" y="2193" fill="#163f39" font-size="25" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">r = right      i = inward</text>
+<text x="1830" y="2241" fill="#163f39" font-size="24" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">From the gate, add (X, Z):</text>
+<text x="1830" y="2304" fill="#006a79" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">W     (−i, −r)</text>
+<text x="1830" y="2358" fill="#006a79" font-size="32" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">E      (+i, +r)</text>
+<text x="1830" y="2413" fill="#163f39" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="middle">Half-turn. No reflection.</text>
+<text x="58" y="2490" fill="#45775a" font-size="23" font-weight="700" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="start">GROW A FARM     /     SPATIAL STUDY     /     COA-38</text>
+<text x="3602" y="2490" fill="#163f39" font-size="24" font-weight="400" font-family="Arial, sans-serif" letter-spacing="0" text-anchor="end">The lower diagrams compare directions only. Field geometry, queues and passing clearances still need fitting.</text>
+</svg>

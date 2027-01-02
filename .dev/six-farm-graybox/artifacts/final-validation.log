@@ -1,0 +1,96 @@
+$ uname -s
+Linux
+exit=0
+
+$ python3 --version
+Python 3.10.12
+exit=0
+
+$ lune --version
+lune 0.11.2
+exit=0
+
+$ rojo --version
+Rojo 7.8.1
+exit=0
+
+$ node --version
+v24.14.1
+exit=0
+
+$ npm --version
+11.11.0
+exit=0
+
+$ sh -n tools/build/six-farm-graybox/build.sh
+exit=0
+
+$ python3 -B -c import ast,json,pathlib; sources=pathlib.Path("tools/build/six-farm-graybox"); files=sorted(sources.glob("*.py")); [ast.parse(x.read_text(),filename=str(x)) for x in files]; [json.loads(pathlib.Path(name).read_text()) for name in ("six-farm-graybox.project.json","world/six-farm-graybox/placement.json")]; print("PASS Python syntax and JSON decode")
+PASS Python syntax and JSON decode
+exit=0
+
+$ git --no-optional-locks diff --check
+exit=0
+
+$ sh tools/build/six-farm-graybox/build.sh
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+exit=0
+
+$ sha256sum dist/six-farm-graybox.rbxl dist/six-farm-graybox-input/SixFarmGraybox.rbxm dist/six-farm-graybox-input/surfaces.json dist/six-farm-graybox-input/forest.json
+b0f9238bb6a9bff58ca30d13ab713cba24b4705274235a36e35bfa21af356ac9  dist/six-farm-graybox.rbxl
+88315214a99bfd7075f0a63680a570b0a0bfbca7879ef5ed200e879b7f64f57b  dist/six-farm-graybox-input/SixFarmGraybox.rbxm
+c73b2e92d16c02ca28fc29431b27d8ce2250fab455771c7105d5aa2c3d388920  dist/six-farm-graybox-input/surfaces.json
+06210d8ffae81acb707f8d23f6539faf605723a88f9c4843d62cf4f31de97c1f  dist/six-farm-graybox-input/forest.json
+exit=0
+
+$ sh tools/build/six-farm-graybox/build.sh
+Survey terrain: 3772 planar cells
+Forest: 927 bounded proxies
+Building project 'six-farm-graybox'
+Built project to six-farm-graybox.rbxl
+exit=0
+
+$ sha256sum -c dist/six-farm-graybox-input/repeat.sha256
+dist/six-farm-graybox.rbxl: OK
+dist/six-farm-graybox-input/SixFarmGraybox.rbxm: OK
+dist/six-farm-graybox-input/surfaces.json: OK
+dist/six-farm-graybox-input/forest.json: OK
+exit=0
+
+$ lune run tests/six-farm-graybox/check.luau
+PASS serialized safe start, two full circulation systems, six keyed plots and clear route bands
+PASS mutated place rejected reversed S1
+PASS mutated place rejected missing flush road surface
+PASS mutated place rejected collider in F approach
+PASS mutated place rejected runtime script
+Folder 77
+Lighting 1
+Model 210
+Part 5880
+SpawnLocation 1
+SurfaceGui 142
+TextLabel 142
+WedgePart 6056
+Workspace 1
+Review SHA-256 b0f9238bb6a9bff58ca30d13ab713cba24b4705274235a36e35bfa21af356ac9
+exit=0
+
+$ lune run tests/six-farm-graybox/production.luau a8e44170a113209b171bf9a671cce4633a3fd189
+PASS reopened dist/raw/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS reopened dist/grow-a-farm.rbxl 108028 bytes sha256 96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258
+PASS production apply report, manifest and catalog identities
+exit=0
+
+$ stat -c device:inode=%d:%i bytes=%s %n dist/six-farm-graybox.rbxl dist/raw/grow-a-farm.rbxl dist/grow-a-farm.rbxl dist/place-audit.json
+device:inode=2096:1636620 bytes=247432 dist/six-farm-graybox.rbxl
+device:inode=2096:1637409 bytes=108028 dist/raw/grow-a-farm.rbxl
+device:inode=2096:1637410 bytes=108028 dist/grow-a-farm.rbxl
+device:inode=2096:1637411 bytes=1319 dist/place-audit.json
+exit=0
+
+$ sha256sum dist/place-audit.json
+d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f  dist/place-audit.json
+exit=0

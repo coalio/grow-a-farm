@@ -1,0 +1,45 @@
+$ lune run tests/six-farm-graybox/check.luau
+Sign clearance: 1 Birch chevron overlaps P-Hold
+Sign clearance: 1 Birch chevron overlaps L-Transfer
+Sign clearance: 1 Birch delivery spur obscures D CLOSED
+Sign clearance: 2 Bramble chevron overlaps P-Hold
+Sign clearance: 2 Bramble chevron overlaps L-Transfer
+Sign clearance: 2 Bramble delivery spur obscures D CLOSED
+Sign clearance: 3 Pine chevron overlaps P-Hold
+Sign clearance: 3 Pine chevron overlaps L-Transfer
+Sign clearance: 3 Pine delivery spur obscures D CLOSED
+Sign clearance: 4 Aspen chevron overlaps P-Hold
+Sign clearance: 4 Aspen chevron overlaps L-Transfer
+Sign clearance: 4 Aspen delivery spur obscures D CLOSED
+Sign clearance: 5 Stone chevron overlaps P-Hold
+Sign clearance: 5 Stone chevron overlaps L-Transfer
+Sign clearance: 5 Stone delivery spur obscures D CLOSED
+Sign clearance: 6 Willow chevron overlaps P-Hold
+Sign clearance: 6 Willow chevron overlaps L-Transfer
+Sign clearance: 6 Willow delivery spur obscures D CLOSED
+./tests/six-farm-graybox/plots:128: 1 Birch chevron overlaps P-Hold; 1 Birch chevron overlaps L-Transfer; 1 Birch delivery spur obscures D CLOSED; 2 Bramble chevron overlaps P-Hold; 2 Bramble chevron overlaps L-Transfer; 2 Bramble delivery spur obscures D CLOSED; 3 Pine chevron overlaps P-Hold; 3 Pine chevron overlaps L-Transfer; 3 Pine delivery spur obscures D CLOSED; 4 Aspen chevron overlaps P-Hold; 4 Aspen chevron overlaps L-Transfer; 4 Aspen delivery spur obscures D CLOSED; 5 Stone chevron overlaps P-Hold; 5 Stone chevron overlaps L-Tran
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/plots', Line 128
+    Script './tests/six-farm-graybox/check', Line 85
+    Script './tests/six-farm-graybox/check', Line 157
+[Stack End]
+
+exit=1
+
+$ lune run tests/six-farm-graybox/check.luau # same class check on buyer queue
+Sign clearance: 1 Birch direction chevron overlaps Queue-2
+Sign clearance: 2 Bramble direction chevron overlaps Queue-2
+Sign clearance: 3 Pine direction chevron overlaps Queue-2
+Sign clearance: 4 Aspen direction chevron overlaps Queue-2
+Sign clearance: 5 Stone direction chevron overlaps Queue-2
+Sign clearance: 6 Willow direction chevron overlaps Queue-2
+./tests/six-farm-graybox/plots:138: 1 Birch direction chevron overlaps Queue-2; 2 Bramble direction chevron overlaps Queue-2; 3 Pine direction chevron overlaps Queue-2; 4 Aspen direction chevron overlaps Queue-2; 5 Stone direction chevron overlaps Queue-2; 6 Willow direction chevron overlaps Queue-2
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/six-farm-graybox/plots', Line 138
+    Script './tests/six-farm-graybox/check', Line 85
+    Script './tests/six-farm-graybox/check', Line 167
+[Stack End]
+
+exit=1
