@@ -1,0 +1,62 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/fountain-spawn-ring/artifacts/operator.md": {
+      "bytes": 3691,
+      "mode": "0o644",
+      "sha256": "616c9569287f8a18fd3f5b45ce198e69508f1f0f49e66c085b9e3e259cc03ebd"
+    },
+    ".dev/fountain-spawn-ring/artifacts/slot-readback.txt": {
+      "bytes": 1608,
+      "mode": "0o644",
+      "sha256": "2371cbaaf45ebbd9ec0184c0ca4d2ea9f739fc4ecb000108c856cd4d3bb7b4ee"
+    },
+    ".dev/fountain-spawn-ring/summary.md": {
+      "bytes": 10255,
+      "mode": "0o644",
+      "sha256": "5acea4e452067b69020b7b5f48fb6a92220e7207fd668055fac09d90a571f03e"
+    },
+    "six-farm-graybox.project.json": {
+      "bytes": 1302,
+      "mode": "0o644",
+      "sha256": "18bb68aed17a5da383ad78430ed0df56b1b457bbe8650f37465066f7218b8e5d"
+    },
+    "src/review/fountain-spawn-ring/FountainArrival.server.ts": {
+      "bytes": 9060,
+      "mode": "0o644",
+      "sha256": "68eb6c7d7a77b6f1812b2d88afa40d1125861a3a40775e5df1672ad3c4aa1904"
+    },
+    "src/review/fountain-spawn-ring/FountainReadiness.client.ts": {
+      "bytes": 4838,
+      "mode": "0o644",
+      "sha256": "eff3e416238421dfb541f7e394ad59f247a5b0b5e14b624491b4d372bdaa4af1"
+    },
+    "tests/fountain-spawn-ring/place.luau": {
+      "bytes": 7062,
+      "mode": "0o644",
+      "sha256": "da075419f26988620c9cf3a2679d9c9943922a15cd7a9ca936d815aafe43866a"
+    },
+    "tests/fountain-spawn-ring/runtime.luau": {
+      "bytes": 12259,
+      "mode": "0o644",
+      "sha256": "eec30c80c9aea47b7ce7554117adfd035eebeb5b492219deaf026727bcf99747"
+    },
+    "tools/build/six-farm-graybox/build.sh": {
+      "bytes": 515,
+      "mode": "0o644",
+      "sha256": "58d8f349d1f2c833a6af0da847f4a3538a864bafec151b3a8e279e5030978656"
+    },
+    "tsconfig.json": {
+      "bytes": 348,
+      "mode": "0o644",
+      "sha256": "11c5e87c2eef8e1bff1666f9a3891412b54d7eb8985f27fbdbe354494a7235cf"
+    },
+    "tsconfig.six-farm-graybox.json": {
+      "bytes": 294,
+      "mode": "0o644",
+      "sha256": "a63d599c8776775ace87826864ddd6e15009df28a3724719f6990d5adc5b13bf"
+    }
+  },
+  "patchSha256": "2e6f08f5ea3ba5c15cc41a59736e553ff7556273e9c5c4392818b2bb08803526"
+}

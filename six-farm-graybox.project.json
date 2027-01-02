@@ -5,7 +5,8 @@
     "Workspace": {
       "$className": "Workspace",
       "$properties": {
-        "StreamingEnabled": true
+        "StreamingEnabled": true,
+        "StreamingIntegrityMode": "MinimumRadiusPause"
       },
       "SixFarmGraybox": {
         "$path": "dist/six-farm-graybox-input/SixFarmGraybox.rbxm"
@@ -22,6 +23,27 @@
         "PrioritizeLightingQuality": true,
         "GlobalShadows": false,
         "Brightness": 2.7
+      }
+    },
+    "Players": {
+      "$className": "Players",
+      "$properties": {
+        "CharacterAutoLoads": false
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "FountainArrival": {
+        "$path": "dist/six-farm-graybox-runtime/FountainArrival.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "FountainReadiness": {
+          "$path": "dist/six-farm-graybox-runtime/FountainReadiness.client.luau"
+        }
       }
     }
   }

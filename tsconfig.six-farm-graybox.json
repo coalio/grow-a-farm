@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src/review/fountain-spawn-ring",
+    "outDir": "dist/six-farm-graybox-runtime",
+    "tsBuildInfoFile": "dist/six-farm-graybox-runtime/tsconfig.tsbuildinfo"
+  },
+  "include": ["src/review/fountain-spawn-ring/*.ts"]
+}
