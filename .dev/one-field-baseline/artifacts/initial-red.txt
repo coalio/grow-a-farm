@@ -1,0 +1,5 @@
+./tests/studio/test-sample:35: route sampler must subscribe to PreRender once; observed 0 PreRender and 1 Heartbeat subscriptions
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/studio/test-sample', Line 35
+[Stack End]

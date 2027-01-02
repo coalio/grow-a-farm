@@ -34,6 +34,6 @@ Run `npm run build:fixture` and open `dist/farm-multi.rbxl` separately. The [fix
 
 ### Comparing runs
 
-Use the same route, camera, viewport, graphics setting and network for each revision. Start fresh for each run. Harvest reports PreRender p50, p95 and p99 in milliseconds, primary-field patches and scene geometry. Run [sample](studio/sample.luau) at rest in the chosen client or server context for three seconds of Heartbeat intervals and a snapshot of memory, instances and network traffic. Studio totals include editor overhead.
+Use the [one-field baseline protocol](studio/BASELINE.md) for client render callback diagnostics across complete laps, including settle and regrowth. Harvest still reports timing and scene geometry for its standalone correctness check. Run that check in a separate fresh session from the baseline. The baseline guide includes an offline log clipping model and a separate live cancellation proof. Keep the probe out of the completed ON and OFF controls, and verify each export against its own client disk range.
 
 Repeat the walk on phone and tablet presets. Check gate and marker visibility around the thumbstick, the carry count when turning and the stored count after deposit. Scripted movement, local detach and desktop timing leave real touch, memory-driven streaming, poor connections and sustained device performance for [device validation](../ARCHITECTURE.md#8-profiling-testing-and-release-verification).

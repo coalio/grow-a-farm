@@ -1,0 +1,12 @@
+./tests/studio/test-bundle:128: ordinary LocalScript must subscribe before the first route wait; state=error
+[string "OneFieldBaseline"]:282: The current thread cannot read 'FrameNumber' (lacking capability InternalTest)
+./tests/studio/test-bundle:69 function __index
+[string "OneFieldBaseline"]:282 function run
+[string "OneFieldBaseline"]:365
+./tests/studio/test-bundle:24 function fire
+./tests/studio/test-bundle:111 function Fire
+[truncated local path]
+[Stack Begin]
+    Script '[C]' - function 'assert'
+    Script './tests/studio/test-bundle', Line 128
+[Stack End]

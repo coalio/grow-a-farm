@@ -1,0 +1,127 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/one-field-baseline/artifacts/export-0101-0415-validation.md": {
+      "bytes": 5400,
+      "mode": "0o644",
+      "sha256": "6312ef71c3efcf9587a7dd093fdf1ec7daee014ebbdee5bea346f69b25c47b30"
+    },
+    ".dev/one-field-baseline/artifacts/initial-red.txt": {
+      "bytes": 310,
+      "mode": "0o644",
+      "sha256": "b391eb77768baedbb3c14136343466439c6370812135d2c66e7dd17682116709"
+    },
+    ".dev/one-field-baseline/artifacts/repair-0101-0300-initial-red.txt": {
+      "bytes": 726,
+      "mode": "0o644",
+      "sha256": "1d7c52c4d51a938f63763701c76fc29b1b984e161ad996a638e32e589647f6fd"
+    },
+    ".dev/one-field-baseline/artifacts/repair-0101-0300-validation.md": {
+      "bytes": 7808,
+      "mode": "0o644",
+      "sha256": "f8cf1437f970120e1cfc61d80bf730914ec2a4e86f1f16af478306760a0e3b98"
+    },
+    ".dev/one-field-baseline/artifacts/validation.md": {
+      "bytes": 3977,
+      "mode": "0o644",
+      "sha256": "4c6e7d234469bdcbac5c686cdc61066f13fd34c38ae5fd1c62e8cf670e99619b"
+    },
+    ".dev/one-field-baseline/summary.md": {
+      "bytes": 15671,
+      "mode": "0o644",
+      "sha256": "da90d9cefe86940c5959035a45612485dc18d0417c82f09b636eb92165e68d43"
+    },
+    "tests/README.md": {
+      "bytes": 4567,
+      "mode": "0o644",
+      "sha256": "b9e1d85748f82880690d86d3cacde8eda3dcd33745c889ba51e8a7aef8c7bc71"
+    },
+    "tests/check-place.luau": {
+      "bytes": 1544,
+      "mode": "0o644",
+      "sha256": "928a2b51496d68a21484ea7cb3015bc912bbdcdd1bc7d139dbc61fdbc8663a62"
+    },
+    "tests/studio/BASELINE.md": {
+      "bytes": 17194,
+      "mode": "0o644",
+      "sha256": "6dac15a47c1459c581a737e6d9911f0aac71c57dbdb86a1eafadf3d0507aa16f"
+    },
+    "tests/studio/abort-proof.client.luau": {
+      "bytes": 4920,
+      "mode": "0o644",
+      "sha256": "4fbb350a40789ee1720e7ac3d36cbfca179d6f6ff9aa8c8aea8391556883fde1"
+    },
+    "tests/studio/analyze.mjs": {
+      "bytes": 18031,
+      "mode": "0o644",
+      "sha256": "9da3bccf61fcab9c9f20d0bd6434a329379bef48a5da15ff08fd1a4a2702b9bc"
+    },
+    "tests/studio/baseline.client.luau": {
+      "bytes": 11502,
+      "mode": "0o644",
+      "sha256": "7d7a56e462827676aa2946a2e6c4bc6bab299f40e510a9457da35c060bb4cd40"
+    },
+    "tests/studio/bundle.mjs": {
+      "bytes": 1261,
+      "mode": "0o644",
+      "sha256": "f41fbe141a5e2d05f0815125995f524dec02c43a7c04c6791b9ba6fb2033b1a0"
+    },
+    "tests/studio/check-bundle.luau": {
+      "bytes": 364,
+      "mode": "0o644",
+      "sha256": "cd37d1b75e9ee41dd6b30ff487f3dcf4d156f9e48d1ffeb19676058d1b0e3bf2"
+    },
+    "tests/studio/export.luau": {
+      "bytes": 3433,
+      "mode": "0o644",
+      "sha256": "8d1739f1a284b41aaa6350cfc340ca4b4bae70f68ccf7720f1f401375270aa38"
+    },
+    "tests/studio/long-interval-seconds.txt": {
+      "bytes": 9,
+      "mode": "0o644",
+      "sha256": "08e7aa6f3b4bab6bd3329636c0c408b75862c0fffddbfe8f68f66c200f3a72eb"
+    },
+    "tests/studio/route.luau": {
+      "bytes": 3128,
+      "mode": "0o644",
+      "sha256": "411eaeb78f91f5cd288f49b5083d769eda08271c3155f84c8c30afad241b64af"
+    },
+    "tests/studio/sample.luau": {
+      "bytes": 4856,
+      "mode": "0o644",
+      "sha256": "1e36ca8bddadaa8ab00498a8a95fa2bedb60cf7dc56b31240bef73ae4ad1f31a"
+    },
+    "tests/studio/test-analyze.mjs": {
+      "bytes": 7007,
+      "mode": "0o644",
+      "sha256": "db2e7f15a80475279fd60f26fc0254b81897c7c86a306c01cc0750dd82190b84"
+    },
+    "tests/studio/test-bundle.luau": {
+      "bytes": 19168,
+      "mode": "0o644",
+      "sha256": "bbcad4ced595aab0be8d29965bc7585188f03f4711d61a5ea6a010ba7bd8e862"
+    },
+    "tests/studio/test-export-widths.luau": {
+      "bytes": 1885,
+      "mode": "0o644",
+      "sha256": "b289311cdc60f5ea9c8fa3e1a9c6308d2cd982e831bfd878b23f3c1b958f8527"
+    },
+    "tests/studio/test-export.mjs": {
+      "bytes": 5060,
+      "mode": "0o644",
+      "sha256": "bbd0f1e323073ae589aa3ea4056aa14041129c59f3ce52bc218c71b4d7e65108"
+    },
+    "tests/studio/test-route.luau": {
+      "bytes": 4412,
+      "mode": "0o644",
+      "sha256": "8077852d2bb60f1e866f61931058a5691bb56941b3a328b37c18820b172ef98b"
+    },
+    "tests/studio/test-sample.luau": {
+      "bytes": 3099,
+      "mode": "0o644",
+      "sha256": "c7ba8680b3370790fceed1169281f26feb3241ed7df5546644138bb494785ddf"
+    }
+  },
+  "patchSha256": "742e14a0f394f00907a6e83ef6fec089156b2d697b8d73991c4220c2317d1221"
+}

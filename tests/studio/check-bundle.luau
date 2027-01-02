@@ -1,0 +1,7 @@
+local fs = require("@lune/fs")
+local luau = require("@lune/luau")
+local process = require("@lune/process")
+local source = fs.readFile(assert(process.args[1], "bundled LocalScript path required"))
+luau.compile(source)
+assert(not source:find("require(", 1, true), "bundle must be self-contained")
+print("PASS standalone Studio bundle compiles without disk modules")
