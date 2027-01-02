@@ -1,0 +1,188 @@
+{
+  "buildValidationLog": {
+    "bytes": 18456,
+    "path": ".dev/graybox-route-sweeps/artifacts/validation-0101-1909.log",
+    "sha256": "712bb479836e90129cdc63c29f686a64718a46b73f11e8cc97a32e1bc61c95ca"
+  },
+  "cleanCases": 951,
+  "cleanObserved": {
+    "blocked": 56,
+    "clear": 895
+  },
+  "freshApply": {
+    "bytes": 1319,
+    "path": ".dev/graybox-route-sweeps/artifacts/fresh-apply-0101-1909.json",
+    "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+  },
+  "freshPlotRecoveryPhases": 30,
+  "freshSeedRecoveryMotions": 4,
+  "junctionsReusingTwoAlreadySweptTurns": {
+    "1 Birch": {
+      "after": 63,
+      "before": 65
+    },
+    "2 Bramble": {
+      "after": 63,
+      "before": 65
+    },
+    "3 Pine": {
+      "after": 63,
+      "before": 65
+    },
+    "4 Aspen": {
+      "after": 63,
+      "before": 65
+    },
+    "5 Stone": {
+      "after": 63,
+      "before": 65
+    },
+    "6 Willow": {
+      "after": 63,
+      "before": 65
+    }
+  },
+  "networkAndConnectivityIdentical": true,
+  "nominalPLEdges": 72,
+  "originalCenteredWitnessesIdentical": 12,
+  "plotRowsComparedAgainst1742OutsideS": 845,
+  "scenarios": {
+    "accepted": {
+      "byteIdentical": true,
+      "diagnosticFailures": 0,
+      "exits": [
+        0,
+        0
+      ],
+      "runA": {
+        "bytes": 478063,
+        "path": "dist/coa53-accepted-a-0101-1909.json",
+        "sha256": "d81dae3da09081caad19b19754ea0f9b05389f0f93645c4e685549e1b5ebf5e3"
+      },
+      "runB": {
+        "bytes": 478063,
+        "path": "dist/coa53-accepted-b-0101-1909.json",
+        "sha256": "d81dae3da09081caad19b19754ea0f9b05389f0f93645c4e685549e1b5ebf5e3"
+      },
+      "stored": ".dev/graybox-route-sweeps/artifacts/clean-0101-1909.json"
+    },
+    "centered": {
+      "byteIdentical": true,
+      "diagnosticFailures": 12,
+      "exits": [
+        1,
+        1
+      ],
+      "runA": {
+        "bytes": 10155,
+        "path": "dist/coa53-centered-a-0101-1909.json",
+        "sha256": "8bdc482ce57d771dc3cfc4fa2fadb6baf5332ee0a118919ed8b3380dc02fd4ed"
+      },
+      "runB": {
+        "bytes": 10155,
+        "path": "dist/coa53-centered-b-0101-1909.json",
+        "sha256": "8bdc482ce57d771dc3cfc4fa2fadb6baf5332ee0a118919ed8b3380dc02fd4ed"
+      },
+      "stored": ".dev/graybox-route-sweeps/artifacts/centered-0101-1909.json"
+    },
+    "seeded": {
+      "byteIdentical": true,
+      "diagnosticFailures": 1,
+      "exits": [
+        1,
+        1
+      ],
+      "runA": {
+        "bytes": 2042,
+        "path": "dist/coa53-seeded-a-0101-1909.json",
+        "sha256": "7946d43e3e3f66aa519d77408b5e4ad2dbd5d4f7a76ed1c765bfadbbd6f15e71"
+      },
+      "runB": {
+        "bytes": 2042,
+        "path": "dist/coa53-seeded-b-0101-1909.json",
+        "sha256": "7946d43e3e3f66aa519d77408b5e4ad2dbd5d4f7a76ed1c765bfadbbd6f15e71"
+      },
+      "stored": ".dev/graybox-route-sweeps/artifacts/seeded-0101-1909.json"
+    },
+    "unsafe-turn": {
+      "byteIdentical": true,
+      "diagnosticFailures": 6,
+      "exits": [
+        1,
+        1
+      ],
+      "runA": {
+        "bytes": 14436,
+        "path": "dist/coa53-unsafe-turn-a-0101-1909.json",
+        "sha256": "af78865ee1f9aad6468acafe9448f3b316c182fa810dce4e68a50abe49e4dd3f"
+      },
+      "runB": {
+        "bytes": 14436,
+        "path": "dist/coa53-unsafe-turn-b-0101-1909.json",
+        "sha256": "af78865ee1f9aad6468acafe9448f3b316c182fa810dce4e68a50abe49e4dd3f"
+      },
+      "stored": ".dev/graybox-route-sweeps/artifacts/unsafe-turn-0101-1909.json"
+    }
+  },
+  "sceneDigests": {
+    "finalWheat": {
+      "bytes": 108028,
+      "luaSourceContainers": 64,
+      "path": "dist/grow-a-farm.rbxl",
+      "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+    },
+    "graybox": {
+      "bytes": 242977,
+      "luaSourceContainers": 0,
+      "path": "dist/six-farm-graybox.rbxl",
+      "sha256": "2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43"
+    },
+    "rawWheat": {
+      "bytes": 108028,
+      "luaSourceContainers": 64,
+      "path": "dist/raw/grow-a-farm.rbxl",
+      "sha256": "96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258"
+    }
+  },
+  "transferMargins": {
+    "1 Birch": {
+      "nearRail": 0.54998779296875,
+      "outward": 0.54998779296875,
+      "rail": "Workspace.SixFarmGraybox.Plots.1 Birch.Fences.FieldRail-4",
+      "return": 0.54998779296875
+    },
+    "2 Bramble": {
+      "nearRail": 0.550018310546875,
+      "outward": 0.550018310546875,
+      "rail": "Workspace.SixFarmGraybox.Plots.2 Bramble.Fences.FieldRail-4",
+      "return": 0.550018310546875
+    },
+    "3 Pine": {
+      "nearRail": 0.54998779296875,
+      "outward": 0.54998779296875,
+      "rail": "Workspace.SixFarmGraybox.Plots.3 Pine.Fences.FieldRail-4",
+      "return": 0.54998779296875
+    },
+    "4 Aspen": {
+      "nearRail": 0.54998779296875,
+      "outward": 0.54998779296875,
+      "rail": "Workspace.SixFarmGraybox.Plots.4 Aspen.Fences.FieldRail-4",
+      "return": 0.54998779296875
+    },
+    "5 Stone": {
+      "nearRail": 0.550018310546875,
+      "outward": 0.550018310546875,
+      "rail": "Workspace.SixFarmGraybox.Plots.5 Stone.Fences.FieldRail-4",
+      "return": 0.550018310546875
+    },
+    "6 Willow": {
+      "nearRail": 0.54998779296875,
+      "outward": 0.54998779296875,
+      "rail": "Workspace.SixFarmGraybox.Plots.6 Willow.Fences.FieldRail-4",
+      "return": 0.54998779296875
+    }
+  },
+  "unexpected": 0,
+  "willowPostTrimStraight": 11.843145750507574,
+  "willowSeedWitnessIdentical": true
+}

@@ -1,0 +1,108 @@
+{
+  "bypass": {
+    "comparatorExecutions": 1,
+    "failedMotions": 0,
+    "motion": 1,
+    "motions": 1,
+    "required": "clear",
+    "signedMargin": 1.0,
+    "status": "clear"
+  },
+  "clean": {
+    "comparatorExecutions": 4,
+    "failedMotions": 0,
+    "motion": 1,
+    "motions": 4,
+    "required": "clear",
+    "signedMargin": 1.0,
+    "status": "clear"
+  },
+  "diagnosticFailures": 1,
+  "mode": "seeded",
+  "phase": "exit:forward",
+  "placementSha256": "be9952a5abc4e008bd4fec3be1baf603504d47e59b0df30b9f9acbe98e157793",
+  "plot": "6 Willow",
+  "recovered": {
+    "comparatorExecutions": 4,
+    "failedMotions": 0,
+    "motion": 1,
+    "motions": 4,
+    "required": "clear",
+    "signedMargin": 1.0,
+    "status": "clear"
+  },
+  "red": {
+    "comparatorExecutions": 4,
+    "failedMotions": 1,
+    "fraction": 0.38897198962931745,
+    "headingXZ": [
+      -0.707107,
+      0.707107
+    ],
+    "interval": [
+      0.0,
+      0.5
+    ],
+    "motion": 3,
+    "motionEndXZ": [
+      97.171573,
+      453.328427
+    ],
+    "motionStartXZ": [
+      107.828427,
+      442.671573
+    ],
+    "motions": 4,
+    "positionXZ": [
+      103.683209,
+      446.816791
+    ],
+    "required": "clear",
+    "signedMargin": -1.5359611748463067,
+    "source": "Workspace.SixFarmGraybox.COA53SeedWillowParkingMerge",
+    "sourceY": [
+      -0.25,
+      5.75
+    ],
+    "status": "blocked"
+  },
+  "role": "car",
+  "roleProxies": {
+    "avatar": {
+      "diameter": 3.0,
+      "height": 8
+    },
+    "car": {
+      "height": 6,
+      "length": 5.5,
+      "width": 4
+    },
+    "loadedStock": {
+      "height": 8,
+      "length": 4,
+      "width": 4
+    },
+    "shopper": {
+      "diameter": 3.0,
+      "height": 8
+    },
+    "truck": {
+      "height": 8,
+      "length": 6.5,
+      "width": 4.5
+    }
+  },
+  "sceneSha256": "2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43",
+  "seedBoundsXZ": [
+    103.21875,
+    103.28125,
+    447.9375,
+    448.0625
+  ],
+  "seedY": [
+    -0.25,
+    5.75
+  ],
+  "solidCount": 10056,
+  "toleranceStuds": 0.003
+}

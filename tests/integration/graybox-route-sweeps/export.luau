@@ -22,6 +22,14 @@ local function mark(part)
     return {position = vector(part.CFrame.Position), look = vector(part.CFrame.LookVector), size = vector(part.Size)}
 end
 
+local function fenceTransform(part)
+    assert(part:IsA("BasePart"), part:GetFullName())
+    local frame = part.CFrame
+    return {name = part:GetFullName(), position = vector(frame.Position), size = vector(part.Size),
+        right = vector(frame.RightVector), up = vector(frame.UpVector), look = vector(frame.LookVector),
+        canCollide = part.CanCollide}
+end
+
 local seed
 if args[2] then
     local spec = serde.decode("json", args[2])
@@ -88,7 +96,7 @@ for _, plot in world.Plots:GetChildren() do
     local row = {
         id = id, name = plot.Name, pivot = vector(frame.Position),
         right = vector(frame.RightVector), inward = vector(frame.LookVector),
-        up = vector(frame.UpVector), marks = {}, paths = {}, sites = {},
+        up = vector(frame.UpVector), marks = {}, paths = {}, sites = {}, fences = {},
     }
     for _, part in plot.Marks:GetChildren() do
         row.marks[part.Name] = row.marks[part.Name] or {}
@@ -109,6 +117,15 @@ for _, plot in world.Plots:GetChildren() do
         end
         row.sites[site.Name] = siteMarks
     end
+    for _, part in plot.Fences:GetChildren() do
+        table.insert(row.fences, fenceTransform(part))
+    end
+    table.sort(row.fences, function(a, b)
+        if a.name ~= b.name then return a.name < b.name end
+        if a.position[2] ~= b.position[2] then return a.position[2] < b.position[2] end
+        if a.position[1] ~= b.position[1] then return a.position[1] < b.position[1] end
+        return a.position[3] < b.position[3]
+    end)
     table.insert(figures, row)
 end
 

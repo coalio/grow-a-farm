@@ -1,0 +1,624 @@
+{
+  "diagnosticFailures": 6,
+  "mode": "unsafe-turn",
+  "placementSha256": "be9952a5abc4e008bd4fec3be1baf603504d47e59b0df30b9f9acbe98e157793",
+  "plots": {
+    "1 Birch": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -248.5,
+            -302.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.1 Birch.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -0.0,
+            -1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -248.5,
+            -302.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.1 Birch.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          -0.707107,
+          -0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          -248.5,
+          -302.5
+        ],
+        "motionStartXZ": [
+          -248.5,
+          -302.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          -248.5,
+          -302.5
+        ],
+        "positionXZ": [
+          -248.5,
+          -302.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27843933177746294,
+        "source": "Workspace.SixFarmGraybox.Plots.1 Birch.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    },
+    "2 Bramble": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -268.5,
+            27.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.550018310546875,
+          "source": "Workspace.SixFarmGraybox.Plots.2 Bramble.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -0.0,
+            -1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -268.5,
+            27.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.550018310546875,
+          "source": "Workspace.SixFarmGraybox.Plots.2 Bramble.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          -0.707107,
+          -0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          -268.5,
+          27.5
+        ],
+        "motionStartXZ": [
+          -268.5,
+          27.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          -268.5,
+          27.5
+        ],
+        "positionXZ": [
+          -268.5,
+          27.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27840881419933794,
+        "source": "Workspace.SixFarmGraybox.Plots.2 Bramble.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    },
+    "3 Pine": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -248.5,
+            349.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.3 Pine.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            -0.0,
+            -1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            -248.5,
+            349.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.3 Pine.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          -0.707107,
+          -0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          -248.5,
+          349.5
+        ],
+        "motionStartXZ": [
+          -248.5,
+          349.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          -248.5,
+          349.5
+        ],
+        "positionXZ": [
+          -248.5,
+          349.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27843933177746294,
+        "source": "Workspace.SixFarmGraybox.Plots.3 Pine.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    },
+    "4 Aspen": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            248.5,
+            -357.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.4 Aspen.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            0.0,
+            1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            248.5,
+            -357.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.4 Aspen.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          0.707107,
+          0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          248.5,
+          -357.5
+        ],
+        "motionStartXZ": [
+          248.5,
+          -357.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          248.5,
+          -357.5
+        ],
+        "positionXZ": [
+          248.5,
+          -357.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27843933177746294,
+        "source": "Workspace.SixFarmGraybox.Plots.4 Aspen.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    },
+    "5 Stone": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            268.5,
+            -27.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.550018310546875,
+          "source": "Workspace.SixFarmGraybox.Plots.5 Stone.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            0.0,
+            1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            268.5,
+            -27.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.550018310546875,
+          "source": "Workspace.SixFarmGraybox.Plots.5 Stone.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          0.707107,
+          0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          268.5,
+          -27.5
+        ],
+        "motionStartXZ": [
+          268.5,
+          -27.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          268.5,
+          -27.5
+        ],
+        "positionXZ": [
+          268.5,
+          -27.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27840881419933794,
+        "source": "Workspace.SixFarmGraybox.Plots.5 Stone.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    },
+    "6 Willow": {
+      "endpoints": [
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            1.0,
+            0.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            248.5,
+            310.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.6 Willow.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        },
+        {
+          "comparatorExecutions": 1,
+          "failedMotions": 0,
+          "fraction": 0.5,
+          "headingXZ": [
+            0.0,
+            1.0
+          ],
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "motion": 1,
+          "motions": 1,
+          "positionXZ": [
+            248.5,
+            310.5
+          ],
+          "required": "clear",
+          "signedMargin": 0.54998779296875,
+          "source": "Workspace.SixFarmGraybox.Plots.6 Willow.Fences.FieldRail-4",
+          "sourceY": [
+            1.600006103515625,
+            2.040008544921875
+          ],
+          "status": "clear"
+        }
+      ],
+      "swept": {
+        "comparatorExecutions": 1,
+        "failedMotions": 1,
+        "fraction": 0.5,
+        "headingXZ": [
+          0.707107,
+          0.707107
+        ],
+        "interval": [
+          0.4888888888888889,
+          0.5111111111111111
+        ],
+        "motion": 1,
+        "motionEndXZ": [
+          248.5,
+          310.5
+        ],
+        "motionStartXZ": [
+          248.5,
+          310.5
+        ],
+        "motions": 1,
+        "pivotXZ": [
+          248.5,
+          310.5
+        ],
+        "positionXZ": [
+          248.5,
+          310.5
+        ],
+        "required": "clear",
+        "signedMargin": -0.27843933177746294,
+        "source": "Workspace.SixFarmGraybox.Plots.6 Willow.Fences.FieldRail-4",
+        "sourceY": [
+          1.600006103515625,
+          2.040008544921875
+        ],
+        "status": "blocked",
+        "sweepDegrees": 90.0
+      }
+    }
+  },
+  "reason": "Rotation at the handoff hits the wheat rail between clear endpoint poses",
+  "roleProxies": {
+    "avatar": {
+      "diameter": 3.0,
+      "height": 8
+    },
+    "car": {
+      "height": 6,
+      "length": 5.5,
+      "width": 4
+    },
+    "loadedStock": {
+      "height": 8,
+      "length": 4,
+      "width": 4
+    },
+    "shopper": {
+      "diameter": 3.0,
+      "height": 8
+    },
+    "truck": {
+      "height": 8,
+      "length": 6.5,
+      "width": 4.5
+    }
+  },
+  "sceneSha256": "2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43",
+  "solidCount": 10056,
+  "toleranceStuds": 0.003
+}

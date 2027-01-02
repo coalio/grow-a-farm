@@ -1,89 +1,88 @@
-# COA-53 graybox route sweeps
+# COA-53 offline S transfer · run 0101-1909
 
-> **Checkpoint:** Original failing control: loaded movement crossed FieldRail-4. This is not the final stock transfer test.
+> **Checkpoint:** Accepted offline for the original COA-31 scene only. The loaded front touches S, then reverses before turning. 895 clear and 56 expected negatives. Independent review passed; parent reporting failed and project acceptance was separate. Repeat on the corrected fences before timing.
 
 ## Historical implementation record
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
 
-## Objective and scope
+## Scope and provenance
 
-Add a standalone, deterministic offline check of role clearance and traffic recovery on the frozen COA-31 six-farm place. Implementation and evidence are local to `tests/integration/graybox-route-sweeps/` and this task record. The worktree is `test/graybox-route-sweeps` at `a8e44170a113209b171bf9a671cce4633a3fd189`. The controller admission file was visible before writes or builds and recorded fingerprint `422d1bd31b98f2f88e221764a685260fdcc0f37161329d42a04077cea94fcfb4`. The read-only [frozen input check](artifacts/frozen-inputs.log) matched the 196 COA-31 inventory files by length, SHA-256 and mode, including all 91 inherited changes. The index has no staged paths.
+This continuation implements the COA-40, COA-30 and COA-52 service transfer contract in `tests/integration/graybox-route-sweeps/`. S is the wheat handoff face on each plot. The south circulation link is a separate route. The loaded proxy remains 4 studs wide, 4 studs long and 8 studs high. Production mounts, geometry, plot frames, route and apron bounds, and the strict collision and floor comparator retain the inherited contract. The only generic motion addition is a straight segment with an explicit body heading.
 
-Context was taken from the assigned COA-53 ownership and Library summary, COA-52's route directions and stops, COA-40's facility interfaces, the accepted stud schedule and COA-31's 1648 walk observations. Local references include [placement](../../world/six-farm-graybox/placement.json), the [operator guide](../../world/six-farm-graybox/README.md) and the [baseline graybox suite](../../tests/six-farm-graybox/check.luau). The existing production and graybox mounts are independent of the standalone test.
+[Materialization evidence](artifacts/materialization-0101-1909.json) binds the controller admission to this native root and turn. All 196 startup source paths and 91 dirty paths matched the ordered COA-4, corrected COA-5, COA-6 and accepted COA-31 inputs. The prior native gate pinned four unloaded threads and the prior PID was absent. The 1742 task-only patch was checked and applied once. All 213 resulting paths and all 108 dirty paths matched the prior inventory by path, size, SHA-256 and literal mode before the correction. The only mode reconciliation restored this checkout's owned single-link `fresh-apply.json` to 0600. The original file was a separate, byte-identical single-link file and retained its mode and ctime. The index matched before and after. Git reported nine whitespace warnings in frozen lines and the byte check verified they were retained. The combined patch was never applied.
 
-## Method and limits
+The frozen [accepted.json](artifacts/accepted.json) is the 1742 **red** run on the accepted scene. It had 877 clear cases, 50 expected blocks and 12 unexpected S blocks. Its [seeded.json](artifacts/seeded.json), other logs and [fresh apply report](artifacts/fresh-apply.json) are also historical. The earlier i=124.5 exploration had about 0.05 stud of rail clearance. Those artifacts retain their historical bytes, including in the original tree. The 0101-1909 filenames below identify newly executed checks.
 
-- [Lune extraction](../../tests/integration/graybox-route-sweeps/export.luau) accepts only the pinned graybox digest. It reads the actual collidable primitive transforms, actual plot frames, route and crossing marks, site ports and vehicle chevrons. Curves and local widths come from the pinned placement JSON and the test checks the serialized guide chords, marks and directions. The base scene has 10,056 collidable primitives.
-- [Route definitions](../../tests/integration/graybox-route-sweeps/routes.py) and the [runner](../../tests/integration/graybox-route-sweeps/run.py) cover six keyed plot frames and five roles. They exercise all six gate crossings in both directions, the complete I/O circuits and both N/S links in both directions, connections for all fountain slots and gates when either link closes, and separation of I/O when both close. They sweep site contacts, the loaded stock paths and junction pivots, visitor admission, queue, spill and exit, and the legal direction of the full C/T loops and P/L branches. For each bay the suite sweeps the actual + to − movement, occupancy at +, closure, failed merge, the hold at −, through bypass and a clean replay. Full through circuits allow a later retry in the same direction. Each direction, case and report key is required.
-- Avatar and shopper use a centered 3-stud-diameter, H8 envelope. The loaded stock envelope is a center-pivot 4-wide by 4-long, H8 box. The plan defines the 4-stud width and H8 limit. The fore-aft length and centered pose at S are explicit modeling assumptions. At the HQ and ST solid interfaces the leading face stops at the actual contact. Car and truck use centered tangent-heading boxes of 4 × 5.5 × 6 and 4.5 × 6.5 × 8 studs (width × length × height). Bay turns are 45° and use R4/R5 tangent pivots. P/L straight edges and rounded joins are swept at the exact nominal boundary, with a 0.00001-stud probe radius for a finite polygon. A contact within 0.003 stud is allowed. Both − and + marks represent successive positions of one vehicle.
-- [Geometry](../../tests/integration/graybox-route-sweeps/geometry.py) projects height-clipped convex collision solids and the actual wedge slopes. Upright cylinders use a circumscribed 128-gon, with excess below 0.0022 stud for the pinned scene radii. The 64-gon actor disk has less than 0.002 stud of excess. Each straight interval uses its exact convex translation hull, split at a maximum of 12 studs for spatial lookup. Curves and pivot turns use at most 2° initial intervals, the hull of the two oriented poses and a bound on vertex sagitta. A possible obstruction is refined down to 0.03125° when needed. A blocked turn needs an intersecting pose, otherwise an unresolved interval is a failure. Straight-interval overlap is solved continuously, with an actual pose sampled from the resulting overlap interval for the witness. A blocker can be thinner than the interval. The no-gap check subtracts collidable floor sections from each full interval envelope. The 0.003-stud tolerance covers serialized float placement and terrain seams. Signed margins are horizontal separating-axis distances or penetration at the witness pose. Positive distances are conservative and capped at 1 stud. Margins within the numeric tolerance are treated as contact and should not be interpreted as usable physical room.
-- Walk support uses the zero-grade envelope. Vehicle support uses the −0.25 foundation and treats the serialized crossing pieces reaching up to Y=0 as intended floor transitions. The swept headroom extends to the upper end of that elevation range on those tests. The baseline checks their grade profiles. No approved braking distance, approach speed, chassis overhang, ride-height or wheel step/grade threshold was available. The fixture proves centered envelope geometry and reserved-state bypasses under the modeled occupancy, without certifying suspension, navigation or rollout dynamics. The loaded stock return witnesses clearance in reverse along the path and does not require an in-place turn at a contact interface.
+## Transfer geometry and reservation
 
-## Accepted-scene result
+The [runner](../../tests/integration/graybox-route-sweeps/run.py) reconstructs the marked paths in each serialized frame. The [transfer model](../../tests/integration/graybox-route-sweeps/transfer.py) verifies that the `SeedStockStop` marking and the `WH.Stock1` world attribute meet at local (−39.5, 126). It subtracts the body's 2-stud depth projected along the measured inward heading to locate the pivot at (−39.5, 124). The body spans r=−41.5…−37.5 and i=122…126. Its leading face reaches S, and the rear stays at i=122. The serialized 7-by-7 apron spans r=−43…−36, i=119…126. Edge margins left/right/rear/front are 1.5/1.5/3/0 studs. The held footprint is checked for headroom, floor coverage and at least 0.50 stud of inward clearance to the actual near face of both rail tiers.
 
-The [keyed report](artifacts/accepted.json) is a diagnostic failure on the unchanged scene. It covers 939 cases, with 877 clear results and 62 blocked results. Fifty blocks are expected scenario controls. The twelve unexpected blocks are the six S loaded-stock approaches and their returns. The walking and vehicle cases, 72 nominal P/L edge cases, one-link loss and both-link negative connectivity controls complete with their expected results. The smallest signed nominal-edge result is −0.000697 stud, within the 0.003-stud contact tolerance.
+A single modeled reservation covers the approach, apron and reserved junction through withdrawal. Arrival follows the legal left spine past the branch connection, sweeps its heading into the branch, turns inward at (−39.5, 113), and advances to the handoff. The load holds there and reverses 11 studs with its face still pointed at S. It then sweeps the actual quarter-turn at the reserved junction and follows the marked branch through the explicit turn back onto the spine. The junction's serialized 8-square leaves at least 1.171573 studs per edge around the circle enclosing every loaded rotation. The occupied-junction control uses one occupying load and blocks inbound movement, which is deferred upstream. The scenario models admission and clearance, with no live reservation scheduler.
 
-### S stock stop
+World X,Z positions are in studs at modeled grade Y=0. Both direction columns are minima over the corresponding route, and the hold and the independently checked final straight and straight reverse yield the same minimum.
 
-At the serialized S stop, the modeled load reaches local i=128 with its center at `(r,i)=(-39.5,126)`. The near face of the collidable `Fences.FieldRail-4` is at about i=126.55. The indicated stop is outside the rail for a point probe. The centered loaded footprint overlaps the rail by about **1.450 studs**. The rail is specified at i=126.7 in [placement.json](../../world/six-farm-graybox/placement.json:35), with 0.30-stud thickness in [plots.luau](../../tools/build/six-farm-graybox/plots.luau:206). The coordinates below are the body-center witnesses on the modeled grade Y=0 and apply to both directions.
+| Plot | S contact and front | Body pivot | Rear | Reserved junction | Outward | Return |
+| --- | --- | --- | --- | --- | ---: | ---: |
+| 1 Birch | −250.5, −302.5 | −248.5, −302.5 | −246.5, −302.5 | −237.5, −302.5 | 0.549988 | 0.549988 |
+| 2 Bramble | −270.5, 27.5 | −268.5, 27.5 | −266.5, 27.5 | −257.5, 27.5 | 0.550018 | 0.550018 |
+| 3 Pine | −250.5, 349.5 | −248.5, 349.5 | −246.5, 349.5 | −237.5, 349.5 | 0.549988 | 0.549988 |
+| 4 Aspen | 250.5, −357.5 | 248.5, −357.5 | 246.5, −357.5 | 237.5, −357.5 | 0.549988 | 0.549988 |
+| 5 Stone | 270.5, −27.5 | 268.5, −27.5 | 266.5, −27.5 | 257.5, −27.5 | 0.550018 | 0.550018 |
+| 6 Willow | 250.5, 310.5 | 248.5, 310.5 | 246.5, 310.5 | 237.5, 310.5 | 0.549988 | 0.549988 |
 
-| Plot | World X, Z | Signed margin (studs) |
-| --- | --- | ---: |
-| 1 Birch | −250.5, −302.5 | −1.450012 |
-| 2 Bramble | −270.5, 27.5 | −1.449982 |
-| 3 Pine | −250.5, 349.5 | −1.450012 |
-| 4 Aspen | 250.5, −357.5 | −1.450012 |
-| 5 Stone | 270.5, −27.5 | −1.449982 |
-| 6 Willow | 250.5, 310.5 | −1.450012 |
+For the later fence recheck, [the clean report](artifacts/clean-0101-1909.json) has exact serialized `serviceTransfer.<plot>.fenceParts` paths, XYZ positions and sizes, right/up/look vectors and collision flags. The 22 objects per plot include all six `FieldPost-*` objects, ten `FieldRail-*` objects across two heights, two `GatePost` objects and four outer rails. The original subtree contains zero separate caps. The source for the accepted parts is [placement.json](../../world/six-farm-graybox/placement.json#L35) and [plots.luau](../../tools/build/six-farm-graybox/plots.luau#L189). Specifically, `FieldPost-4` at (−57.8, 126.7) and `FieldPost-5` at (−21.2, 126.7) bound S's two `FieldRail-4` parts, with nominal centers at Y=0.68 and 1.82. Use the exact XYZ and Y extents in the report to distinguish the duplicate names. The source and serialized identities establish the accepted-scene binding for comparison with a later fence build. The corrected COA-41 tree was outside this run.
 
-Use `plots.<name>.loadedStock.workers:12:outward` and `workers:12:return` in the accepted report. The 0.55-stud nominal forward space at S is derived from actual collision. Any centered symmetric load extending past that space has an overlap along the same route. Whether planned workers steer their center to that mark or use it as a handoff interface remains an open contract. A minimal center-stop correction for the modeled body is to move the center upstream by about 1.45 studs plus the required operating margin. The separate `proposedSStop` sweeps test i=124.5, 1.5 studs upstream, and leave about +0.050 studs on every plot in both directions. Keep a distinct handoff target if the mark is used as a face contact. The original trajectories and their acceptance criteria remain in the report.
+## Results
 
-### Willow and obstruction control
+| Check | Exit | Observed |
+| --- | ---: | --- |
+| [Focused pre-change transfer check](artifacts/transfer-red-0101-1909.log) | 1 | All 12 named subtests hit their plot's `FieldRail-4` using the frozen caller. |
+| [Clean scene](artifacts/clean-0101-1909.json) | 0 | 951 cases, 895 clear, 56 expected blocks, zero unexpected. |
+| [Centered-stop diagnostic](artifacts/centered-0101-1909.json) | 1 | Six plots in both directions, each at the original body-center contact shown above. The exact upper-rail witnesses have about −1.45 studs signed margin. |
+| [Unsafe handoff turn](artifacts/unsafe-turn-0101-1909.json) | 1 | At each corrected pivot both endpoint poses clear. The 45° intermediate pose penetrates the named rail by 0.2784 stud during the attempted 90° turn. |
+| [Thin seeded Willow obstruction](artifacts/seeded-0101-1909.json) | 1 | In-memory `COA53SeedWillowParkingMerge` at (103.25, 2.75, 448), size (0.0625, 6, 0.125), hits the departure diagonal at body XZ (103.683209, 446.816791), signed margin −1.535961. Clean, occupied bypass and recovery clear, with all four recovery motions recomputed. |
+| Focused geometry, recovery and transfer suites | 0 | 4 + 2 + 3 tests pass. |
+| Ordered npm tests, build and serialized place check | 0 | Dependency and lint checks, all 11 units, fresh apply and required production mounts pass. |
+| Graybox build and serialized checks | 0 | Ten deliberately mutated places are rejected. |
+| Production reopening, original place-audit, mixed geometry and test isolation | 0 | All pass on the same inputs. Raw/final wheat each have 64 Lua source containers and the graybox has zero. No sweep test was mounted. |
 
-Willow P has 11.84314575 studs of straight after its exit trim before the next C bend. The test sweeps that straight and the bend. The nominal 0.135-stud centered freight allowance at R5 is a plan calculation. The four fillets per bay have actual-scene envelope results and pivots in the report; the horizontal clearance calculation caps at +1 stud and does not measure steering tolerance.
+The clean scene exercises avatar, shopper, loaded stock, car and truck on both banks, the six gate crossings in both directions, the I/O circuits and independent N/S connectivity, the P/L bays, 72 nominal edge cases, full and closed bays, denied merges, bypass and retries, and 30 per-plot recovery phases with fresh comparator and floor checks. All 845 plot rows outside the former S cases match the historical verdicts and witnesses. Each junction aggregate reused two turns already swept on the corrected route, reducing its new comparisons from 65 to 63. The network and connectivity tables match exactly. Willow's gate mouth clears in both directions. The exit straight after Willow P's tangent trim measures 11.84314575 studs. The Willow Studio transient in the report is the 1742 suite's historical COA-31 observation.
 
-The [seeded report](artifacts/seeded.json) uses one collidable in-memory Part with exact center `(103.25,2.75,448)` and size `(.0625,6,.125)`. The real comparator identifies `COA53SeedWillowParkingMerge` on the departure diagonal at body center X=103.683209, Z=446.816791 and signed margin −1.535961 studs. The command exits 1. Its clean, occupied-bypass and recovered sweeps on the same accepted scene clear. The independent nominal-edge and path fixtures also exercise a thin off-center blocker between poses, a corner during rotation, a support gap and a wedge section.
+Two fresh runs of each of the four report modes match byte-for-byte. [Validation log](artifacts/validation-0101-1909.log) includes the commands and exits. The [verification record](artifacts/verification-0101-1909.json) records the counts, bitwise repeats and build digests. The first shell wrapper used zsh's read-only `status` variable and exited before testing. The corrected POSIX wrapper logged the real command exits. The RED wrapper's initial text-count pattern missed the witness line, so the log was checked with `rg -c 'FieldRail-4'`, which returned 12. The failed geometry assertions themselves are preserved.
 
-The offline Willow gate-mouth sweeps clear outward and on immediate return. The historical Iris 0101-1648 run observed root `(124.191,7.380,352.183)` after navigation at the outward gate, settled at `(124.210,1.867,352.050)`, then reached `(124.210,1.867,350.183)` with steering before crossing back. These are transient observations from the prior Studio session. Reproducing the event would require the pinned scene, natural Play join, the Willow far-landing default navigation target `(124.5,350)`, and grounded, height, steering and return observations. No engine reproduction or device run was done in COA-53.
+## Reproduce locally
 
-## Validation and reproduction
-
-Use the repository root. Node 24.14.1 and npm 11.11.0 resolve from the requested NVM directory. Rokit provides Lune 0.11.2, Rojo 7.8.1 and Wally 0.3.2 from `~/.rokit/bin`. The verified executables and checkout are owned by coal. Python is 3.10.12. There is no external Python dependency.
+Run from the task checkout root with the existing Node and Rokit directories on PATH. Recorded tool versions were Node 24.14.1, npm 11.11.0, Python 3.10.12, Lune 0.11.2 and Rojo 7.8.1. Choose unused output names on each reproduction.
 
 ```sh
 export PATH="$HOME/.nvm/versions/node/v24.14.1/bin:$HOME/.rokit/bin:$PATH"
 dir=tests/integration/graybox-route-sweeps
-python3 -B "$dir/geometry_test.py"
-python3 -B "$dir/recovery_test.py"
+revision="$(git rev-parse HEAD)"
 npm test
 npm run build
 npm run test:place
 sh tools/build/six-farm-graybox/build.sh
 lune run tests/six-farm-graybox/check.luau
-lune run tests/six-farm-graybox/production.luau "$(git rev-parse HEAD)"
-lune run tools/build/test-place-audit.luau dist/raw/grow-a-farm.rbxl dist/coa53-audit-repro "$(git rev-parse HEAD)"
-lune run tools/build/test-mixed-geometry.luau dist/grow-a-farm.rbxl dist/coa53-mixed-repro "$(git rev-parse HEAD)"
+lune run tests/six-farm-graybox/production.luau "$revision"
+lune run tools/build/test-place-audit.luau dist/raw/grow-a-farm.rbxl dist/coa53-audit-repro "$revision"
+lune run tools/build/test-mixed-geometry.luau dist/grow-a-farm.rbxl dist/coa53-mixed-repro "$revision"
 lune run "$dir/isolation.luau"
+python3 -B "$dir/geometry_test.py"
+python3 -B "$dir/recovery_test.py"
+python3 -B "$dir/transfer_test.py"
+for repetition in a b; do
+  for mode in accepted centered unsafe-turn seeded; do
+    python3 -B "$dir/run.py" "$mode" "dist/coa53-${mode}-repro-${repetition}.json"
+  done
+done
 sha256sum dist/raw/grow-a-farm.rbxl dist/grow-a-farm.rbxl dist/six-farm-graybox.rbxl
-python3 -B "$dir/run.py" accepted dist/coa53-accepted-repro.json
-python3 -B "$dir/run.py" seeded dist/coa53-seeded-repro.json
 ```
 
-Use unused `dist/` folders for the two standalone production regressions. Reports require a fresh JSON path in this task's artifact directory or a fresh `dist/coa53-*.json` path. The two report commands return 1 for a reported obstruction and 2 for a harness or input error. Reproduction is verified by the output case keys and named witnesses, not by exit 1 in isolation.
+The seeded and two S diagnostics return 1 for verified collisions. Exit 2 indicates an input or harness error. The protected alias, production output and existing report probes returned 2 as intended. The rebuilt graybox is `2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43`. Both raw and final wheat are `96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258`. The [fresh 1909 apply report](artifacts/fresh-apply-0101-1909.json) lists `no_candidates` and all six validation guards passed. The build produced a fresh report with the same bytes as the historical report.
 
-The [initial RED](artifacts/focused-red.log) exited 1 before the comparator existed. All four focused geometry checks pass after implementation. During development, the optional place-audit regression first exited 1 because required arguments were missing. It passed with the raw place, a fresh ignored output directory and revision. Extraction initially used Luau member access for the named Terrain folder and failed. Explicit child lookup fixed it. The first complete route runs exposed the angled freight arrow near the S-bend, an interior graph intersection and the coincident Bramble/Stone fork contacts. The harness now identifies the actual nearest directed lane pose, splits at line crossings and skips empty loop ranges for direct crossings. The final runs distinguish harness failures from reported geometry.
+## Performance and review boundary
 
-The [final validation log](artifacts/final-validation.log) records all commands and exits. The npm checks ran in order, with architecture lint and all 11 unit tests passing. Rojo assembly, the fresh apply, final production place checks, the graybox build and its ten rejection controls, and the production audit/mixed geometry regressions all exited 0. The [fresh production apply report](artifacts/fresh-apply.json) was republished by `npm run build` with result `no_candidates` and all six guard validations passing. Both wheat artifacts match `96a34a4b56b7cecfbdeb62501735ccc0703d8bbb1d4e13cd9c0a8abb0d181258`. The graybox matches `2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43`. The [standalone isolation check](../../tests/integration/graybox-route-sweeps/isolation.luau) reopens all three exact byte streams. It finds 64 source containers in each wheat place and zero in the graybox, with no sweep content. Both reported sweep runs reproduce byte for byte on the same inputs.
+These Python and Lune tests run offline. They add no mounted code, physics work, replication, streaming state, rendering or memory cost to phone, tablet, client or server play. The existing spatial lookup and convex interval envelopes bound checks to nearby geometry and catch a between-endpoints collision with the same center. Endpoint sampling would reduce offline cost while missing that collision. A higher-fidelity 3D engine sweep would add pitch, locomotion and ground response at the cost of a different validation environment. Actual worker pivot, loaded dimensions, steering, braking, traffic policy, streaming, Studio behavior and physical budget-phone and tablet performance remain unverified.
 
-## Independent review corrections
-
-The first native architecture review returned FAIL on four actionable findings. The [recovery RED](artifacts/recovery-red.log) confirmed the original clean → blocked → recovery sequence called the comparator twice instead of three times. Recovery of a queue, exit and retry admission now bypasses both the geometry result and floor-support caches. Reports count comparator executions for each phase. All 30 plot recovery phases and all four motions in the seeded recovery reran the comparator. The focused recovery test observes real comparator calls and matches clear → blocked → clear. Ordinary repeated geometry still uses the cache.
-
-The exact Willow obstruction descriptor now lives once in the scenario. The extractor accepts an optional Part specification and constructs it in memory. Vehicle crossing kinds and permitted Y bounds now live in the route suite, which supplies the transition predicate to the generic geometry comparator. The output guard rejects existing files, unchecked locations and aliases before scene extraction. The writer uses exclusive creation. Validation exercises a symlink to the graybox, the production path and an existing report and requires exit 2 for all three before rechecking the exact place bytes.
-
-## Performance and handoff
-
-The harness is offline and has no mounted runtime cost on budget phones or tablets. Spatial indexing and 12-stud straight chunks route comparisons to nearby solids. Compared with sampling only fixed poses, the convex sweeps use more offline CPU and cover obstacles between poses. A full 3D swept collision solver could model pitch, vehicle contact and terrain response at higher complexity and would still need engine and physical-device confirmation. This suite does not measure the Roblox client, server, replication, streamed transitions, rendering, sustained phone thermals, touch control or actual traffic. Mobile and engine qualification remain separate. Later measurements need a physical budget Android phone and a tablet with representative scene density, streaming, steering and movement conditions under architecture §§6–8.
-
-No geometry correction, Studio session or release action was performed. The S stop contract and any geometry/mark correction remain an owner decision. The required independent §9 review and fresh conclusion must be routed by native Stop on these exact bytes. This record is the implementation handoff and makes no gate claim.
+The local ignored handoff folder `dist/coa53-handoff-0101-1909/` contains the cumulative COA-53 task-only patch, a distinct combined reference patch and byte/mode inventory. Neither reference was applied. Independent architecture review must use the cumulative task delta for this root, this record, AGENTS.md, ARCHITECTURE §§6–9 and the actual test/build boundaries. Native Stop and the same-turn conclusion are required. The controller handles native audit evidence, monitoring and unload. No commit, publication or external handoff occurred in this checkout.

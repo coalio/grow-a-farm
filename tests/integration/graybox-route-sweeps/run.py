@@ -13,6 +13,7 @@ from routes import (BODIES, MARK_EPS, Plot, arrow_heading, close, connects, join
                     nearest_pose, split_line,
                     mark, park_scenario, point_key, reversed_route, route_graph, survey_loop, tangent_bay,
                     turn_between, xz)
+from transfer import MIN_RAIL_MARGIN, rail_name, transfer_evidence, transfer_route, unsafe_transfer_turn
 
 HERE = Path(__file__).resolve().parent
 GRAYBOX = "2931aa5453e34a98e4ace291fc378ffe0a9c2efddf704c6601f2b183b305cb43"
@@ -251,6 +252,30 @@ def trim_end(path, point, stop):
     return [*path[:-1], Line(last.start, last.end - last.at(0)[1] * stop)]
 
 
+def stock_transfer(suite, plot, workers):
+    body = BODIES["loadedStock"]
+    transfer = transfer_route(plot, workers)
+    evidence = transfer_evidence(suite, plot, transfer)
+    rows = {
+        "workers:12:outward": suite.phase(transfer.arrive, body),
+        "workers:12:return": suite.phase(transfer.withdraw, body),
+        "S:hold": suite.phase([transfer.hold], body),
+        "S:finalApproach": suite.phase(transfer.arrive[-1:], body, fresh=True),
+        "S:straightReverse": suite.phase(transfer.withdraw[:1], body, fresh=True),
+    }
+    if rows["S:hold"]["status"] == "clear" and evidence["nearRailMargin"] < MIN_RAIL_MARGIN:
+        rows["S:hold"].update(status="insufficientRailClearance", source=rail_name(plot),
+                              signedMargin=evidence["nearRailMargin"])
+    # The marked junction is one exclusive turning square. If it is already
+    # occupied, the straight ingress is denied and the probe defers upstream.
+    branch = transfer.branch
+    other = box("synthetic occupied S junction", branch.end, body.half_length,
+                body.half_width, 0, body.height, transfer.inward)
+    rows["S:occupiedJunction"] = suite.phase([branch], body, additions=(other,))
+    expect_block(rows["S:occupiedJunction"], other.name)
+    return rows, evidence
+
+
 def walk_plot(suite, plot, loops):
     report = {"avatar": {}, "shopper": {}, "loadedStock": {}}
     avatar, shopper, stock = (BODIES[role] for role in report)
@@ -307,16 +332,10 @@ def walk_plot(suite, plot, loops):
                     extension = trim_end(extension, finish, stock.half_length)
                 suite.reversible(report["loadedStock"], f"core:{site}:{port}", extension, stock)
     for j, path in enumerate(workers, 1):
-        suite.reversible(report["loadedStock"], f"workers:{j}", join_pivots(path), stock)
-    # Keep the accepted marked stop as a required case. This second witness
-    # exercises a possible center-stop marker change on the same colliders.
-    seed_stop = mark(plot.marks, "SeedStockStop")
-    close(seed_stop, plot.contact("WH", "Stock1"), "S stock stop")
-    seed_approach = workers[11][-1]
-    close(seed_approach.end, seed_stop, "S stem end")
-    heading = seed_approach.at(0)[1]
-    alternate = Line(seed_approach.start, seed_stop - 1.5 * heading)
-    suite.reversible(report["loadedStock"], "proposedSStop", [alternate], stock)
+        if j != 12:
+            suite.reversible(report["loadedStock"], f"workers:{j}", join_pivots(path), stock)
+    transfer_rows, transfer = stock_transfer(suite, plot, workers)
+    report["loadedStock"].update(transfer_rows)
     # Sweep loaded turns at every inter-path junction, using a stationary
     # centered pivot and excluding U-turns by the traverse-out-and-retrace rule.
     stock_lines = [step for path in workers for step in path]
@@ -357,7 +376,7 @@ def walk_plot(suite, plot, loops):
     report["shopper"]["fullQueue:forward"] = denied
     report["shopper"]["fullQueueBypass:forward"] = suite.phase(recover, shopper, additions=full_queue)
     report["shopper"]["reopenedQueue:forward"] = suite.phase(join_pivots(buyer), shopper, fresh=True)
-    return report
+    return report, transfer
 
 
 def expect_block(row, expected):
@@ -423,7 +442,8 @@ def check_cases(results, common, connectivity):
     walk = ({f"players:{i}" for i in range(1, 10)} | {"gate", "approach:1", "seed-walk:1"} |
             {f"core:{site}" for site in ("MI", "BA", "WH", "LV", "DA", "OR", "WS")})
     worker = ({f"workers:{i}" for i in range(1, 14)} |
-              {f"core:{site}:Stock1" for site in SITES if site != "WH"} | {"core:HQ:Stock2", "proposedSStop"})
+              {f"core:{site}:Stock1" for site in SITES if site != "WH"} | {"core:HQ:Stock2"})
+    transfer = {"S:hold", "S:finalApproach", "S:straightReverse", "S:occupiedJunction"}
     shopper = {"admit", "checkout", "exitToParking", "exitToGate", "closedAdmission", "closedDrain",
                "fullQueue", "fullQueueBypass", "reopenedQueue"}
     for plot, roles in results.items():
@@ -432,7 +452,8 @@ def check_cases(results, common, connectivity):
             "avatar": {f"{case}:{d}" for case in walk for d in ("outward", "return")},
             "shopper": {f"{case}:forward" for case in shopper} |
                        {f"{case}:{d}" for case in ("gate", "parkingSpur") for d in ("outward", "return")},
-            "loadedStock": {f"{case}:{d}" for case in worker for d in ("outward", "return")} | {"junctions:both"},
+            "loadedStock": ({f"{case}:{d}" for case in worker for d in ("outward", "return")}
+                            | {"junctions:both"} | transfer),
             "car": {f"{case}:forward" for case in vehicle | nominal} |
                    ({"WillowRejoin:forward"} if plot == "6 Willow" else set()),
             "truck": {f"{case}:forward" for case in vehicle | nominal},
@@ -466,10 +487,10 @@ def accepted(suite, data, plan, loops):
     common = public_network(suite, data, plan, loops)
     common["vehicles"] = {f"{code}:forward": suite.phase(join_pivots(loops[code], closed=True), BODIES[role], -.25, True)
                           for code, role in (("C", "car"), ("T", "truck"))}
-    results = {}
+    results, transfers = {}, {}
     for actual, expected in zip(data["plots"], plan["plots"]):
         plot = Plot(actual, expected, plan["template"])
-        rows = walk_plot(suite, plot, loops)
+        rows, transfers[actual["name"]] = walk_plot(suite, plot, loops)
         rows["car"] = run_bay(suite, plot, "C", loops["C"])
         rows["truck"] = run_bay(suite, plot, "T", loops["T"])
         results[actual["name"]] = rows
@@ -489,8 +510,48 @@ def accepted(suite, data, plan, loops):
                "afterSteeringRootXYZ": [124.210, 1.867, 350.183],
                "interpretation": "Historical navigation transient; no collision or clearance verdict."}
     return {"plots": results, "plotFrames": frames, "network": common, "connectivity": connectivity,
+            "serviceTransfer": transfers,
             "willowHistoricalStudio": history, "cases": len(flat), "observed": dict(Counter(row["status"] for _, row in flat)),
             "unexpected": failures}, bool(failures)
+
+
+def centered_stop(suite, data, plan, _loops):
+    """Re-run the historical center-at-S route as a separate failing diagnostic."""
+    failures = {}
+    for actual, expected in zip(data["plots"], plan["plots"]):
+        plot = Plot(actual, expected, plan["template"])
+        route = join_pivots(plot.marked_paths("workers")[11])
+        contact = plot.contact("WH", "Stock1")
+        close(route[-1].end, contact, "old centered S endpoint")
+        rows = failures[actual["name"]] = {}
+        suite.reversible(rows, "centeredS", route, BODIES["loadedStock"])
+        for row in rows.values():
+            assert row["status"] == "blocked" and row["source"] == rail_name(plot), row
+            assert row["signedMargin"] < -1.44 and row["positionXZ"] == coord(contact), row
+    return {"reason": "Old centered S load overlaps FieldRail-4",
+            "plots": failures, "diagnosticFailures": sum(map(len, failures.values()))}, True
+
+
+def unsafe_turn(suite, data, plan, _loops):
+    """Both stationary endpoints clear but an in-place handoff turn hits the rail."""
+    failures = {}
+    for actual, expected in zip(data["plots"], plan["plots"]):
+        plot = Plot(actual, expected, plan["template"])
+        transfer = transfer_route(plot, plot.marked_paths("workers"))
+        spin = unsafe_transfer_turn(transfer)
+        body = BODIES["loadedStock"]
+        endpoint_rows = []
+        for t in (0, 1):
+            point, heading = spin.at(t)
+            row = suite.phase([Turn(point, point, heading, 0)], body)
+            assert row["status"] == "clear" and row["signedMargin"] >= MIN_RAIL_MARGIN, row
+            endpoint_rows.append(row)
+        hit = suite.phase([spin], body)
+        assert hit["status"] == "blocked" and hit["source"] == rail_name(plot), hit
+        assert 0 < hit["fraction"] < 1, hit
+        failures[actual["name"]] = {"endpoints": endpoint_rows, "swept": hit}
+    return {"reason": "Rotation at the handoff hits the wheat rail between clear endpoint poses",
+            "plots": failures, "diagnosticFailures": len(failures)}, True
 
 
 def seeded(suite, data, plan, loops):
@@ -512,12 +573,13 @@ def seeded(suite, data, plan, loops):
     assert baseline == recovered and baseline["status"] == bypass["status"] == "clear", (baseline, bypass)
     return {"plot": "6 Willow", "role": "car", "phase": "exit:forward", "seedBoundsXZ": seed.rect,
             "seedY": [seed.ymin, seed.ymax], "clean": baseline, "red": red,
-            "bypass": bypass, "recovered": recovered}, True
+            "bypass": bypass, "recovered": recovered, "diagnosticFailures": 1}, True
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("accepted", "seeded"))
+    scenarios = {"accepted": accepted, "seeded": seeded, "centered": centered_stop, "unsafe-turn": unsafe_turn}
+    parser.add_argument("mode", choices=scenarios)
     parser.add_argument("output", type=Path)
     parser.add_argument("--scene", default="dist/six-farm-graybox.rbxl")
     args = parser.parse_args()
@@ -526,8 +588,7 @@ def main():
     data = load(args.scene, SEED if args.mode == "seeded" else None)
     suite = Suite(data)
     loops = {name: survey_loop(spec) for name, spec in plan["loops"].items()}
-    run = accepted if args.mode == "accepted" else seeded
-    report, failed = run(suite, data, plan, loops)
+    report, failed = scenarios[args.mode](suite, data, plan, loops)
     dimensions = {role: {"height": body.height, **({"diameter": 2 * body.radius} if isinstance(body, Disk)
                    else {"width": 2 * body.half_width, "length": 2 * body.half_length})}
                   for role, body in BODIES.items()}
@@ -535,7 +596,8 @@ def main():
                   solidCount=len(suite.scene.solids), toleranceStuds=EPS, roleProxies=dimensions)
     with destination.open("x", encoding="utf-8") as output:
         output.write(json.dumps(report, indent=2, sort_keys=True, allow_nan=False) + "\n")
-    print(f"{args.mode}: {len(report.get('unexpected', [])) if args.mode == 'accepted' else 1} sweep failures")
+    failures = report.get("diagnosticFailures", len(report.get("unexpected", [])))
+    print(f"{args.mode}: {failures} sweep failures")
     return int(failed)
 
 

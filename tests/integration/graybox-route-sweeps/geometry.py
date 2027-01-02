@@ -201,12 +201,15 @@ DISK_VERTICES = tuple(rotation(math.tau * j / 64) / math.cos(math.pi / 64) for j
 class Line:
     start: complex
     end: complex
+    heading: complex | None = None
 
     def at(self, t):
-        return self.start + t * (self.end - self.start), unit(self.end - self.start)
+        movement = self.end - self.start
+        heading = unit(movement) if self.heading is None else self.heading
+        return self.start + t * movement, heading
 
     def reverse(self):
-        return Line(self.end, self.start)
+        return Line(self.end, self.start, None if self.heading is None else -self.heading)
 
     def span(self, t0, t1, body):
         a, heading = self.at(t0)
