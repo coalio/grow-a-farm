@@ -34,7 +34,7 @@
     "ServerScriptService": {
       "$className": "ServerScriptService",
       "FountainArrival": {
-        "$path": "dist/six-farm-graybox-runtime/FountainArrival.server.luau"
+        "$path": "dist/six-farm-graybox-runtime/review/fountain-spawn-ring/FountainArrival.server.luau"
       }
     },
     "StarterPlayer": {
@@ -42,7 +42,13 @@
       "StarterPlayerScripts": {
         "$className": "StarterPlayerScripts",
         "FountainReadiness": {
-          "$path": "dist/six-farm-graybox-runtime/FountainReadiness.client.luau"
+          "$path": "dist/six-farm-graybox-runtime/review/fountain-spawn-ring/FountainReadiness.client.luau"
+        },
+        "FountainCamera": {
+          "$path": "dist/six-farm-graybox-runtime/review/fountain-spawn-ring/FountainCamera.client.luau",
+          "isometric-camera": {
+            "$path": "dist/six-farm-graybox-runtime/client/controllers/camera/isometric-camera.luau"
+          }
         }
       }
     }

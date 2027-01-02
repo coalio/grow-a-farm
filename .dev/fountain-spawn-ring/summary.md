@@ -1,10 +1,35 @@
-# COA-48 fountain arrivals
+# COA-48 fountain arrivals and isometric camera
 
-> **Checkpoint:** Intermediate offline correction. This predates the actual isometric camera binding. No multiplayer acceptance.
+> **Checkpoint:** Camera mounted in the review scene. Solo slot 0 keyboard exit and return were observed; not six-client or streaming proof.
 
 ## Historical implementation record
 
 The following describes the original local run, before Git integration. Paths are repository-relative. Consult the checkpoint above for current scope.
+
+## 0101-1847 camera integration
+
+The isolated six-farm review place now starts the real game camera for the player's full LocalScript lifetime. This turn runs in `.` on `feat/fountain-isometric-arrival` from `a8e44170a113209b171bf9a671cce4633a3fd189`. The controller admitted the native normal/default, xhigh root `[local run ID]`, turn `[local run ID]`.
+
+After the protected 196-file, 91-dirty-path startup, two prechecks and the check-only apply passed. The owner applied only the 12-path 1814 portable patch once without staging. The postcheck matched the full 205-file mode, size and hash inventory, exact 101-dirty-path scope, and the reverse apply check. The rebuilt 1814 place matched its pinned binary. Two tests against its reopened scripts then exited 1 before the camera or server edit. The place lacked the camera bootstrap. At the modeled factory boundary a usable root with no designated PrimaryPart exposed the missing publication guarantee.
+
+- [FountainCamera](../../src/review/fountain-spawn-ring/FountainCamera.client.ts) starts the bundled game controller once and registers its returned cleanup with `script.Destroying.Once`. The LocalScript lives in StarterPlayerScripts and has one child ModuleScript. It needs only Roblox's native `require`.
+- [The isolated compiler](../../tsconfig.six-farm-graybox.json) compiles the three review entries and [the original game camera](../../src/client/controllers/camera/isometric-camera.ts) directly from source with incremental compilation disabled. [The Rojo project](../../six-farm-graybox.project.json) mounts those individual outputs. There is no production client entry, framework runtime, or review transport in this place. The original camera source, default compiler exclusion and production Rojo mapping match their pins. The reopened ModuleScript Source precisely matches the isolated and freshly built standard camera outputs.
+- [FountainArrival](../../src/review/fountain-spawn-ring/FountainArrival.server.ts) sets the cloned character's own HumanoidRootPart as PrimaryPart after the existing pivot operation and before parenting or assigning the Player.Character. This makes the property explicit even if the avatar factory leaves it unset. Slot authority and safety checks stay server-side. The local readiness banner has no effect on placement or camera binding.
+- [The camera harness](../../tests/fountain-spawn-ring/camera.luau) executes the reopened bootstrap and module. All six slot anchors exercise current-root follow including horizontal travel, no target, stale old roots, and new roots arriving late. The view holds its last focus through a missing character or PrimaryPart. A dead or outgoing rig that is still the current character remains the current target until the reference changes. Camera replacement, absence, viewport changes, projection paths and destruction all pass. The harness observes one bind and one unbind. [The server harness](../../tests/fountain-spawn-ring/runtime.luau) checks the owned root at modeled publication. [The serialized check](../../tests/fountain-spawn-ring/place.luau) verifies the isolated mounts, world geometry, camera Source identity and both wheat places.
+
+[0101-1847 validation, commands, observed failures and hashes](artifacts/validation-0101-1847.md). Native Stop must route the entire recovered and camera delta for independent review and a same-turn conclusion.
+
+### Runtime and mobile evidence
+
+The modeled run observes a fixed diagonal view from +X/+Z at a 45° heading and a 35.26° downward tilt, at 96 studs from a focus with Y fixed at 3. At Camera priority + 1, the game module reads CurrentCamera and the current avatar's PrimaryPart once per frame. It writes the camera transform and focus when a camera exists. It requests orthographic diagonal size 64 when a camera becomes active and maintains the vertical perspective FOV by viewport aspect. The harness observed both an accepted request and perspective fallback when the setter rejected or ignored it. Actual engine projection, viewport, visibility, steering, and phase ordering require live client observation.
+
+The harness measured binding and unbinding counts, camera property writes on replacement and resize, and no writes after cleanup. It did not measure script time or engine rendering cost. Modeled steady-state camera work is O(1) per client per render step, at most one callback per client and six across six clients. It performs fixed property reads and small vector/CFrame operations with no per-frame scanning, connections, queries or network messages. The server adds one property assignment per published rig, with no new steady-state loop. The inherited geometry and streaming policy are preserved. Device-side costs could include the script and camera writes at 30 or 60 Hz, camera-dependent streaming/culling, and wider visibility or overdraw from the first camera framing. The rig reset and teardown checks cover modeled lifecycle. Memory retention, input responsiveness and engine camera contention still require live measurement.
+
+Reusing the render step tracks movement and replicated pose changes at render cadence. An event-driven cached target could reduce property reads but would add character and PrimaryPart subscriptions and still need frame-synchronous updates to avoid visible stepping. Skipping transform writes while the focus and camera are unchanged could help stationary clients if profiling identifies those writes as material. That requires correct invalidation on viewport and camera swaps and could permit interference from another writer. The existing bounded controller is the review build's choice pending paired budget-phone and tablet profiling. Measure matched baseline and candidate cold/warm join, frame p95/p99, camera CPU, peak/steady memory and network during six joins, resets and delayed recovery, then check against the architecture's join and frame budgets.
+
+Studio, actual avatar control and projection, live streaming/physics, and physical-device performance remain open. A later authorized operator guide and run must cover each of the six join, reset and delayed-recovery views, with avatar and exit visibility, actual projection and viewport, and normal keyboard and touch steering.
+
+## Recovered 0101-1814 record
 
 Recover and finish the six-slot join and respawn review place in `.` on `feat/fountain-spawn-ring-review`. Keep the wheat game byte-identical. The 0101-1814 native turn started at `a8e44170a113209b171bf9a671cce4633a3fd189` on normal/default service with xhigh effort. Amber owns the private handoff and separate engine and device checks.
 

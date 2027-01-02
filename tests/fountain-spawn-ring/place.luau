@@ -22,6 +22,16 @@ local clientScripts = assert(starter:FindFirstChild("StarterPlayerScripts"))
 local readiness = clientScripts:FindFirstChild("FountainReadiness")
 assert(readiness and readiness:IsA("LocalScript") and not readiness.Disabled and #readiness.Source > 0,
     "client arrival readiness missing")
+local camera = clientScripts:FindFirstChild("FountainCamera")
+assert(camera and camera:IsA("LocalScript") and not camera.Disabled and #camera.Source > 0,
+    "review camera bootstrap missing")
+local module = camera:FindFirstChild("isometric-camera")
+assert(module and module:IsA("ModuleScript") and #module.Source > 0, "review camera module missing")
+local runtime = "dist/six-farm-graybox-runtime/"
+assert(camera.Source == fs.readFile(runtime .. "review/fountain-spawn-ring/FountainCamera.client.luau"),
+    "camera bootstrap Source differs from the compiled review entry")
+assert(module.Source == fs.readFile(runtime .. "client/controllers/camera/isometric-camera.luau"),
+    "camera ModuleScript Source differs from the compiled game module")
 assert(not place.Players.CharacterAutoLoads, "the engine can still auto-spawn at ReviewStart")
 assert(place.Workspace.StreamingEnabled
     and place.Workspace.StreamingIntegrityMode == roblox.Enum.StreamingIntegrityMode.MinimumRadiusPause,
@@ -29,7 +39,8 @@ assert(place.Workspace.StreamingEnabled
 assert(not place.Workspace:FindFirstChild("Field"), "production world leaked into review")
 for _, instance in place:GetDescendants() do
     if instance:IsA("LuaSourceContainer") then
-        assert(instance == arrival or instance == readiness, "unexpected review code at " .. instance:GetFullName())
+        assert(instance == arrival or instance == readiness or instance == camera or instance == module,
+            "unexpected review code at " .. instance:GetFullName())
     end
     assert(not instance:IsA("RemoteEvent") and not instance:IsA("RemoteFunction"), "unexpected review transport")
 end
@@ -113,7 +124,7 @@ for i = 0, 5 do
         slot.Name, center.X, center.Y, center.Z, look.X, look.Y, look.Z, table.concat(names, ", "),
         waterClearance, trafficClearance, closest, closest - 2 * envelopeRadius))
 end
-print("PASS exact frozen world, two isolated mounts, six supported outward arrivals and clear escape probes")
+print("PASS exact frozen world, isolated arrival, readiness and camera mounts, six supported outward arrivals and clear escape probes")
 
 for _, path in {"dist/raw/grow-a-farm.rbxl", "dist/grow-a-farm.rbxl"} do
     local contents = fs.readFile(path)
@@ -121,7 +132,8 @@ for _, path in {"dist/raw/grow-a-farm.rbxl", "dist/grow-a-farm.rbxl"} do
         "unexpected production place bytes at " .. path)
     local production = roblox.deserializePlace(contents)
     for _, instance in production:GetDescendants() do
-        assert(instance.Name ~= arrival.Name and instance.Name ~= readiness.Name and instance.Name ~= world.Name,
+        assert(instance.Name ~= arrival.Name and instance.Name ~= readiness.Name and instance.Name ~= camera.Name
+            and instance.Name ~= world.Name,
             "review runtime or scene leaked into " .. path)
     end
 end

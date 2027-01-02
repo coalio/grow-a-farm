@@ -1,0 +1,57 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/fountain-spawn-ring/artifacts/validation-0101-1847.md": {
+      "bytes": 7020,
+      "mode": "0o644",
+      "sha256": "79a4f7efb7dd69b1ce0bc9d953b4d75138c0e980810a11c812e5ee672859c8b2"
+    },
+    ".dev/fountain-spawn-ring/summary.md": {
+      "bytes": 14137,
+      "mode": "0o644",
+      "sha256": "cdd88e87046608d78ea0f51a9bec5c79f454ea03cbf127ec13b6f8bffbecd403"
+    },
+    "six-farm-graybox.project.json": {
+      "bytes": 1646,
+      "mode": "0o644",
+      "sha256": "87e8bf2eb964a05dfbdad90dc417547407c486efc7914859e3af638371dfe6f1"
+    },
+    "src/review/fountain-spawn-ring/FountainArrival.server.ts": {
+      "bytes": 9292,
+      "mode": "0o644",
+      "sha256": "1de6e1aadd5f008f8add3615e136c20a0db7613cf0be1a2159832d2cc73db578"
+    },
+    "src/review/fountain-spawn-ring/FountainCamera.client.ts": {
+      "bytes": 383,
+      "mode": "0o644",
+      "sha256": "7de0fe112f66f132226b0b0b3724914fa9bf71c91185814f96c2f631208bece5"
+    },
+    "tests/fountain-spawn-ring/camera.luau": {
+      "bytes": 7157,
+      "mode": "0o644",
+      "sha256": "1f31f5910160ff9fbbf11cca0b0a7d88f6f96f47708a2c1910330a689ada4486"
+    },
+    "tests/fountain-spawn-ring/place.luau": {
+      "bytes": 7935,
+      "mode": "0o644",
+      "sha256": "302915f9d723cfbf7fc78bbdad6777bd9d1fb58028736a1cf98a6c6b95cc24b8"
+    },
+    "tests/fountain-spawn-ring/runtime.luau": {
+      "bytes": 18249,
+      "mode": "0o644",
+      "sha256": "f4f5cd76905f4afec1bee0fc458ee8e4d8a3d07485eb8302d444e596bd89ed8d"
+    },
+    "tools/build/six-farm-graybox/build.sh": {
+      "bytes": 508,
+      "mode": "0o644",
+      "sha256": "c5a3d16f14cc7cca0e460c1204bf5b2780c461ba10848f11fb2971ef54dd6cfc"
+    },
+    "tsconfig.six-farm-graybox.json": {
+      "bytes": 281,
+      "mode": "0o644",
+      "sha256": "81fd91b1d88d5293ad28d4f6663e21cf0eee27c3d281ffbb7aa914d3189eb874"
+    }
+  },
+  "patchSha256": "25cb2e48c2f157408682137af3e66742d95dfea559c660742462b0707ed17bc8"
+}

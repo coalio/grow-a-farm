@@ -144,6 +144,8 @@ function spawnAtSlot(player: Player, session: Session) {
   const height = humanoid.HipHeight + root.Size.Y / 2 + .08;
   const pivotOffset = root.CFrame.ToObjectSpace(character.GetPivot());
   character.PivotTo(frame.add(up.mul(height)).mul(pivotOffset));
+  // Publish the cloned rig with the exact root the player camera samples.
+  character.PrimaryPart = root;
   character.SetAttribute("FountainSlot", selected);
   character.SetAttribute("FountainGround", frame.Position);
   character.SetAttribute("FountainToken", ++token);

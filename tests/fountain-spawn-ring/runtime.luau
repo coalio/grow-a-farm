@@ -83,6 +83,7 @@ local function makeCharacter()
     function root:IsA(class) return class == "BasePart" end
     local humanoid = {Died = signal(), Health = 100, HipHeight = 2, RootPart = root}
     local model = attributeObject({Humanoid = humanoid, HumanoidRootPart = root, gone = false})
+    root.Parent = model
     function model:FindFirstChild(name) return self[name] end
     function model:FindFirstChildOfClass(class) return self[class] end
     function model:PivotTo(frame) root.CFrame = frame end
@@ -113,6 +114,10 @@ local function makePlayer(id)
         end,
         __newindex = function(t, key, value)
             if key ~= "Character" then rawset(t, key, value) return end
+            if value and value:GetAttribute("FountainSlot") ~= nil then
+                assert(value.PrimaryPart == value.HumanoidRootPart and value.PrimaryPart.Parent == value,
+                    "review avatar must publish with its own HumanoidRootPart as PrimaryPart")
+            end
             local old = t.current
             rawset(t, "current", value)
             if old then t.CharacterRemoving:fire(old) end

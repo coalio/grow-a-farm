@@ -1,9 +1,12 @@
 {
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "rootDir": "src/review/fountain-spawn-ring",
+    "rootDir": "src",
     "outDir": "dist/six-farm-graybox-runtime",
-    "tsBuildInfoFile": "dist/six-farm-graybox-runtime/tsconfig.tsbuildinfo"
+    "incremental": false
   },
-  "include": ["src/review/fountain-spawn-ring/*.ts"]
+  "include": [
+    "src/review/fountain-spawn-ring/*.ts",
+    "src/client/controllers/camera/isometric-camera.ts"
+  ]
 }
