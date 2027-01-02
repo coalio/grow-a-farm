@@ -1,0 +1,92 @@
+{
+  "base": "a8e44170a113209b171bf9a671cce4633a3fd189",
+  "description": "Original task delta before archival filtering; hashes and local modes include evidence not distributed verbatim. Git preserves executable bits only.",
+  "files": {
+    ".dev/graybox-route-sweeps/artifacts/accepted.json": {
+      "bytes": 364961,
+      "mode": "0o644",
+      "sha256": "e1d9cc6ba92330c4db481b9cd50a91daa0979c13f2478f6bb7ab90120a2f0f99"
+    },
+    ".dev/graybox-route-sweeps/artifacts/final-validation.log": {
+      "bytes": 32102,
+      "mode": "0o644",
+      "sha256": "d41030ed2be36b91305acd2b0a29670676aabd0f30a26e64694ea990b84beb41"
+    },
+    ".dev/graybox-route-sweeps/artifacts/focused-red.log": {
+      "bytes": 282,
+      "mode": "0o644",
+      "sha256": "0572cd2b1c24fe76315723eb1886950c9ea8e48213c94bc43d9e71bf3b6d911e"
+    },
+    ".dev/graybox-route-sweeps/artifacts/fresh-apply.json": {
+      "bytes": 1319,
+      "mode": "0o600",
+      "sha256": "d381b299d0d02324e3115644709e0890624fce1e781f5c7cefb4d9625a4cf03f"
+    },
+    ".dev/graybox-route-sweeps/artifacts/frozen-inputs.log": {
+      "bytes": 123,
+      "mode": "0o644",
+      "sha256": "20038eb9695de13c93c6e1063f4cd55f4b5412aa4e826983d558394ee34cd995"
+    },
+    ".dev/graybox-route-sweeps/artifacts/recovery-red.log": {
+      "bytes": 529,
+      "mode": "0o644",
+      "sha256": "2e67037aea2375e74867a95653b7759c44fb822000c25bbd5554cfc35a83255a"
+    },
+    ".dev/graybox-route-sweeps/artifacts/seeded.json": {
+      "bytes": 2015,
+      "mode": "0o644",
+      "sha256": "ea8cdaa39affa8c57b4ca0f293176ecf4a95353eab3973baabe6aeeda46cf39a"
+    },
+    ".dev/graybox-route-sweeps/artifacts/task-files.sha256": {
+      "bytes": 1874,
+      "mode": "0o644",
+      "sha256": "d3a4ee8c1431b04e763f3d840de2f08b3beecde959c443ba293a41dc08d44b98"
+    },
+    ".dev/graybox-route-sweeps/artifacts/validation.log": {
+      "bytes": 12653,
+      "mode": "0o644",
+      "sha256": "62170f1bb614aa895baf3901423b11fa638f14d616a9cf1aac9ccd2280c73c4e"
+    },
+    ".dev/graybox-route-sweeps/summary.md": {
+      "bytes": 15173,
+      "mode": "0o644",
+      "sha256": "6ce7a2fa90e9804f70ffa810644549df5acda86dad87425a6d58aeb637c6cc24"
+    },
+    "tests/integration/graybox-route-sweeps/export.luau": {
+      "bytes": 5442,
+      "mode": "0o644",
+      "sha256": "e76a48bd4caa2f0209187efc6bb6f2bce9713997e86b1098cc556b9da0ea9b7d"
+    },
+    "tests/integration/graybox-route-sweeps/geometry.py": {
+      "bytes": 12942,
+      "mode": "0o644",
+      "sha256": "c5163914fb5de068c79d8308300550d5aeb65a9e2b9c681d64d72401028378ef"
+    },
+    "tests/integration/graybox-route-sweeps/geometry_test.py": {
+      "bytes": 1733,
+      "mode": "0o644",
+      "sha256": "074e60e740c55771e4fcd1ce1b5d7754bc1db7772769185c7b59b5ed2544ad21"
+    },
+    "tests/integration/graybox-route-sweeps/isolation.luau": {
+      "bytes": 1460,
+      "mode": "0o644",
+      "sha256": "a037611d5de9eaf7e8de0ab86baaec6937d59e8762524129b9e46b1301526264"
+    },
+    "tests/integration/graybox-route-sweeps/recovery_test.py": {
+      "bytes": 1588,
+      "mode": "0o644",
+      "sha256": "8f9f3a25bc5ccaa986c2538dc99a88059fad1a5a6d02a084cfbf300bf3caa87e"
+    },
+    "tests/integration/graybox-route-sweeps/routes.py": {
+      "bytes": 12224,
+      "mode": "0o644",
+      "sha256": "0423208a4e42413d987b2c9e5e2d23a1d02df120079c4914566955ce537d451d"
+    },
+    "tests/integration/graybox-route-sweeps/run.py": {
+      "bytes": 29817,
+      "mode": "0o644",
+      "sha256": "2d37c321fbc653da039ea564399866935ecd20805f8f5fdb56952927fe6b2b87"
+    }
+  },
+  "patchSha256": "8c1054d26b1d5a24605195bdb7b0911089ad11a111238101fc6bfc4b366980c1"
+}
